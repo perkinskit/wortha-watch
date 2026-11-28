@@ -7106,7 +7106,7 @@
    "away_rank": 99,
    "away_record": "6-5",
    "conference": true,
-   "detail": "14:26 - 4th Quarter",
+   "detail": "7:03 - 4th Quarter",
    "home_rank": 99,
    "home_record": "4-7",
    "neutral": false
@@ -7228,7 +7228,7 @@
    "away_rank": 99,
    "away_record": "3-8",
    "conference": false,
-   "detail": "Sat, November 28th at 3:30 PM EST",
+   "detail": "11:58 - 1st Quarter",
    "home_rank": 1,
    "home_record": "10-1",
    "neutral": false
@@ -7264,7 +7264,7 @@
    "score": 49.45454545454545
   },
   "start_utc": "2026-11-28T20:30:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401856761": {
@@ -7477,7 +7477,7 @@
    "away_rank": 99,
    "away_record": "6-5",
    "conference": false,
-   "detail": "8:33 - 1st Quarter",
+   "detail": "13:46 - 2nd Quarter",
    "home_rank": 99,
    "home_record": "7-4",
    "neutral": false
@@ -15003,7 +15003,7 @@
    "away_rank": 99,
    "away_record": "6-5",
    "conference": true,
-   "detail": "1:15 - 2nd Quarter",
+   "detail": "Halftime",
    "home_rank": 99,
    "home_record": "4-7",
    "neutral": false
@@ -15055,7 +15055,7 @@
    "away_rank": 99,
    "away_record": "6-5",
    "conference": true,
-   "detail": "Sat, November 28th at 3:30 PM EST",
+   "detail": "7:21 - 1st Quarter",
    "home_rank": 10,
    "home_record": "9-2",
    "neutral": false
@@ -15091,7 +15091,7 @@
    "score": 80.9090909090909
   },
   "start_utc": "2026-11-28T20:30:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401856877": {
@@ -15161,7 +15161,7 @@
    "away_rank": 99,
    "away_record": "4-7",
    "conference": true,
-   "detail": "Halftime",
+   "detail": "15:00 - 3rd Quarter",
    "home_rank": 99,
    "home_record": "5-6",
    "neutral": false
@@ -23395,7 +23395,7 @@
    "away_rank": 99,
    "away_record": "7-4",
    "conference": true,
-   "detail": "Sat, November 28th at 3:30 PM EST",
+   "detail": "8:34 - 1st Quarter",
    "home_rank": 8,
    "home_record": "10-1",
    "neutral": false
@@ -23431,7 +23431,7 @@
    "score": 86.36363636363636
   },
   "start_utc": "2026-11-28T20:30:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401858313": {
@@ -23639,7 +23639,7 @@
    "away_rank": 99,
    "away_record": "7-4",
    "conference": true,
-   "detail": "Sat, November 28th at 3:30 PM EST",
+   "detail": "8:00 - 1st Quarter",
    "home_rank": 99,
    "home_record": "6-5",
    "neutral": false
@@ -23673,7 +23673,7 @@
    "score": 65.45454545454545
   },
   "start_utc": "2026-11-28T20:30:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401858317": {
@@ -23691,7 +23691,7 @@
    "away_rank": 99,
    "away_record": "6-5",
    "conference": true,
-   "detail": "7:58 - 1st Quarter",
+   "detail": "0:34 - 1st Quarter",
    "home_rank": 99,
    "home_record": "6-5",
    "neutral": false
@@ -31695,11 +31695,11 @@
   "date_et": "2026-11-28",
   "espn": {
    "away_rank": 99,
-   "away_record": "6-5",
+   "away_record": "6-6",
    "conference": true,
    "detail": "Final",
    "home_rank": 99,
-   "home_record": "6-5",
+   "home_record": "7-5",
    "neutral": false
   },
   "home": {
@@ -31819,7 +31819,7 @@
    "away_rank": 99,
    "away_record": "6-5",
    "conference": true,
-   "detail": "Sat, November 28th at 3:30 PM EST",
+   "detail": "11:23 - 1st Quarter",
    "home_rank": 99,
    "home_record": "4-7",
    "neutral": false
@@ -31853,7 +31853,7 @@
    "score": 42.27272727272727
   },
   "start_utc": "2026-11-28T20:30:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401858540": {
@@ -32048,7 +32048,7 @@
    "away_rank": 15,
    "away_record": "8-3",
    "conference": true,
-   "detail": "Sat, November 28th at 3:30 PM EST",
+   "detail": "10:06 - 1st Quarter",
    "home_rank": 9,
    "home_record": "10-1",
    "neutral": false
@@ -32085,7 +32085,7 @@
    "score": 95.0909090909091
   },
   "start_utc": "2026-11-28T20:30:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401858544": {
@@ -41849,7 +41849,7 @@
    "away_rank": 99,
    "away_record": "7-4",
    "conference": true,
-   "detail": "9:15 - 3rd Quarter",
+   "detail": "3:01 - 3rd Quarter",
    "home_rank": 99,
    "home_record": "7-4",
    "neutral": false
@@ -41969,7 +41969,7 @@
    "away_rank": 99,
    "away_record": "6-5",
    "conference": true,
-   "detail": "Sat, November 28th at 3:30 PM EST",
+   "detail": "8:06 - 1st Quarter",
    "home_rank": 99,
    "home_record": "6-5",
    "neutral": false
@@ -42003,7 +42003,7 @@
    "score": 62.72727272727273
   },
   "start_utc": "2026-11-28T20:30:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401862840": {
@@ -42089,7 +42089,7 @@
    "away_rank": 99,
    "away_record": "5-5",
    "conference": true,
-   "detail": "Halftime",
+   "detail": "12:48 - 3rd Quarter",
    "home_rank": 99,
    "home_record": "2-9",
    "neutral": false
@@ -46243,7 +46243,7 @@
    "away_rank": 99,
    "away_record": "1-10",
    "conference": true,
-   "detail": "Sat, November 28th at 3:30 PM EST",
+   "detail": "8:50 - 1st Quarter",
    "home_rank": 99,
    "home_record": "0-11",
    "neutral": false
@@ -46277,7 +46277,7 @@
    "score": 17.727272727272727
   },
   "start_utc": "2026-11-28T20:30:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401864570": {
@@ -51531,7 +51531,7 @@
    "away_rank": 99,
    "away_record": "5-6",
    "conference": true,
-   "detail": "Sat, November 28th at 3:30 PM EST",
+   "detail": "6:42 - 1st Quarter",
    "home_rank": 99,
    "home_record": "3-8",
    "neutral": false
@@ -51565,7 +51565,7 @@
    "score": 36.81818181818182
   },
   "start_utc": "2026-11-28T20:30:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401866476": {
@@ -54305,7 +54305,7 @@
    "away_rank": 99,
    "away_record": "4-7",
    "conference": true,
-   "detail": "14:25 - 2nd Quarter",
+   "detail": "6:25 - 2nd Quarter",
    "home_rank": 99,
    "home_record": "4-7",
    "neutral": false
@@ -54833,7 +54833,7 @@
    "away_rank": 99,
    "away_record": "4-7",
    "conference": true,
-   "detail": "0:52 - 2nd Quarter",
+   "detail": "Halftime",
    "home_rank": 99,
    "home_record": "8-3",
    "neutral": false
@@ -55633,7 +55633,7 @@
    "away_rank": 99,
    "away_record": "8-3",
    "conference": true,
-   "detail": "Halftime",
+   "detail": "9:32 - 3rd Quarter",
    "home_rank": 99,
    "home_record": "5-6",
    "neutral": false
@@ -56977,7 +56977,7 @@
    "away_rank": 99,
    "away_record": "5-6",
    "conference": true,
-   "detail": "3:58 - 3rd Quarter",
+   "detail": "12:19 - 4th Quarter",
    "home_rank": 99,
    "home_record": "4-7",
    "neutral": false
@@ -58185,7 +58185,7 @@
    "away_rank": 99,
    "away_record": "8-3",
    "conference": true,
-   "detail": "Sat, November 28th at 3:30 PM EST",
+   "detail": "8:35 - 1st Quarter",
    "home_rank": 99,
    "home_record": "6-5",
    "neutral": false
@@ -58219,7 +58219,7 @@
    "score": 68.18181818181819
   },
   "start_utc": "2026-11-28T20:30:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401871063": {
@@ -58237,7 +58237,7 @@
    "away_rank": 99,
    "away_record": "10-1",
    "conference": true,
-   "detail": "0:49 - 2nd Quarter",
+   "detail": "Halftime",
    "home_rank": 99,
    "home_record": "4-7",
    "neutral": false
@@ -59377,7 +59377,7 @@
    "away_rank": 99,
    "away_record": "1-10",
    "conference": true,
-   "detail": "Halftime",
+   "detail": "14:24 - 3rd Quarter",
    "home_rank": 99,
    "home_record": "4-7",
    "neutral": false
@@ -59429,7 +59429,7 @@
    "away_rank": 99,
    "away_record": "3-8",
    "conference": true,
-   "detail": "0:05 - 2nd Quarter",
+   "detail": "Halftime",
    "home_rank": 99,
    "home_record": "6-5",
    "neutral": false
@@ -60365,7 +60365,7 @@
    "away_rank": 99,
    "away_record": "6-5",
    "conference": true,
-   "detail": "10:45 - 4th Quarter",
+   "detail": "3:20 - 4th Quarter",
    "home_rank": 99,
    "home_record": "2-9",
    "neutral": false
@@ -60417,7 +60417,7 @@
    "away_rank": 99,
    "away_record": "3-8",
    "conference": true,
-   "detail": "15:00 - 4th Quarter",
+   "detail": "7:08 - 4th Quarter",
    "home_rank": 99,
    "home_record": "3-8",
    "neutral": false
