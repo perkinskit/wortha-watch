@@ -19549,7 +19549,7 @@
    "away_rank": null,
    "away_record": "7-10",
    "conference": false,
-   "detail": "Sat, November 28th at 5:00 PM EST",
+   "detail": "11:37 - 1st Quarter",
    "home_rank": null,
    "home_record": "7-12",
    "neutral": false
@@ -19580,7 +19580,7 @@
    "score": 23.405572755417953
   },
   "start_utc": "2026-11-28T22:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401910047": {
