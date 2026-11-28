@@ -25823,7 +25823,7 @@
    "away_rank": 99,
    "away_record": "14-8-4",
    "conference": false,
-   "detail": "End of 2nd Period",
+   "detail": "16:20 - 3rd Period",
    "home_rank": 99,
    "home_record": "15-7-5",
    "neutral": false
@@ -25872,7 +25872,7 @@
    "away_rank": 99,
    "away_record": "15-8-2",
    "conference": false,
-   "detail": "Sat, November 28th at 6:00 PM EST",
+   "detail": "17:37 - 1st Period",
    "home_rank": 99,
    "home_record": "15-8-3",
    "neutral": false
@@ -25903,7 +25903,7 @@
    "score": 50.45454545454545
   },
   "start_utc": "2026-11-28T23:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401892812": {
