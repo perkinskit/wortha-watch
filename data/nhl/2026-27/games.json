@@ -25823,7 +25823,7 @@
    "away_rank": 99,
    "away_record": "14-8-4",
    "conference": false,
-   "detail": "Sat, November 28th at 4:00 PM EST",
+   "detail": "20:00 - 1st Period",
    "home_rank": 99,
    "home_record": "15-7-5",
    "neutral": false
@@ -25854,7 +25854,7 @@
    "score": 47.608695652173914
   },
   "start_utc": "2026-11-28T21:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401892811": {
