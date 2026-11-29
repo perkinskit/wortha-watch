@@ -19898,7 +19898,7 @@
    "away_rank": null,
    "away_record": "15-4",
    "conference": false,
-   "detail": "5:53 - 2nd Quarter",
+   "detail": "Halftime",
    "home_rank": null,
    "home_record": "15-5",
    "neutral": false
@@ -19947,7 +19947,7 @@
    "away_rank": null,
    "away_record": "12-7",
    "conference": false,
-   "detail": "7:21 - 2nd Quarter",
+   "detail": "Halftime",
    "home_rank": null,
    "home_record": "16-4",
    "neutral": false
@@ -19996,7 +19996,7 @@
    "away_rank": null,
    "away_record": "9-9",
    "conference": false,
-   "detail": "Sun, November 29th at 5:00 PM EST",
+   "detail": "11:02 - 1st Quarter",
    "home_rank": null,
    "home_record": "3-17",
    "neutral": false
@@ -20027,7 +20027,7 @@
    "score": 19.5
   },
   "start_utc": "2026-11-29T22:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401910054": {
@@ -20045,7 +20045,7 @@
    "away_rank": null,
    "away_record": "11-7",
    "conference": false,
-   "detail": "Halftime",
+   "detail": "4:01 - 3rd Quarter",
    "home_rank": null,
    "home_record": "9-10",
    "neutral": false

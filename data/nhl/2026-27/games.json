@@ -26804,7 +26804,11 @@
   },
   "start_utc": "2026-11-29T19:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "ZpHtz-mraFc",
+   "published": "2026-11-29T21:57:00Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  },
  "401892824": {
@@ -26822,7 +26826,7 @@
    "away_rank": 99,
    "away_record": "6-21-1",
    "conference": false,
-   "detail": "Sun, November 29th at 5:00 PM EST",
+   "detail": "17:13 - 1st Period",
    "home_rank": 99,
    "home_record": "15-9-1",
    "neutral": false
@@ -26853,7 +26857,7 @@
    "score": 23.57142857142857
   },
   "start_utc": "2026-11-29T22:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  }
 }
