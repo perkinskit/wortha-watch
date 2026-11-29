@@ -25874,7 +25874,7 @@
   "start_utc": "2026-11-28T21:00:00+00:00",
   "status": "final",
   "video": null,
-  "video_attempts": 16
+  "video_attempts": 17
  },
  "401892811": {
   "away": {
@@ -26536,11 +26536,11 @@
   "date_et": "2026-11-28",
   "espn": {
    "away_rank": 99,
-   "away_record": "12-14-2",
+   "away_record": "12-15-2",
    "conference": false,
-   "detail": "1:48 - 3rd Period",
+   "detail": "Final",
    "home_rank": 99,
-   "home_record": "15-7-3",
+   "home_record": "16-7-3",
    "neutral": false
   },
   "home": {
@@ -26557,20 +26557,39 @@
    "day": "Sat",
    "time": "9 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.2682926829268293,
+   "drama": 0.2597608346550343,
+   "finish": 0.003925845055017532,
+   "max_swing": 0.23946855067322248,
+   "n_plays": 246,
+   "ot": false,
+   "volatility": 1.8645236920556423
+  },
   "period": "2026-11-28",
   "period_label": "Nov 28",
   "period_sort": "2026-11-28",
-  "result": null,
+  "result": {
+   "away": 3,
+   "detail": "Final",
+   "home": 6
+  },
+  "scored_at": "2026-11-29T05:04:27.928710+00:00",
   "season": "2026-27",
+  "source": {
+   "p0": 0.675,
+   "total": 6.5,
+   "wp": "poisson-model"
+  },
   "stakes": {
    "away_rec": "10-15",
    "home_rec": "13-10",
    "score": 28.956521739130434
   },
   "start_utc": "2026-11-29T02:00:00+00:00",
-  "status": "live",
-  "video": null
+  "status": "final",
+  "video": null,
+  "video_attempts": 1
  },
  "401892821": {
   "away": {
@@ -26585,11 +26604,11 @@
   "date_et": "2026-11-28",
   "espn": {
    "away_rank": 99,
-   "away_record": "12-14-1",
+   "away_record": "12-15-1",
    "conference": false,
-   "detail": "3:12 - 3rd Period",
+   "detail": "Final",
    "home_rank": 99,
-   "home_record": "9-12-2",
+   "home_record": "10-12-2",
    "neutral": false
   },
   "home": {
@@ -26606,20 +26625,39 @@
    "day": "Sat",
    "time": "9 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.4346153846153846,
+   "drama": 0.6936239738213568,
+   "finish": 0.06915486590545376,
+   "max_swing": 0.3604507208766531,
+   "n_plays": 260,
+   "ot": false,
+   "volatility": 3.272562260811676
+  },
   "period": "2026-11-28",
   "period_label": "Nov 28",
   "period_sort": "2026-11-28",
-  "result": null,
+  "result": {
+   "away": 4,
+   "detail": "Final",
+   "home": 5
+  },
+  "scored_at": "2026-11-29T05:04:28.220230+00:00",
   "season": "2026-27",
+  "source": {
+   "p0": 0.563,
+   "total": 6.5,
+   "wp": "poisson-model"
+  },
   "stakes": {
    "away_rec": "10-15",
    "home_rec": "9-11",
    "score": 25.500000000000004
   },
   "start_utc": "2026-11-29T02:00:00+00:00",
-  "status": "live",
-  "video": null
+  "status": "final",
+  "video": null,
+  "video_attempts": 1
  },
  "401892822": {
   "away": {
@@ -26636,7 +26674,7 @@
    "away_rank": 99,
    "away_record": "17-7-4",
    "conference": false,
-   "detail": "End of 2nd Period",
+   "detail": "18:54 - 3rd Period",
    "home_rank": 99,
    "home_record": "12-10-1",
    "neutral": false
@@ -26668,6 +26706,104 @@
   },
   "start_utc": "2026-11-29T03:00:00+00:00",
   "status": "live",
+  "video": null
+ },
+ "401892823": {
+  "away": {
+   "abbr": "MIN",
+   "alt": "#ae122a",
+   "color": "#124734",
+   "id": "30",
+   "name": "Minnesota Wild",
+   "nick": "Wild",
+   "short": "Minnesota"
+  },
+  "date_et": "2026-11-29",
+  "espn": {
+   "away_rank": 99,
+   "away_record": "18-4-6",
+   "conference": false,
+   "detail": "Sun, November 29th at 2:00 PM EST",
+   "home_rank": 99,
+   "home_record": "10-14-2",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "CHI",
+   "alt": "#000000",
+   "color": "#e31937",
+   "id": "4",
+   "name": "Chicago Blackhawks",
+   "nick": "Blackhawks",
+   "short": "Chicago"
+  },
+  "id": "401892823",
+  "labels": {
+   "day": "Sun",
+   "time": "2 PM ET"
+  },
+  "metrics": null,
+  "period": "2026-11-29",
+  "period_label": "Nov 29",
+  "period_sort": "2026-11-29",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "16-9",
+   "home_rec": "9-13",
+   "score": 31.472727272727273
+  },
+  "start_utc": "2026-11-29T19:00:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401892824": {
+  "away": {
+   "abbr": "VAN",
+   "alt": "#008752",
+   "color": "#003e7e",
+   "id": "22",
+   "name": "Vancouver Canucks",
+   "nick": "Canucks",
+   "short": "Vancouver"
+  },
+  "date_et": "2026-11-29",
+  "espn": {
+   "away_rank": 99,
+   "away_record": "6-21-1",
+   "conference": false,
+   "detail": "Sun, November 29th at 5:00 PM EST",
+   "home_rank": 99,
+   "home_record": "15-9-1",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "BOS",
+   "alt": "#fdb71a",
+   "color": "#231f20",
+   "id": "1",
+   "name": "Boston Bruins",
+   "nick": "Bruins",
+   "short": "Boston"
+  },
+  "id": "401892824",
+  "labels": {
+   "day": "Sun",
+   "time": "5 PM ET"
+  },
+  "metrics": null,
+  "period": "2026-11-29",
+  "period_label": "Nov 29",
+  "period_sort": "2026-11-29",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "4-20",
+   "home_rec": "13-8",
+   "score": 23.57142857142857
+  },
+  "start_utc": "2026-11-29T22:00:00+00:00",
+  "status": "pending",
   "video": null
  }
 }
