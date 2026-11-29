@@ -19898,7 +19898,7 @@
    "away_rank": null,
    "away_record": "15-4",
    "conference": false,
-   "detail": "End of 3rd Quarter",
+   "detail": "4:04 - 4th Quarter",
    "home_rank": null,
    "home_record": "15-5",
    "neutral": false
@@ -19947,7 +19947,7 @@
    "away_rank": null,
    "away_record": "12-7",
    "conference": false,
-   "detail": "1:00 - 3rd Quarter",
+   "detail": "6:14 - 4th Quarter",
    "home_rank": null,
    "home_record": "16-4",
    "neutral": false
@@ -19996,7 +19996,7 @@
    "away_rank": null,
    "away_record": "9-9",
    "conference": false,
-   "detail": "5:31 - 2nd Quarter",
+   "detail": "Halftime",
    "home_rank": null,
    "home_record": "3-17",
    "neutral": false
@@ -20043,11 +20043,11 @@
   "date_et": "2026-11-29",
   "espn": {
    "away_rank": null,
-   "away_record": "11-7",
+   "away_record": "12-7",
    "conference": false,
-   "detail": "3:04 - 4th Quarter",
+   "detail": "Final",
    "home_rank": null,
-   "home_record": "9-10",
+   "home_record": "9-11",
    "neutral": false
   },
   "home": {
@@ -20064,20 +20064,37 @@
    "day": "Sun",
    "time": "3:30 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.7858585858585858,
+   "drama": 1.3783019559027776,
+   "finish": 0.41455172413793095,
+   "max_swing": 0.184,
+   "n_plays": 495,
+   "ot": false,
+   "volatility": 22.141902430555554
+  },
   "period": "2026-11-29",
   "period_label": "Nov 29",
   "period_sort": "2026-11-29",
-  "result": null,
+  "result": {
+   "away": 124,
+   "detail": "Final",
+   "home": 119
+  },
+  "scored_at": "2026-11-29T23:14:15.912511+00:00",
   "season": "2026-27",
+  "source": {
+   "wp": "espn"
+  },
   "stakes": {
    "away_rec": "11-7",
    "home_rec": "9-10",
    "score": 32.54385964912281
   },
   "start_utc": "2026-11-29T20:30:00+00:00",
-  "status": "live",
-  "video": null
+  "status": "final",
+  "video": null,
+  "video_attempts": 1
  },
  "401910055": {
   "away": {
@@ -20094,7 +20111,7 @@
    "away_rank": null,
    "away_record": "8-10",
    "conference": false,
-   "detail": "Sun, November 29th at 6:00 PM EST",
+   "detail": "9:47 - 1st Quarter",
    "home_rank": null,
    "home_record": "12-6",
    "neutral": false
@@ -20125,7 +20142,7 @@
    "score": 33.333333333333336
   },
   "start_utc": "2026-11-29T23:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401910056": {
@@ -20143,7 +20160,7 @@
    "away_rank": null,
    "away_record": "12-6",
    "conference": false,
-   "detail": "Sun, November 29th at 6:00 PM EST",
+   "detail": "11:33 - 1st Quarter",
    "home_rank": null,
    "home_record": "12-7",
    "neutral": false
@@ -20174,7 +20191,7 @@
    "score": 53.94736842105263
   },
   "start_utc": "2026-11-29T23:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401910057": {
@@ -20192,7 +20209,7 @@
    "away_rank": null,
    "away_record": "11-6",
    "conference": false,
-   "detail": "Sun, November 29th at 6:00 PM EST",
+   "detail": "11:05 - 1st Quarter",
    "home_rank": null,
    "home_record": "7-11",
    "neutral": false
@@ -20223,7 +20240,7 @@
    "score": 31.078431372549023
   },
   "start_utc": "2026-11-29T23:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401910058": {
@@ -20241,7 +20258,7 @@
    "away_rank": null,
    "away_record": "6-14",
    "conference": false,
-   "detail": "Sun, November 29th at 6:00 PM EST",
+   "detail": "10:39 - 1st Quarter",
    "home_rank": null,
    "home_record": "13-6",
    "neutral": false
@@ -20272,7 +20289,7 @@
    "score": 29.52631578947368
   },
   "start_utc": "2026-11-29T23:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401910059": {
