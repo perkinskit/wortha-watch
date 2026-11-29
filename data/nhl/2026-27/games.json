@@ -25874,7 +25874,7 @@
   "start_utc": "2026-11-28T21:00:00+00:00",
   "status": "final",
   "video": null,
-  "video_attempts": 3
+  "video_attempts": 4
  },
  "401892811": {
   "away": {
@@ -25891,7 +25891,7 @@
    "away_rank": 99,
    "away_record": "15-8-2",
    "conference": false,
-   "detail": "4:27 - 2nd Period",
+   "detail": "End of 2nd Period",
    "home_rank": 99,
    "home_record": "15-8-3",
    "neutral": false
@@ -25940,7 +25940,7 @@
    "away_rank": 99,
    "away_record": "13-6-6",
    "conference": false,
-   "detail": "4:37 - 1st Period",
+   "detail": "End of 1st Period",
    "home_rank": 99,
    "home_record": "10-12-3",
    "neutral": false
@@ -25989,7 +25989,7 @@
    "away_rank": 99,
    "away_record": "14-9-4",
    "conference": false,
-   "detail": "7:20 - 1st Period",
+   "detail": "End of 1st Period",
    "home_rank": 99,
    "home_record": "18-8-0",
    "neutral": false
@@ -26038,7 +26038,7 @@
    "away_rank": 99,
    "away_record": "11-14-2",
    "conference": false,
-   "detail": "8:49 - 1st Period",
+   "detail": "End of 1st Period",
    "home_rank": 99,
    "home_record": "13-11-1",
    "neutral": false
@@ -26087,7 +26087,7 @@
    "away_rank": 99,
    "away_record": "10-14-3",
    "conference": false,
-   "detail": "7:12 - 1st Period",
+   "detail": "End of 1st Period",
    "home_rank": 99,
    "home_record": "8-15-2",
    "neutral": false
@@ -26136,7 +26136,7 @@
    "away_rank": 99,
    "away_record": "17-7-3",
    "conference": false,
-   "detail": "10:01 - 1st Period",
+   "detail": "End of 1st Period",
    "home_rank": 99,
    "home_record": "19-3-3",
    "neutral": false
@@ -26185,7 +26185,7 @@
    "away_rank": 99,
    "away_record": "11-12-0",
    "conference": false,
-   "detail": "5:36 - 1st Period",
+   "detail": "End of 1st Period",
    "home_rank": 99,
    "home_record": "14-9-3",
    "neutral": false
@@ -26234,7 +26234,7 @@
    "away_rank": 99,
    "away_record": "12-8-5",
    "conference": false,
-   "detail": "Sat, November 28th at 7:30 PM EST",
+   "detail": "10:57 - 1st Period",
    "home_rank": 99,
    "home_record": "10-12-6",
    "neutral": false
@@ -26265,7 +26265,7 @@
    "score": 27.500000000000004
   },
   "start_utc": "2026-11-29T00:30:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401892819": {
