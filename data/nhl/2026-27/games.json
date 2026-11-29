@@ -25874,7 +25874,7 @@
   "start_utc": "2026-11-28T21:00:00+00:00",
   "status": "final",
   "video": null,
-  "video_attempts": 7
+  "video_attempts": 8
  },
  "401892811": {
   "away": {
@@ -25942,7 +25942,7 @@
   "start_utc": "2026-11-28T23:00:00+00:00",
   "status": "final",
   "video": null,
-  "video_attempts": 1
+  "video_attempts": 2
  },
  "401892812": {
   "away": {
@@ -25959,7 +25959,7 @@
    "away_rank": 99,
    "away_record": "13-6-6",
    "conference": false,
-   "detail": "End of 2nd Period",
+   "detail": "16:00 - 3rd Period",
    "home_rank": 99,
    "home_record": "10-12-3",
    "neutral": false
@@ -26008,7 +26008,7 @@
    "away_rank": 99,
    "away_record": "14-9-4",
    "conference": false,
-   "detail": "End of 2nd Period",
+   "detail": "16:37 - 3rd Period",
    "home_rank": 99,
    "home_record": "18-8-0",
    "neutral": false
@@ -26057,7 +26057,7 @@
    "away_rank": 99,
    "away_record": "11-14-2",
    "conference": false,
-   "detail": "3:39 - 2nd Period",
+   "detail": "End of 2nd Period",
    "home_rank": 99,
    "home_record": "13-11-1",
    "neutral": false
@@ -26106,7 +26106,7 @@
    "away_rank": 99,
    "away_record": "10-14-3",
    "conference": false,
-   "detail": "0:30 - 2nd Period",
+   "detail": "18:47 - 3rd Period",
    "home_rank": 99,
    "home_record": "8-15-2",
    "neutral": false
@@ -26155,7 +26155,7 @@
    "away_rank": 99,
    "away_record": "17-7-3",
    "conference": false,
-   "detail": "2:21 - 2nd Period",
+   "detail": "End of 2nd Period",
    "home_rank": 99,
    "home_record": "19-3-3",
    "neutral": false
@@ -26204,7 +26204,7 @@
    "away_rank": 99,
    "away_record": "11-12-0",
    "conference": false,
-   "detail": "0:14 - 2nd Period",
+   "detail": "19:12 - 3rd Period",
    "home_rank": 99,
    "home_record": "14-9-3",
    "neutral": false
@@ -26253,7 +26253,7 @@
    "away_rank": 99,
    "away_record": "12-8-5",
    "conference": false,
-   "detail": "19:34 - 2nd Period",
+   "detail": "9:27 - 2nd Period",
    "home_rank": 99,
    "home_record": "10-12-6",
    "neutral": false
@@ -26302,7 +26302,7 @@
    "away_rank": 99,
    "away_record": "14-10-3",
    "conference": false,
-   "detail": "6:01 - 1st Period",
+   "detail": "End of 1st Period",
    "home_rank": 99,
    "home_record": "15-8-2",
    "neutral": false

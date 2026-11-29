@@ -7052,7 +7052,7 @@
    "away_rank": 99,
    "away_record": "7-4",
    "conference": true,
-   "detail": "12:42 - 2nd Quarter",
+   "detail": "5:17 - 2nd Quarter",
    "home_rank": 6,
    "home_record": "9-2",
    "neutral": false
@@ -7593,7 +7593,7 @@
    "away_rank": 5,
    "away_record": "9-2",
    "conference": true,
-   "detail": "0:02 - 2nd Quarter",
+   "detail": "Halftime",
    "home_rank": 99,
    "home_record": "4-7",
    "neutral": false
@@ -15205,7 +15205,7 @@
    "away_rank": 99,
    "away_record": "4-7",
    "conference": true,
-   "detail": "12:24 - 3rd Quarter",
+   "detail": "3:17 - 3rd Quarter",
    "home_rank": 99,
    "home_record": "7-4",
    "neutral": false
@@ -23715,7 +23715,7 @@
    "away_rank": 99,
    "away_record": "6-5",
    "conference": true,
-   "detail": "3:53 - 2nd Quarter",
+   "detail": "0:19 - 2nd Quarter",
    "home_rank": 99,
    "home_record": "3-8",
    "neutral": false
@@ -31925,7 +31925,7 @@
    "away_rank": 99,
    "away_record": "3-8",
    "conference": true,
-   "detail": "0:24 - 2nd Quarter",
+   "detail": "Halftime",
    "home_rank": 14,
    "home_record": "9-2",
    "neutral": false
@@ -32117,7 +32117,7 @@
    "away_rank": 24,
    "away_record": "7-4",
    "conference": true,
-   "detail": "12:31 - 2nd Quarter",
+   "detail": "5:04 - 2nd Quarter",
    "home_rank": 12,
    "home_record": "8-3",
    "neutral": false
@@ -35797,7 +35797,7 @@
    "away_rank": 99,
    "away_record": "9-2",
    "conference": false,
-   "detail": "13:34 - 4th Quarter",
+   "detail": "9:52 - 4th Quarter",
    "home_rank": 99,
    "home_record": "3-8",
    "neutral": false
@@ -35953,7 +35953,7 @@
    "away_rank": 99,
    "away_record": "6-5",
    "conference": false,
-   "detail": "13:17 - 3rd Quarter",
+   "detail": "6:42 - 3rd Quarter",
    "home_rank": 99,
    "home_record": "2-9",
    "neutral": false

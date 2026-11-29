@@ -19617,11 +19617,11 @@
   "date_et": "2026-11-28",
   "espn": {
    "away_rank": null,
-   "away_record": "4-14",
+   "away_record": "5-14",
    "conference": false,
    "detail": "Final",
    "home_rank": null,
-   "home_record": "4-13",
+   "home_record": "4-14",
    "neutral": false
   },
   "home": {
@@ -19668,7 +19668,7 @@
   "start_utc": "2026-11-28T23:00:00+00:00",
   "status": "final",
   "video": null,
-  "video_attempts": 1
+  "video_attempts": 2
  },
  "401910048": {
   "away": {
@@ -19685,7 +19685,7 @@
    "away_rank": null,
    "away_record": "6-13",
    "conference": false,
-   "detail": "10:29 - 2nd Quarter",
+   "detail": "1:06 - 2nd Quarter",
    "home_rank": null,
    "home_record": "6-12",
    "neutral": false
@@ -19734,7 +19734,7 @@
    "away_rank": null,
    "away_record": "10-9",
    "conference": false,
-   "detail": "10:08 - 2nd Quarter",
+   "detail": "1:13 - 2nd Quarter",
    "home_rank": null,
    "home_record": "2-18",
    "neutral": false
@@ -19783,7 +19783,7 @@
    "away_rank": null,
    "away_record": "16-4",
    "conference": false,
-   "detail": "Sat, November 28th at 8:30 PM EST",
+   "detail": "0.0 - 1st Quarter",
    "home_rank": null,
    "home_record": "14-5",
    "neutral": false
@@ -19814,7 +19814,7 @@
    "score": 61.10526315789473
   },
   "start_utc": "2026-11-29T01:30:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  }
 }
