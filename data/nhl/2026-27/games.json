@@ -27307,7 +27307,11 @@
   },
   "start_utc": "2026-12-01T02:30:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "YstkHS5o-p8",
+   "published": "2026-12-01T05:42:52Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  },
  "401892831": {
