@@ -27235,7 +27235,11 @@
   },
   "start_utc": "2026-12-01T00:30:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "gDLlllT-NR4",
+   "published": "2026-12-01T03:33:20Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  },
  "401892830": {
@@ -27253,7 +27257,7 @@
    "away_rank": 99,
    "away_record": "14-9-4",
    "conference": false,
-   "detail": "End of 1st Period",
+   "detail": "9:34 - 2nd Period",
    "home_rank": 99,
    "home_record": "14-11-3",
    "neutral": false
