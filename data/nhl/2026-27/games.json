@@ -26970,7 +26970,7 @@
    "away_rank": 99,
    "away_record": "20-3-3",
    "conference": false,
-   "detail": "12:33 - 3rd Period",
+   "detail": "2:31 - 3rd Period",
    "home_rank": 99,
    "home_record": "14-11-1",
    "neutral": false
@@ -27017,11 +27017,11 @@
   "date_et": "2026-11-30",
   "espn": {
    "away_rank": 99,
-   "away_record": "9-14-1",
+   "away_record": "10-14-1",
    "conference": false,
-   "detail": "4:52 - 3rd Period",
+   "detail": "Final",
    "home_rank": 99,
-   "home_record": "9-15-2",
+   "home_record": "9-16-2",
    "neutral": false
   },
   "home": {
@@ -27038,20 +27038,39 @@
    "day": "Mon",
    "time": "7 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.8649789029535865,
+   "drama": 0.8720671442291311,
+   "finish": 0.5208644539469965,
+   "max_swing": 0.4490215533246608,
+   "n_plays": 237,
+   "ot": false,
+   "volatility": 3.095638171902449
+  },
   "period": "2026-11-30",
   "period_label": "Nov 30",
   "period_sort": "2026-11-30",
-  "result": null,
+  "result": {
+   "away": 5,
+   "detail": "Final",
+   "home": 3
+  },
+  "scored_at": "2026-12-01T02:46:37.706288+00:00",
   "season": "2026-27",
+  "source": {
+   "p0": 0.517,
+   "total": 6.5,
+   "wp": "poisson-model"
+  },
   "stakes": {
    "away_rec": "8-14",
    "home_rec": "7-16",
    "score": 20.039525691699605
   },
   "start_utc": "2026-12-01T00:00:00+00:00",
-  "status": "live",
-  "video": null
+  "status": "final",
+  "video": null,
+  "video_attempts": 1
  },
  "401892828": {
   "away": {
@@ -27068,7 +27087,7 @@
    "away_rank": 99,
    "away_record": "10-13-6",
    "conference": false,
-   "detail": "End of 2nd Period",
+   "detail": "13:29 - 3rd Period",
    "home_rank": 99,
    "home_record": "10-14-4",
    "neutral": false
@@ -27117,7 +27136,7 @@
    "away_rank": 99,
    "away_record": "11-14-2",
    "conference": false,
-   "detail": "End of 2nd Period",
+   "detail": "11:53 - 3rd Period",
    "home_rank": 99,
    "home_record": "14-10-4",
    "neutral": false
@@ -27166,7 +27185,7 @@
    "away_rank": 99,
    "away_record": "14-9-4",
    "conference": false,
-   "detail": "Mon, November 30th at 9:30 PM EST",
+   "detail": "15:08 - 1st Period",
    "home_rank": 99,
    "home_record": "14-11-3",
    "neutral": false
@@ -27197,7 +27216,7 @@
    "score": 30.0
   },
   "start_utc": "2026-12-01T02:30:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  }
 }
