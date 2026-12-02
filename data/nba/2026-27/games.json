@@ -21498,7 +21498,7 @@
    "away_rank": null,
    "away_record": "15-6",
    "conference": false,
-   "detail": "6:38 - 3rd Quarter",
+   "detail": "12:00 - 4th Quarter",
    "home_rank": null,
    "home_record": "14-6",
    "neutral": false
@@ -21595,7 +21595,11 @@
   },
   "start_utc": "2026-12-02T03:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "d1-ZX420MVc",
+   "published": "2026-12-02T05:56:43Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  },
  "401910076": {
