@@ -13688,5 +13688,719 @@
    "source": "youtube"
   },
   "video_attempts": 1
+ },
+ "401873095": {
+  "away": {
+   "abbr": "SF",
+   "alt": "#b3995d",
+   "color": "#aa0000",
+   "id": "25",
+   "name": "San Francisco 49ers",
+   "nick": "49ers",
+   "short": "San Francisco"
+  },
+  "date_et": "2026-12-06",
+  "espn": {
+   "away_rank": 99,
+   "away_record": "10-1",
+   "conference": false,
+   "detail": "Sun, December 6th at 1:00 PM EST",
+   "home_rank": 99,
+   "home_record": "7-3-1",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "NYG",
+   "alt": "#c9243f",
+   "color": "#003c7f",
+   "id": "19",
+   "name": "New York Giants",
+   "nick": "Giants",
+   "short": "New York"
+  },
+  "id": "401873095",
+  "labels": {
+   "day": "Sun",
+   "time": "1 PM ET"
+  },
+  "metrics": null,
+  "period": "week-13",
+  "period_label": "Week 13",
+  "period_sort": 13,
+  "result": null,
+  "season": "2026",
+  "stakes": {
+   "away_rec": "10-1",
+   "division": false,
+   "home_rec": "7-3-1",
+   "rivalry": 0,
+   "score": 62.72727272727273
+  },
+  "start_utc": "2026-12-06T18:00:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401873096": {
+  "away": {
+   "abbr": "KC",
+   "alt": "#ffb612",
+   "color": "#e31837",
+   "id": "12",
+   "name": "Kansas City Chiefs",
+   "nick": "Chiefs",
+   "short": "Kansas City"
+  },
+  "date_et": "2026-12-03",
+  "espn": {
+   "away_rank": 99,
+   "away_record": "8-3",
+   "conference": false,
+   "detail": "Thu, December 3rd at 8:15 PM EST",
+   "home_rank": 99,
+   "home_record": "7-4",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "LAR",
+   "alt": "#ffd100",
+   "color": "#003594",
+   "id": "14",
+   "name": "Los Angeles Rams",
+   "nick": "Rams",
+   "short": "Los Angeles"
+  },
+  "id": "401873096",
+  "labels": {
+   "day": "Thu",
+   "time": "8:15 PM ET"
+  },
+  "metrics": null,
+  "period": "week-13",
+  "period_label": "Week 13",
+  "period_sort": 13,
+  "result": null,
+  "season": "2026",
+  "stakes": {
+   "away_rec": "8-3",
+   "division": false,
+   "home_rec": "7-4",
+   "rivalry": 0,
+   "score": 55.909090909090914
+  },
+  "start_utc": "2026-12-04T01:15:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401873097": {
+  "away": {
+   "abbr": "CIN",
+   "alt": "#000000",
+   "color": "#fb4f14",
+   "id": "4",
+   "name": "Cincinnati Bengals",
+   "nick": "Bengals",
+   "short": "Cincinnati"
+  },
+  "date_et": "2026-12-06",
+  "espn": {
+   "away_rank": 99,
+   "away_record": "8-3",
+   "conference": false,
+   "detail": "Sun, December 6th at 1:00 PM EST",
+   "home_rank": 99,
+   "home_record": "6-5",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "CLE",
+   "alt": "#ff3c00",
+   "color": "#472a08",
+   "id": "5",
+   "name": "Cleveland Browns",
+   "nick": "Browns",
+   "short": "Cleveland"
+  },
+  "id": "401873097",
+  "labels": {
+   "day": "Sun",
+   "time": "1 PM ET"
+  },
+  "metrics": null,
+  "period": "week-13",
+  "period_label": "Week 13",
+  "period_sort": 13,
+  "result": null,
+  "season": "2026",
+  "stakes": {
+   "away_rec": "8-3",
+   "division": true,
+   "home_rec": "6-5",
+   "rivalry": 5,
+   "score": 73.18181818181819
+  },
+  "start_utc": "2026-12-06T18:00:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401873098": {
+  "away": {
+   "abbr": "DET",
+   "alt": "#bbbbbb",
+   "color": "#0076b6",
+   "id": "8",
+   "name": "Detroit Lions",
+   "nick": "Lions",
+   "short": "Detroit"
+  },
+  "date_et": "2026-12-06",
+  "espn": {
+   "away_rank": 99,
+   "away_record": "8-3",
+   "conference": false,
+   "detail": "Sun, December 6th at 1:00 PM EST",
+   "home_rank": 99,
+   "home_record": "3-8",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "ATL",
+   "alt": "#000000",
+   "color": "#a71930",
+   "id": "1",
+   "name": "Atlanta Falcons",
+   "nick": "Falcons",
+   "short": "Atlanta"
+  },
+  "id": "401873098",
+  "labels": {
+   "day": "Sun",
+   "time": "1 PM ET"
+  },
+  "metrics": null,
+  "period": "week-13",
+  "period_label": "Week 13",
+  "period_sort": 13,
+  "result": null,
+  "season": "2026",
+  "stakes": {
+   "away_rec": "8-3",
+   "division": false,
+   "home_rec": "3-8",
+   "rivalry": 0,
+   "score": 30.0
+  },
+  "start_utc": "2026-12-06T18:00:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401873099": {
+  "away": {
+   "abbr": "GB",
+   "alt": "#ffb612",
+   "color": "#204e32",
+   "id": "9",
+   "name": "Green Bay Packers",
+   "nick": "Packers",
+   "short": "Green Bay"
+  },
+  "date_et": "2026-12-06",
+  "espn": {
+   "away_rank": 99,
+   "away_record": "6-5",
+   "conference": false,
+   "detail": "Sun, December 6th at 1:00 PM EST",
+   "home_rank": 99,
+   "home_record": "3-8",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "NO",
+   "alt": "#000000",
+   "color": "#d3bc8d",
+   "id": "18",
+   "name": "New Orleans Saints",
+   "nick": "Saints",
+   "short": "New Orleans"
+  },
+  "id": "401873099",
+  "labels": {
+   "day": "Sun",
+   "time": "1 PM ET"
+  },
+  "metrics": null,
+  "period": "week-13",
+  "period_label": "Week 13",
+  "period_sort": 13,
+  "result": null,
+  "season": "2026",
+  "stakes": {
+   "away_rec": "6-5",
+   "division": false,
+   "home_rec": "3-8",
+   "rivalry": 0,
+   "score": 24.545454545454543
+  },
+  "start_utc": "2026-12-06T18:00:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401873100": {
+  "away": {
+   "abbr": "JAX",
+   "alt": "#d7a22a",
+   "color": "#007487",
+   "id": "30",
+   "name": "Jacksonville Jaguars",
+   "nick": "Jaguars",
+   "short": "Jacksonville"
+  },
+  "date_et": "2026-12-06",
+  "espn": {
+   "away_rank": 99,
+   "away_record": "8-3",
+   "conference": false,
+   "detail": "Sun, December 6th at 1:00 PM EST",
+   "home_rank": 99,
+   "home_record": "9-2",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "CHI",
+   "alt": "#e64100",
+   "color": "#0b1c3a",
+   "id": "3",
+   "name": "Chicago Bears",
+   "nick": "Bears",
+   "short": "Chicago"
+  },
+  "id": "401873100",
+  "labels": {
+   "day": "Sun",
+   "time": "1 PM ET"
+  },
+  "metrics": null,
+  "period": "week-13",
+  "period_label": "Week 13",
+  "period_sort": 13,
+  "result": null,
+  "season": "2026",
+  "stakes": {
+   "away_rec": "8-3",
+   "division": false,
+   "home_rec": "9-2",
+   "rivalry": 0,
+   "score": 61.36363636363636
+  },
+  "start_utc": "2026-12-06T18:00:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401873101": {
+  "away": {
+   "abbr": "LAC",
+   "alt": "#ffc20e",
+   "color": "#0080c6",
+   "id": "24",
+   "name": "Los Angeles Chargers",
+   "nick": "Chargers",
+   "short": "Los Angeles"
+  },
+  "date_et": "2026-12-06",
+  "espn": {
+   "away_rank": 99,
+   "away_record": "1-10",
+   "conference": false,
+   "detail": "Sun, December 6th at 1:00 PM EST",
+   "home_rank": 99,
+   "home_record": "3-8",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "TB",
+   "alt": "#3e3a35",
+   "color": "#bd1c36",
+   "id": "27",
+   "name": "Tampa Bay Buccaneers",
+   "nick": "Buccaneers",
+   "short": "Tampa Bay"
+  },
+  "id": "401873101",
+  "labels": {
+   "day": "Sun",
+   "time": "1 PM ET"
+  },
+  "metrics": null,
+  "period": "week-13",
+  "period_label": "Week 13",
+  "period_sort": 13,
+  "result": null,
+  "season": "2026",
+  "stakes": {
+   "away_rec": "1-10",
+   "division": false,
+   "home_rec": "3-8",
+   "rivalry": 0,
+   "score": 10.90909090909091
+  },
+  "start_utc": "2026-12-06T18:00:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401873102": {
+  "away": {
+   "abbr": "WSH",
+   "alt": "#ffb612",
+   "color": "#5a1414",
+   "id": "28",
+   "name": "Washington Commanders",
+   "nick": "Commanders",
+   "short": "Washington"
+  },
+  "date_et": "2026-12-06",
+  "espn": {
+   "away_rank": 99,
+   "away_record": "5-5-1",
+   "conference": false,
+   "detail": "Sun, December 6th at 1:00 PM EST",
+   "home_rank": 99,
+   "home_record": "1-10",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "TEN",
+   "alt": "#001532",
+   "color": "#4495d2",
+   "id": "10",
+   "name": "Tennessee Titans",
+   "nick": "Titans",
+   "short": "Tennessee"
+  },
+  "id": "401873102",
+  "labels": {
+   "day": "Sun",
+   "time": "1 PM ET"
+  },
+  "metrics": null,
+  "period": "week-13",
+  "period_label": "Week 13",
+  "period_sort": 13,
+  "result": null,
+  "season": "2026",
+  "stakes": {
+   "away_rec": "5-5-1",
+   "division": false,
+   "home_rec": "1-10",
+   "rivalry": 0,
+   "score": 17.727272727272727
+  },
+  "start_utc": "2026-12-06T18:00:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401873103": {
+  "away": {
+   "abbr": "MIA",
+   "alt": "#fc4c02",
+   "color": "#008e97",
+   "id": "15",
+   "name": "Miami Dolphins",
+   "nick": "Dolphins",
+   "short": "Miami"
+  },
+  "date_et": "2026-12-06",
+  "espn": {
+   "away_rank": 99,
+   "away_record": "1-10",
+   "conference": false,
+   "detail": "Sun, December 6th at 4:05 PM EST",
+   "home_rank": 99,
+   "home_record": "8-3",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "DEN",
+   "alt": "#fc4c02",
+   "color": "#0a2343",
+   "id": "7",
+   "name": "Denver Broncos",
+   "nick": "Broncos",
+   "short": "Denver"
+  },
+  "id": "401873103",
+  "labels": {
+   "day": "Sun",
+   "time": "4:05 PM ET"
+  },
+  "metrics": null,
+  "period": "week-13",
+  "period_label": "Week 13",
+  "period_sort": 13,
+  "result": null,
+  "season": "2026",
+  "stakes": {
+   "away_rec": "1-10",
+   "division": false,
+   "home_rec": "8-3",
+   "rivalry": 0,
+   "score": 24.545454545454547
+  },
+  "start_utc": "2026-12-06T21:05:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401873104": {
+  "away": {
+   "abbr": "PHI",
+   "alt": "#000000",
+   "color": "#06424d",
+   "id": "21",
+   "name": "Philadelphia Eagles",
+   "nick": "Eagles",
+   "short": "Philadelphia"
+  },
+  "date_et": "2026-12-06",
+  "espn": {
+   "away_rank": 99,
+   "away_record": "4-7",
+   "conference": false,
+   "detail": "Sun, December 6th at 4:05 PM EST",
+   "home_rank": 99,
+   "home_record": "3-9",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "ARI",
+   "alt": "#ffffff",
+   "color": "#a40227",
+   "id": "22",
+   "name": "Arizona Cardinals",
+   "nick": "Cardinals",
+   "short": "Arizona"
+  },
+  "id": "401873104",
+  "labels": {
+   "day": "Sun",
+   "time": "4:05 PM ET"
+  },
+  "metrics": null,
+  "period": "week-13",
+  "period_label": "Week 13",
+  "period_sort": 13,
+  "result": null,
+  "season": "2026",
+  "stakes": {
+   "away_rec": "4-7",
+   "division": false,
+   "home_rec": "3-9",
+   "rivalry": 0,
+   "score": 18.40909090909091
+  },
+  "start_utc": "2026-12-06T21:05:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401873105": {
+  "away": {
+   "abbr": "BUF",
+   "alt": "#d50a0a",
+   "color": "#00338d",
+   "id": "2",
+   "name": "Buffalo Bills",
+   "nick": "Bills",
+   "short": "Buffalo"
+  },
+  "date_et": "2026-12-06",
+  "espn": {
+   "away_rank": 99,
+   "away_record": "10-1",
+   "conference": false,
+   "detail": "Sun, December 6th at 4:25 PM EST",
+   "home_rank": 99,
+   "home_record": "6-5",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "NE",
+   "alt": "#c60c30",
+   "color": "#002a5c",
+   "id": "17",
+   "name": "New England Patriots",
+   "nick": "Patriots",
+   "short": "New England"
+  },
+  "id": "401873105",
+  "labels": {
+   "day": "Sun",
+   "time": "4:25 PM ET"
+  },
+  "metrics": null,
+  "period": "week-13",
+  "period_label": "Week 13",
+  "period_sort": 13,
+  "result": null,
+  "season": "2026",
+  "stakes": {
+   "away_rec": "10-1",
+   "division": true,
+   "home_rec": "6-5",
+   "rivalry": 5,
+   "score": 78.63636363636364
+  },
+  "start_utc": "2026-12-06T21:25:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401873106": {
+  "away": {
+   "abbr": "CAR",
+   "alt": "#000000",
+   "color": "#0085ca",
+   "id": "29",
+   "name": "Carolina Panthers",
+   "nick": "Panthers",
+   "short": "Carolina"
+  },
+  "date_et": "2026-12-06",
+  "espn": {
+   "away_rank": 99,
+   "away_record": "6-5",
+   "conference": false,
+   "detail": "Sun, December 6th at 4:25 PM EST",
+   "home_rank": 99,
+   "home_record": "8-3",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "MIN",
+   "alt": "#ffc62f",
+   "color": "#4f2683",
+   "id": "16",
+   "name": "Minnesota Vikings",
+   "nick": "Vikings",
+   "short": "Minnesota"
+  },
+  "id": "401873106",
+  "labels": {
+   "day": "Sun",
+   "time": "4:25 PM ET"
+  },
+  "metrics": null,
+  "period": "week-13",
+  "period_label": "Week 13",
+  "period_sort": 13,
+  "result": null,
+  "season": "2026",
+  "stakes": {
+   "away_rec": "6-5",
+   "division": false,
+   "home_rec": "8-3",
+   "rivalry": 0,
+   "score": 53.18181818181818
+  },
+  "start_utc": "2026-12-06T21:25:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401873107": {
+  "away": {
+   "abbr": "HOU",
+   "alt": "#eb0028",
+   "color": "#021018",
+   "id": "34",
+   "name": "Houston Texans",
+   "nick": "Texans",
+   "short": "Houston"
+  },
+  "date_et": "2026-12-06",
+  "espn": {
+   "away_rank": 99,
+   "away_record": "5-6",
+   "conference": false,
+   "detail": "Sun, December 6th at 8:20 PM EST",
+   "home_rank": 99,
+   "home_record": "7-4",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "PIT",
+   "alt": "#ffb612",
+   "color": "#000000",
+   "id": "23",
+   "name": "Pittsburgh Steelers",
+   "nick": "Steelers",
+   "short": "Pittsburgh"
+  },
+  "id": "401873107",
+  "labels": {
+   "day": "Sun",
+   "time": "8:20 PM ET"
+  },
+  "metrics": null,
+  "period": "week-13",
+  "period_label": "Week 13",
+  "period_sort": 13,
+  "result": null,
+  "season": "2026",
+  "stakes": {
+   "away_rec": "5-6",
+   "division": false,
+   "home_rec": "7-4",
+   "rivalry": 0,
+   "score": 32.72727272727273
+  },
+  "start_utc": "2026-12-07T01:20:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401873108": {
+  "away": {
+   "abbr": "DAL",
+   "alt": "#b0b7bc",
+   "color": "#002a5c",
+   "id": "6",
+   "name": "Dallas Cowboys",
+   "nick": "Cowboys",
+   "short": "Dallas"
+  },
+  "date_et": "2026-12-07",
+  "espn": {
+   "away_rank": 99,
+   "away_record": "5-7",
+   "conference": false,
+   "detail": "Mon, December 7th at 8:15 PM EST",
+   "home_rank": 99,
+   "home_record": "6-5",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "SEA",
+   "alt": "#69be28",
+   "color": "#002a5c",
+   "id": "26",
+   "name": "Seattle Seahawks",
+   "nick": "Seahawks",
+   "short": "Seattle"
+  },
+  "id": "401873108",
+  "labels": {
+   "day": "Mon",
+   "time": "8:15 PM ET"
+  },
+  "metrics": null,
+  "period": "week-13",
+  "period_label": "Week 13",
+  "period_sort": 13,
+  "result": null,
+  "season": "2026",
+  "stakes": {
+   "away_rec": "5-7",
+   "division": false,
+   "home_rec": "6-5",
+   "rivalry": 0,
+   "score": 28.863636363636363
+  },
+  "start_utc": "2026-12-08T01:15:00+00:00",
+  "status": "pending",
+  "video": null
  }
 }

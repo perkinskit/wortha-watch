@@ -27753,11 +27753,11 @@
   "date_et": "2026-12-01",
   "espn": {
    "away_rank": 99,
-   "away_record": "16-8-2",
+   "away_record": "17-8-2",
    "conference": false,
-   "detail": "9:28 - 3rd Period",
+   "detail": "Final",
    "home_rank": 99,
-   "home_record": "12-10-2",
+   "home_record": "12-11-2",
    "neutral": false
   },
   "home": {
@@ -27774,20 +27774,39 @@
    "day": "Tue",
    "time": "9:40 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.2838427947598253,
+   "drama": 0.051155764761890266,
+   "finish": 0.0027560397920058377,
+   "max_swing": 0.15697949117203258,
+   "n_plays": 229,
+   "ot": false,
+   "volatility": 0.629796009127995
+  },
   "period": "2026-12-01",
   "period_label": "Dec 1",
   "period_sort": "2026-12-01",
-  "result": null,
+  "result": {
+   "away": 4,
+   "detail": "Final",
+   "home": 2
+  },
+  "scored_at": "2026-12-02T05:19:37.604926+00:00",
   "season": "2026-27",
+  "source": {
+   "p0": 0.355,
+   "total": 5.5,
+   "wp": "poisson-model"
+  },
   "stakes": {
    "away_rec": "15-8",
    "home_rec": "10-10",
    "score": 49.56521739130435
   },
   "start_utc": "2026-12-02T02:40:00+00:00",
-  "status": "live",
-  "video": null
+  "status": "final",
+  "video": null,
+  "video_attempts": 1
  },
  "401892838": {
   "away": {
@@ -27804,7 +27823,7 @@
    "away_rank": 99,
    "away_record": "18-5-6",
    "conference": false,
-   "detail": "End of 2nd Period",
+   "detail": "10:07 - 3rd Period",
    "home_rank": 99,
    "home_record": "12-15-1",
    "neutral": false
@@ -27853,7 +27872,7 @@
    "away_rank": 99,
    "away_record": "16-7-5",
    "conference": false,
-   "detail": "End of 2nd Period",
+   "detail": "12:36 - 3rd Period",
    "home_rank": 99,
    "home_record": "10-12-2",
    "neutral": false
@@ -27885,6 +27904,153 @@
   },
   "start_utc": "2026-12-02T03:00:00+00:00",
   "status": "live",
+  "video": null
+ },
+ "401892840": {
+  "away": {
+   "abbr": "TB",
+   "alt": "#ffffff",
+   "color": "#003e7e",
+   "id": "20",
+   "name": "Tampa Bay Lightning",
+   "nick": "Lightning",
+   "short": "Tampa Bay"
+  },
+  "date_et": "2026-12-02",
+  "espn": {
+   "away_rank": 99,
+   "away_record": "16-8-2",
+   "conference": false,
+   "detail": "Wed, December 2nd at 7:30 PM EST",
+   "home_rank": 99,
+   "home_record": "14-9-5",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "MTL",
+   "alt": "#013a81",
+   "color": "#c41230",
+   "id": "10",
+   "name": "Montreal Canadiens",
+   "nick": "Canadiens",
+   "short": "Montreal"
+  },
+  "id": "401892840",
+  "labels": {
+   "day": "Wed",
+   "time": "7:30 PM ET"
+  },
+  "metrics": null,
+  "period": "2026-12-02",
+  "period_label": "Dec 2",
+  "period_sort": "2026-12-02",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "14-9",
+   "home_rec": "13-12",
+   "score": 48.86086956521739
+  },
+  "start_utc": "2026-12-03T00:30:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401892841": {
+  "away": {
+   "abbr": "PIT",
+   "alt": "#fdb71a",
+   "color": "#000000",
+   "id": "16",
+   "name": "Pittsburgh Penguins",
+   "nick": "Penguins",
+   "short": "Pittsburgh"
+  },
+  "date_et": "2026-12-02",
+  "espn": {
+   "away_rank": 99,
+   "away_record": "9-16-2",
+   "conference": false,
+   "detail": "Wed, December 2nd at 8:00 PM EST",
+   "home_rank": 99,
+   "home_record": "14-10-3",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "STL",
+   "alt": "#fdb71a",
+   "color": "#0070b9",
+   "id": "19",
+   "name": "St. Louis Blues",
+   "nick": "Blues",
+   "short": "St. Louis"
+  },
+  "id": "401892841",
+  "labels": {
+   "day": "Wed",
+   "time": "8 PM ET"
+  },
+  "metrics": null,
+  "period": "2026-12-02",
+  "period_label": "Dec 2",
+  "period_sort": "2026-12-02",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "7-17",
+   "home_rec": "13-11",
+   "score": 24.999999999999996
+  },
+  "start_utc": "2026-12-03T01:00:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401892842": {
+  "away": {
+   "abbr": "WPG",
+   "alt": "#c41230",
+   "color": "#002d62",
+   "id": "28",
+   "name": "Winnipeg Jets",
+   "nick": "Jets",
+   "short": "Winnipeg"
+  },
+  "date_et": "2026-12-02",
+  "espn": {
+   "away_rank": 99,
+   "away_record": "14-11-4",
+   "conference": false,
+   "detail": "Wed, December 2nd at 9:30 PM EST",
+   "home_rank": 99,
+   "home_record": "15-11-3",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "UTAH",
+   "alt": "#7ab2e1",
+   "color": "#000000",
+   "id": "129764",
+   "name": "Utah Mammoth",
+   "nick": "Mammoth",
+   "short": "Utah"
+  },
+  "id": "401892842",
+  "labels": {
+   "day": "Wed",
+   "time": "9:30 PM ET"
+  },
+  "metrics": null,
+  "period": "2026-12-02",
+  "period_label": "Dec 2",
+  "period_sort": "2026-12-02",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "12-14",
+   "home_rec": "12-13",
+   "score": 28.246153846153845
+  },
+  "start_utc": "2026-12-03T02:30:00+00:00",
+  "status": "pending",
   "video": null
  }
 }
