@@ -4804,6 +4804,104 @@
   },
   "video_attempts": 2
  },
+ "401909450": {
+  "away": {
+   "abbr": "PHI",
+   "alt": "#e01234",
+   "color": "#1d428a",
+   "id": "20",
+   "name": "Philadelphia 76ers",
+   "nick": "76ers",
+   "short": "Philadelphia"
+  },
+  "date_et": "2026-12-04",
+  "espn": {
+   "away_rank": null,
+   "away_record": "18-5",
+   "conference": false,
+   "detail": "Fri, December 4th at 7:00 PM EST",
+   "home_rank": null,
+   "home_record": "13-8",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "ATL",
+   "alt": "#fdb927",
+   "color": "#c8102e",
+   "id": "1",
+   "name": "Atlanta Hawks",
+   "nick": "Hawks",
+   "short": "Atlanta"
+  },
+  "id": "401909450",
+  "labels": {
+   "day": "Fri",
+   "time": "7 PM ET"
+  },
+  "metrics": null,
+  "period": "2026-12-04",
+  "period_label": "Dec 4",
+  "period_sort": "2026-12-04",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "18-5",
+   "home_rec": "13-8",
+   "score": 57.04968944099379
+  },
+  "start_utc": "2026-12-05T00:00:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401909451": {
+  "away": {
+   "abbr": "SA",
+   "alt": "#c4ced4",
+   "color": "#000000",
+   "id": "24",
+   "name": "San Antonio Spurs",
+   "nick": "Spurs",
+   "short": "San Antonio"
+  },
+  "date_et": "2026-12-04",
+  "espn": {
+   "away_rank": null,
+   "away_record": "18-5",
+   "conference": false,
+   "detail": "Fri, December 4th at 9:30 PM EST",
+   "home_rank": null,
+   "home_record": "12-9",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "DAL",
+   "alt": "#bbc4ca",
+   "color": "#0064b1",
+   "id": "6",
+   "name": "Dallas Mavericks",
+   "nick": "Mavericks",
+   "short": "Dallas"
+  },
+  "id": "401909451",
+  "labels": {
+   "day": "Fri",
+   "time": "9:30 PM ET"
+  },
+  "metrics": null,
+  "period": "2026-12-04",
+  "period_label": "Dec 4",
+  "period_sort": "2026-12-04",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "18-5",
+   "home_rec": "12-9",
+   "score": 55.621118012422365
+  },
+  "start_utc": "2026-12-05T02:30:00+00:00",
+  "status": "pending",
+  "video": null
+ },
  "401909834": {
   "away": {
    "abbr": "ATL",
@@ -22326,11 +22424,11 @@
   "date_et": "2026-12-03",
   "espn": {
    "away_rank": null,
-   "away_record": "7-14",
+   "away_record": "7-15",
    "conference": false,
-   "detail": "Thu, December 3rd at 7:30 PM EST",
+   "detail": "Final",
    "home_rank": null,
-   "home_record": "13-7",
+   "home_record": "14-7",
    "neutral": false
   },
   "home": {
@@ -22347,20 +22445,40 @@
    "day": "Thu",
    "time": "7:30 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.697029702970297,
+   "drama": 1.2387642056597223,
+   "finish": 0.22397260273972605,
+   "max_swing": 0.241,
+   "n_plays": 505,
+   "ot": false,
+   "volatility": 19.404653645833335
+  },
   "period": "2026-12-03",
   "period_label": "Dec 3",
   "period_sort": "2026-12-03",
-  "result": null,
+  "result": {
+   "away": 121,
+   "detail": "Final",
+   "home": 125
+  },
+  "scored_at": "2026-12-04T07:14:32.919185+00:00",
   "season": "2026-27",
+  "source": {
+   "wp": "espn"
+  },
   "stakes": {
    "away_rec": "7-14",
    "home_rec": "13-7",
    "score": 29.5
   },
   "start_utc": "2026-12-04T00:30:00+00:00",
-  "status": "pending",
-  "video": null
+  "status": "final",
+  "video": {
+   "id": "9IcE1hjTQhA",
+   "published": "2026-12-04T05:57:33Z",
+   "source": "youtube"
+  }
  },
  "401910087": {
   "away": {
@@ -22375,11 +22493,11 @@
   "date_et": "2026-12-03",
   "espn": {
    "away_rank": null,
-   "away_record": "9-12",
+   "away_record": "10-12",
    "conference": false,
-   "detail": "Thu, December 3rd at 8:00 PM EST",
+   "detail": "Final",
    "home_rank": null,
-   "home_record": "8-12",
+   "home_record": "8-13",
    "neutral": false
   },
   "home": {
@@ -22396,20 +22514,40 @@
    "day": "Thu",
    "time": "8 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.48789571694599626,
+   "drama": 0.27885224163194444,
+   "finish": 0.0019047619047619065,
+   "max_swing": 0.09999999999999998,
+   "n_plays": 537,
+   "ot": false,
+   "volatility": 9.743846493055555
+  },
   "period": "2026-12-03",
   "period_label": "Dec 3",
   "period_sort": "2026-12-03",
-  "result": null,
+  "result": {
+   "away": 116,
+   "detail": "Final",
+   "home": 104
+  },
+  "scored_at": "2026-12-04T07:14:33.204512+00:00",
   "season": "2026-27",
+  "source": {
+   "wp": "espn"
+  },
   "stakes": {
    "away_rec": "9-12",
    "home_rec": "8-12",
    "score": 24.857142857142854
   },
   "start_utc": "2026-12-04T01:00:00+00:00",
-  "status": "pending",
-  "video": null
+  "status": "final",
+  "video": {
+   "id": "buvwyeLqkQw",
+   "published": "2026-12-04T03:47:14Z",
+   "source": "youtube"
+  }
  },
  "401910088": {
   "away": {
@@ -22493,11 +22631,11 @@
   "date_et": "2026-12-03",
   "espn": {
    "away_rank": null,
-   "away_record": "5-17",
+   "away_record": "5-18",
    "conference": false,
-   "detail": "Thu, December 3rd at 10:00 PM EST",
+   "detail": "Final",
    "home_rank": null,
-   "home_record": "14-7",
+   "home_record": "15-7",
    "neutral": false
   },
   "home": {
@@ -22514,19 +22652,39 @@
    "day": "Thu",
    "time": "10 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.5512572533849129,
+   "drama": 0.876306596423611,
+   "finish": 0.022885714285714304,
+   "max_swing": 0.366,
+   "n_plays": 517,
+   "ot": false,
+   "volatility": 14.345470798611109
+  },
   "period": "2026-12-03",
   "period_label": "Dec 3",
   "period_sort": "2026-12-03",
-  "result": null,
+  "result": {
+   "away": 109,
+   "detail": "Final",
+   "home": 118
+  },
+  "scored_at": "2026-12-04T07:14:33.502636+00:00",
   "season": "2026-27",
+  "source": {
+   "wp": "espn"
+  },
   "stakes": {
    "away_rec": "5-17",
    "home_rec": "14-7",
    "score": 26.818181818181817
   },
   "start_utc": "2026-12-04T03:00:00+00:00",
-  "status": "pending",
-  "video": null
+  "status": "final",
+  "video": {
+   "id": "KDT-_WL_TK8",
+   "published": "2026-12-04T05:44:37Z",
+   "source": "youtube"
+  }
  }
 }
