@@ -54130,7 +54130,7 @@
    "away_rank": 3,
    "away_record": "10-2",
    "conference": false,
-   "detail": "Sat, December 5th at 4:00 PM EST",
+   "detail": "12:48 - 1st Quarter",
    "home_rank": 1,
    "home_record": "11-1",
    "neutral": true
@@ -54167,7 +54167,7 @@
    "score": 95.5
   },
   "start_utc": "2026-12-05T21:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401869546": {
