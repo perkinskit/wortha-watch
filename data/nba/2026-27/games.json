@@ -4889,7 +4889,7 @@
    "away_rank": null,
    "away_record": "18-5",
    "conference": false,
-   "detail": "7:10 - 4th Quarter",
+   "detail": "16.5 - 4th Quarter",
    "home_rank": null,
    "home_record": "12-9",
    "neutral": false
@@ -4921,6 +4921,104 @@
   },
   "start_utc": "2026-12-05T02:30:00+00:00",
   "status": "live",
+  "video": null
+ },
+ "401909452": {
+  "away": {
+   "abbr": "BOS",
+   "alt": "#ffffff",
+   "color": "#008348",
+   "id": "2",
+   "name": "Boston Celtics",
+   "nick": "Celtics",
+   "short": "Boston"
+  },
+  "date_et": "2026-12-05",
+  "espn": {
+   "away_rank": null,
+   "away_record": "14-8",
+   "conference": false,
+   "detail": "Sat, December 5th at 7:30 PM EST",
+   "home_rank": null,
+   "home_record": "14-7",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "DET",
+   "alt": "#c8102e",
+   "color": "#1d428a",
+   "id": "8",
+   "name": "Detroit Pistons",
+   "nick": "Pistons",
+   "short": "Detroit"
+  },
+  "id": "401909452",
+  "labels": {
+   "day": "Sat",
+   "time": "7:30 PM ET"
+  },
+  "metrics": null,
+  "period": "2026-12-05",
+  "period_label": "Dec 5",
+  "period_sort": "2026-12-05",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "14-8",
+   "home_rec": "14-7",
+   "score": 54.090909090909086
+  },
+  "start_utc": "2026-12-06T00:30:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401909453": {
+  "away": {
+   "abbr": "MEM",
+   "alt": "#12173f",
+   "color": "#5d76a9",
+   "id": "29",
+   "name": "Memphis Grizzlies",
+   "nick": "Grizzlies",
+   "short": "Memphis"
+  },
+  "date_et": "2026-12-05",
+  "espn": {
+   "away_rank": null,
+   "away_record": "15-8",
+   "conference": false,
+   "detail": "Sat, December 5th at 10:00 PM EST",
+   "home_rank": null,
+   "home_record": "15-7",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "POR",
+   "alt": "#000000",
+   "color": "#e03a3e",
+   "id": "22",
+   "name": "Portland Trail Blazers",
+   "nick": "Trail Blazers",
+   "short": "Portland"
+  },
+  "id": "401909453",
+  "labels": {
+   "day": "Sat",
+   "time": "10 PM ET"
+  },
+  "metrics": null,
+  "period": "2026-12-05",
+  "period_label": "Dec 5",
+  "period_sort": "2026-12-05",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "15-8",
+   "home_rec": "15-7",
+   "score": 55.019762845849804
+  },
+  "start_utc": "2026-12-06T03:00:00+00:00",
+  "status": "pending",
   "video": null
  },
  "401909834": {
