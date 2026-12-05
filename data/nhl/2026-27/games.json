@@ -29036,7 +29036,7 @@
    "away_rank": 99,
    "away_record": "12-17-2",
    "conference": false,
-   "detail": "End of 2nd Period",
+   "detail": "13:38 - 3rd Period",
    "home_rank": 99,
    "home_record": "14-9-5",
    "neutral": false
@@ -29085,7 +29085,7 @@
    "away_rank": 99,
    "away_record": "12-15-2",
    "conference": false,
-   "detail": "End of 1st Period",
+   "detail": "13:39 - 2nd Period",
    "home_rank": 99,
    "home_record": "14-11-3",
    "neutral": false
@@ -29134,7 +29134,7 @@
    "away_rank": 99,
    "away_record": "12-11-5",
    "conference": false,
-   "detail": "Fri, December 4th at 9:00 PM EST",
+   "detail": "17:57 - 1st Period",
    "home_rank": 99,
    "home_record": "6-22-2",
    "neutral": false
@@ -29165,7 +29165,7 @@
    "score": 16.615384615384617
   },
   "start_utc": "2026-12-05T02:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401892858": {
