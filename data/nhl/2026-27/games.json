@@ -29036,7 +29036,7 @@
    "away_rank": 99,
    "away_record": "12-17-2",
    "conference": false,
-   "detail": "Fri, December 4th at 7:00 PM EST",
+   "detail": "20:00 - 1st Period",
    "home_rank": 99,
    "home_record": "14-9-5",
    "neutral": false
@@ -29067,7 +29067,7 @@
    "score": 26.314285714285717
   },
   "start_utc": "2026-12-05T00:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401892856": {
