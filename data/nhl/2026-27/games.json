@@ -30092,7 +30092,11 @@
   },
   "start_utc": "2026-12-06T03:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "LgGY5njqefQ",
+   "published": "2026-12-06T06:08:40Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  },
  "401892870": {
@@ -30160,7 +30164,11 @@
   },
   "start_utc": "2026-12-06T03:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "d4u1PckRBNI",
+   "published": "2026-12-06T06:04:04Z",
+   "source": "youtube"
+  },
   "video_attempts": 2
  },
  "401892871": {
