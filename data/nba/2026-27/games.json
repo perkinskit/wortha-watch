@@ -22932,7 +22932,11 @@
   },
   "start_utc": "2026-12-06T20:30:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "WME-bzzg6S4",
+   "published": "2026-12-06T23:17:58Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  },
  "401937097": {
@@ -22950,7 +22954,7 @@
    "away_rank": null,
    "away_record": "5-18",
    "conference": false,
-   "detail": "4:54 - 2nd Quarter",
+   "detail": "Halftime",
    "home_rank": null,
    "home_record": "5-18",
    "neutral": false
@@ -22999,7 +23003,7 @@
    "away_rank": null,
    "away_record": "10-10",
    "conference": false,
-   "detail": "Sun, December 6th at 6:00 PM EST",
+   "detail": "6:52 - 1st Quarter",
    "home_rank": null,
    "home_record": "10-12",
    "neutral": false
@@ -23030,7 +23034,7 @@
    "score": 28.636363636363637
   },
   "start_utc": "2026-12-06T23:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401937099": {
@@ -23048,7 +23052,7 @@
    "away_rank": null,
    "away_record": "7-15",
    "conference": false,
-   "detail": "Sun, December 6th at 6:00 PM EST",
+   "detail": "8:36 - 1st Quarter",
    "home_rank": null,
    "home_record": "12-10",
    "neutral": false
@@ -23079,7 +23083,7 @@
    "score": 25.909090909090907
   },
   "start_utc": "2026-12-06T23:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401937100": {
