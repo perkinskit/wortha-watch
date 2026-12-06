@@ -5077,7 +5077,11 @@
   },
   "start_utc": "2026-12-06T03:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "Ygn13xWQnp0",
+   "published": "2026-12-06T05:37:48Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  },
  "401909834": {
