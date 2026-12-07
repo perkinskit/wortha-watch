@@ -14473,7 +14473,7 @@
   "start_utc": "2026-12-06T21:25:00+00:00",
   "status": "final",
   "video": null,
-  "video_attempts": 2
+  "video_attempts": 3
  },
  "401873106": {
   "away": {
@@ -14540,7 +14540,11 @@
   },
   "start_utc": "2026-12-06T21:25:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "1ptu5AHC09w",
+   "published": "2026-12-07T00:49:57Z",
+   "source": "youtube"
+  },
   "video_attempts": 2
  },
  "401873107": {
