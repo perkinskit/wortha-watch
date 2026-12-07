@@ -30618,7 +30618,7 @@
    "away_rank": 99,
    "away_record": "19-7-3",
    "conference": false,
-   "detail": "Mon, December 7th at 1:00 PM EST",
+   "detail": "12:29 - 1st Period",
    "home_rank": 99,
    "home_record": "14-10-5",
    "neutral": false
@@ -30649,7 +30649,7 @@
    "score": 48.88888888888889
   },
   "start_utc": "2026-12-07T18:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401892878": {
