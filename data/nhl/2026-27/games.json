@@ -30328,11 +30328,11 @@
   "date_et": "2026-12-06",
   "espn": {
    "away_rank": 99,
-   "away_record": "19-9-3",
+   "away_record": "20-9-3",
    "conference": false,
-   "detail": "End of 3rd Period",
+   "detail": "Final",
    "home_rank": 99,
-   "home_record": "15-10-5",
+   "home_record": "15-11-5",
    "neutral": false
   },
   "home": {
@@ -30349,20 +30349,39 @@
    "day": "Sun",
    "time": "7 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.7088122605363985,
+   "drama": 0.5793670893683263,
+   "finish": 0.07628281733197391,
+   "max_swing": 0.39288163556764705,
+   "n_plays": 261,
+   "ot": false,
+   "volatility": 2.1602533372482804
+  },
   "period": "2026-12-06",
   "period_label": "Dec 6",
   "period_sort": "2026-12-06",
-  "result": null,
+  "result": {
+   "away": 2,
+   "detail": "Final",
+   "home": 1
+  },
+  "scored_at": "2026-12-07T03:07:28.133869+00:00",
   "season": "2026-27",
+  "source": {
+   "p0": 0.526,
+   "total": 5.5,
+   "wp": "poisson-model"
+  },
   "stakes": {
    "away_rec": "17-11",
    "home_rec": "14-13",
    "score": 48.769841269841265
   },
   "start_utc": "2026-12-07T00:00:00+00:00",
-  "status": "live",
-  "video": null
+  "status": "final",
+  "video": null,
+  "video_attempts": 1
  },
  "401892874": {
   "away": {
@@ -30429,7 +30448,11 @@
   },
   "start_utc": "2026-12-07T00:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "s4coioNiXSw",
+   "published": "2026-12-07T03:01:24Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  },
  "401892875": {
@@ -30447,7 +30470,7 @@
    "away_rank": 99,
    "away_record": "14-12-5",
    "conference": false,
-   "detail": "End of 2nd Period",
+   "detail": "12:46 - 3rd Period",
    "home_rank": 99,
    "home_record": "13-15-2",
    "neutral": false
@@ -30496,7 +30519,7 @@
    "away_rank": 99,
    "away_record": "13-11-5",
    "conference": false,
-   "detail": "1:12 - 2nd Period",
+   "detail": "20:00 - 3rd Period",
    "home_rank": 99,
    "home_record": "13-12-2",
    "neutral": false

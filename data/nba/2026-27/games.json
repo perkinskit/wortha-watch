@@ -23212,7 +23212,11 @@
   },
   "start_utc": "2026-12-07T00:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "tLZRkWccOa4",
+   "published": "2026-12-07T02:56:45Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  },
  "401937101": {
@@ -23278,7 +23282,11 @@
   },
   "start_utc": "2026-12-07T00:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "wSxeehGIQNQ",
+   "published": "2026-12-07T03:01:53Z",
+   "source": "youtube"
+  },
   "video_attempts": 2
  },
  "401937102": {
@@ -23296,7 +23304,7 @@
    "away_rank": null,
    "away_record": "2-19",
    "conference": false,
-   "detail": "8:11 - 2nd Quarter",
+   "detail": "Halftime",
    "home_rank": null,
    "home_record": "11-9",
    "neutral": false
