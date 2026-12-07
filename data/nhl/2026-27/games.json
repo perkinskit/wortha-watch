@@ -30525,7 +30525,7 @@
   "start_utc": "2026-12-07T01:00:00+00:00",
   "status": "final",
   "video": null,
-  "video_attempts": 1
+  "video_attempts": 2
  },
  "401892876": {
   "away": {
@@ -30592,7 +30592,11 @@
   },
   "start_utc": "2026-12-07T01:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "FL9r5cr-gec",
+   "published": "2026-12-07T04:06:22Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  }
 }
