@@ -42781,6 +42781,58 @@
   "status": "final",
   "video": null
  },
+ "401862844": {
+  "away": {
+   "abbr": "NAVY",
+   "alt": "#b5a67c",
+   "color": "#00225b",
+   "id": "2426",
+   "name": "Navy Midshipmen",
+   "nick": "Midshipmen",
+   "short": "Navy"
+  },
+  "date_et": "2026-12-12",
+  "espn": {
+   "away_rank": 99,
+   "away_record": "5-6",
+   "conference": true,
+   "detail": "Sat, December 12th at 3:00 PM EST",
+   "home_rank": 99,
+   "home_record": "6-5",
+   "neutral": true
+  },
+  "home": {
+   "abbr": "ARMY",
+   "alt": "#d3bc8d",
+   "color": "#000000",
+   "id": "349",
+   "name": "Army Black Knights",
+   "nick": "Black Knights",
+   "short": "Army"
+  },
+  "id": "401862844",
+  "labels": {
+   "day": "Sat",
+   "time": "3 PM ET"
+  },
+  "metrics": null,
+  "period": "week-15",
+  "period_label": "Week 15",
+  "period_sort": 15,
+  "result": null,
+  "season": "2026",
+  "stakes": {
+   "away_rec": "5-6",
+   "conference": true,
+   "division": true,
+   "home_rec": "6-5",
+   "ranked": [],
+   "score": 45.0
+  },
+  "start_utc": "2026-12-12T20:00:00+00:00",
+  "status": "pending",
+  "video": null
+ },
  "401864424": {
   "away": {
    "abbr": "MRMK",

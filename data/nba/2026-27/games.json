@@ -23358,5 +23358,201 @@
    "source": "youtube"
   },
   "video_attempts": 1
+ },
+ "401937103": {
+  "away": {
+   "abbr": "MIA",
+   "alt": "#000000",
+   "color": "#98002e",
+   "id": "14",
+   "name": "Miami Heat",
+   "nick": "Heat",
+   "short": "Miami"
+  },
+  "date_et": "2026-12-07",
+  "espn": {
+   "away_rank": null,
+   "away_record": "14-7",
+   "conference": false,
+   "detail": "Mon, December 7th at 7:00 PM EST",
+   "home_rank": null,
+   "home_record": "8-14",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "IND",
+   "alt": "#ffd520",
+   "color": "#0c2340",
+   "id": "11",
+   "name": "Indiana Pacers",
+   "nick": "Pacers",
+   "short": "Indiana"
+  },
+  "id": "401937103",
+  "labels": {
+   "day": "Mon",
+   "time": "7 PM ET"
+  },
+  "metrics": null,
+  "period": "2026-12-07",
+  "period_label": "Dec 7",
+  "period_sort": "2026-12-07",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "14-7",
+   "home_rec": "8-14",
+   "score": 30.909090909090907
+  },
+  "start_utc": "2026-12-08T00:00:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401937104": {
+  "away": {
+   "abbr": "CHA",
+   "alt": "#1d1060",
+   "color": "#008ca8",
+   "id": "30",
+   "name": "Charlotte Hornets",
+   "nick": "Hornets",
+   "short": "Charlotte"
+  },
+  "date_et": "2026-12-07",
+  "espn": {
+   "away_rank": null,
+   "away_record": "5-15",
+   "conference": false,
+   "detail": "Mon, December 7th at 7:30 PM EST",
+   "home_rank": null,
+   "home_record": "8-13",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "TOR",
+   "alt": "#000000",
+   "color": "#d91244",
+   "id": "28",
+   "name": "Toronto Raptors",
+   "nick": "Raptors",
+   "short": "Toronto"
+  },
+  "id": "401937104",
+  "labels": {
+   "day": "Mon",
+   "time": "7:30 PM ET"
+  },
+  "metrics": null,
+  "period": "2026-12-07",
+  "period_label": "Dec 7",
+  "period_sort": "2026-12-07",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "5-15",
+   "home_rec": "8-13",
+   "score": 18.928571428571427
+  },
+  "start_utc": "2026-12-08T00:30:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401937105": {
+  "away": {
+   "abbr": "BKN",
+   "alt": "#ffffff",
+   "color": "#000000",
+   "id": "17",
+   "name": "Brooklyn Nets",
+   "nick": "Nets",
+   "short": "Brooklyn"
+  },
+  "date_et": "2026-12-07",
+  "espn": {
+   "away_rank": null,
+   "away_record": "6-15",
+   "conference": false,
+   "detail": "Mon, December 7th at 8:00 PM EST",
+   "home_rank": null,
+   "home_record": "8-13",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "CHI",
+   "alt": "#000000",
+   "color": "#ce1141",
+   "id": "4",
+   "name": "Chicago Bulls",
+   "nick": "Bulls",
+   "short": "Chicago"
+  },
+  "id": "401937105",
+  "labels": {
+   "day": "Mon",
+   "time": "8 PM ET"
+  },
+  "metrics": null,
+  "period": "2026-12-07",
+  "period_label": "Dec 7",
+  "period_sort": "2026-12-07",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "6-15",
+   "home_rec": "8-13",
+   "score": 20.0
+  },
+  "start_utc": "2026-12-08T01:00:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401937106": {
+  "away": {
+   "abbr": "GS",
+   "alt": "#1d428a",
+   "color": "#fdb927",
+   "id": "9",
+   "name": "Golden State Warriors",
+   "nick": "Warriors",
+   "short": "Golden State"
+  },
+  "date_et": "2026-12-07",
+  "espn": {
+   "away_rank": null,
+   "away_record": "11-10",
+   "conference": false,
+   "detail": "Mon, December 7th at 8:00 PM EST",
+   "home_rank": null,
+   "home_record": "7-16",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "NO",
+   "alt": "#b4975a",
+   "color": "#0a2240",
+   "id": "3",
+   "name": "New Orleans Pelicans",
+   "nick": "Pelicans",
+   "short": "New Orleans"
+  },
+  "id": "401937106",
+  "labels": {
+   "day": "Mon",
+   "time": "8 PM ET"
+  },
+  "metrics": null,
+  "period": "2026-12-07",
+  "period_label": "Dec 7",
+  "period_sort": "2026-12-07",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "11-10",
+   "home_rec": "7-16",
+   "score": 24.84472049689441
+  },
+  "start_utc": "2026-12-08T01:00:00+00:00",
+  "status": "pending",
+  "video": null
  }
 }

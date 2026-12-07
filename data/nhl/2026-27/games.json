@@ -30602,5 +30602,201 @@
    "source": "youtube"
   },
   "video_attempts": 1
+ },
+ "401892877": {
+  "away": {
+   "abbr": "COL",
+   "alt": "#005ea3",
+   "color": "#860038",
+   "id": "17",
+   "name": "Colorado Avalanche",
+   "nick": "Avalanche",
+   "short": "Colorado"
+  },
+  "date_et": "2026-12-07",
+  "espn": {
+   "away_rank": 99,
+   "away_record": "19-7-3",
+   "conference": false,
+   "detail": "Mon, December 7th at 1:00 PM EST",
+   "home_rank": 99,
+   "home_record": "14-10-5",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "NYI",
+   "alt": "#f47d31",
+   "color": "#00529b",
+   "id": "12",
+   "name": "New York Islanders",
+   "nick": "Islanders",
+   "short": "New York"
+  },
+  "id": "401892877",
+  "labels": {
+   "day": "Mon",
+   "time": "1 PM ET"
+  },
+  "metrics": null,
+  "period": "2026-12-07",
+  "period_label": "Dec 7",
+  "period_sort": "2026-12-07",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "17-10",
+   "home_rec": "13-13",
+   "score": 48.88888888888889
+  },
+  "start_utc": "2026-12-07T18:00:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401892878": {
+  "away": {
+   "abbr": "CBJ",
+   "alt": "#e31937",
+   "color": "#002d62",
+   "id": "29",
+   "name": "Columbus Blue Jackets",
+   "nick": "Blue Jackets",
+   "short": "Columbus"
+  },
+  "date_et": "2026-12-07",
+  "espn": {
+   "away_rank": 99,
+   "away_record": "12-14-1",
+   "conference": false,
+   "detail": "Mon, December 7th at 7:00 PM EST",
+   "home_rank": 99,
+   "home_record": "17-9-2",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "TB",
+   "alt": "#ffffff",
+   "color": "#003e7e",
+   "id": "20",
+   "name": "Tampa Bay Lightning",
+   "nick": "Lightning",
+   "short": "Tampa Bay"
+  },
+  "id": "401892878",
+  "labels": {
+   "day": "Mon",
+   "time": "7 PM ET"
+  },
+  "metrics": null,
+  "period": "2026-12-07",
+  "period_label": "Dec 7",
+  "period_sort": "2026-12-07",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "11-14",
+   "home_rec": "15-10",
+   "score": 31.200000000000003
+  },
+  "start_utc": "2026-12-08T00:00:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401892879": {
+  "away": {
+   "abbr": "NJ",
+   "alt": "#000000",
+   "color": "#e30b2b",
+   "id": "11",
+   "name": "New Jersey Devils",
+   "nick": "Devils",
+   "short": "New Jersey"
+  },
+  "date_et": "2026-12-07",
+  "espn": {
+   "away_rank": 99,
+   "away_record": "22-8-0",
+   "conference": false,
+   "detail": "Mon, December 7th at 7:00 PM EST",
+   "home_rank": 99,
+   "home_record": "15-12-2",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "NYR",
+   "alt": "#e51937",
+   "color": "#0056ae",
+   "id": "13",
+   "name": "New York Rangers",
+   "nick": "Rangers",
+   "short": "New York"
+  },
+  "id": "401892879",
+  "labels": {
+   "day": "Mon",
+   "time": "7 PM ET"
+  },
+  "metrics": null,
+  "period": "2026-12-07",
+  "period_label": "Dec 7",
+  "period_sort": "2026-12-07",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "21-6",
+   "home_rec": "11-13",
+   "score": 37.083333333333336
+  },
+  "start_utc": "2026-12-08T00:00:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401892880": {
+  "away": {
+   "abbr": "WSH",
+   "alt": "#0b1f41",
+   "color": "#d71830",
+   "id": "23",
+   "name": "Washington Capitals",
+   "nick": "Capitals",
+   "short": "Washington"
+  },
+  "date_et": "2026-12-07",
+  "espn": {
+   "away_rank": 99,
+   "away_record": "14-13-0",
+   "conference": false,
+   "detail": "Mon, December 7th at 9:00 PM EST",
+   "home_rank": 99,
+   "home_record": "6-24-2",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "VAN",
+   "alt": "#008752",
+   "color": "#003e7e",
+   "id": "22",
+   "name": "Vancouver Canucks",
+   "nick": "Canucks",
+   "short": "Vancouver"
+  },
+  "id": "401892880",
+  "labels": {
+   "day": "Mon",
+   "time": "9 PM ET"
+  },
+  "metrics": null,
+  "period": "2026-12-07",
+  "period_label": "Dec 7",
+  "period_sort": "2026-12-07",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "13-12",
+   "home_rec": "4-24",
+   "score": 19.885714285714286
+  },
+  "start_utc": "2026-12-08T02:00:00+00:00",
+  "status": "pending",
+  "video": null
  }
 }
