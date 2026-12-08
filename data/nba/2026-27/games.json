@@ -22869,6 +22869,104 @@
    "source": "youtube"
   }
  },
+ "401937079": {
+  "away": {
+   "abbr": "BOS",
+   "alt": "#ffffff",
+   "color": "#008348",
+   "id": "2",
+   "name": "Boston Celtics",
+   "nick": "Celtics",
+   "short": "Boston"
+  },
+  "date_et": "2026-12-08",
+  "espn": {
+   "away_rank": null,
+   "away_record": "15-8",
+   "conference": false,
+   "detail": "Tue, December 8th at 7:00 PM EST",
+   "home_rank": null,
+   "home_record": "14-8",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "ATL",
+   "alt": "#fdb927",
+   "color": "#c8102e",
+   "id": "1",
+   "name": "Atlanta Hawks",
+   "nick": "Hawks",
+   "short": "Atlanta"
+  },
+  "id": "401937079",
+  "labels": {
+   "day": "Tue",
+   "time": "7 PM ET"
+  },
+  "metrics": null,
+  "period": "2026-12-08",
+  "period_label": "Dec 8",
+  "period_sort": "2026-12-08",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "15-8",
+   "home_rec": "14-8",
+   "score": 53.656126482213445
+  },
+  "start_utc": "2026-12-09T00:00:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401937080": {
+  "away": {
+   "abbr": "SA",
+   "alt": "#c4ced4",
+   "color": "#000000",
+   "id": "24",
+   "name": "San Antonio Spurs",
+   "nick": "Spurs",
+   "short": "San Antonio"
+  },
+  "date_et": "2026-12-08",
+  "espn": {
+   "away_rank": null,
+   "away_record": "19-5",
+   "conference": false,
+   "detail": "Tue, December 8th at 9:30 PM EST",
+   "home_rank": null,
+   "home_record": "16-8",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "MEM",
+   "alt": "#12173f",
+   "color": "#5d76a9",
+   "id": "29",
+   "name": "Memphis Grizzlies",
+   "nick": "Grizzlies",
+   "short": "Memphis"
+  },
+  "id": "401937080",
+  "labels": {
+   "day": "Tue",
+   "time": "9:30 PM ET"
+  },
+  "metrics": null,
+  "period": "2026-12-08",
+  "period_label": "Dec 8",
+  "period_sort": "2026-12-08",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "19-5",
+   "home_rec": "16-8",
+   "score": 58.75
+  },
+  "start_utc": "2026-12-09T02:30:00+00:00",
+  "status": "pending",
+  "video": null
+ },
  "401937096": {
   "away": {
    "abbr": "PHX",
