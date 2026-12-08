@@ -23374,7 +23374,7 @@
    "away_rank": null,
    "away_record": "14-7",
    "conference": false,
-   "detail": "6:49 - 1st Quarter",
+   "detail": "8:42 - 2nd Quarter",
    "home_rank": null,
    "home_record": "8-14",
    "neutral": false
@@ -23423,7 +23423,7 @@
    "away_rank": null,
    "away_record": "5-15",
    "conference": false,
-   "detail": "Mon, December 7th at 7:30 PM EST",
+   "detail": "11:11 - 1st Quarter",
    "home_rank": null,
    "home_record": "8-13",
    "neutral": false
@@ -23454,7 +23454,7 @@
    "score": 18.928571428571427
   },
   "start_utc": "2026-12-08T00:30:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401937105": {
