@@ -30956,7 +30956,11 @@
   },
   "start_utc": "2026-12-09T00:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "RrywTeR8nk8",
+   "published": "2026-12-09T03:17:34Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  },
  "401892882": {
@@ -31096,7 +31100,11 @@
   },
   "start_utc": "2026-12-09T00:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "AcQTiruicFo",
+   "published": "2026-12-09T03:10:05Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  },
  "401892884": {
@@ -31112,11 +31120,11 @@
   "date_et": "2026-12-08",
   "espn": {
    "away_rank": 99,
-   "away_record": "12-17-2",
+   "away_record": "12-18-2",
    "conference": false,
-   "detail": "End of 3rd Period",
+   "detail": "Final",
    "home_rank": 99,
-   "home_record": "11-17-2",
+   "home_record": "12-17-2",
    "neutral": false
   },
   "home": {
@@ -31133,20 +31141,42 @@
    "day": "Tue",
    "time": "7:30 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.10775862068965517,
+   "drama": 0.4990490474116518,
+   "finish": 0.21234997360865165,
+   "max_swing": 0.3545290778913962,
+   "n_plays": 232,
+   "ot": false,
+   "volatility": 2.066347379628411
+  },
   "period": "2026-12-08",
   "period_label": "Dec 8",
   "period_sort": "2026-12-08",
-  "result": null,
+  "result": {
+   "away": 3,
+   "detail": "Final",
+   "home": 5
+  },
+  "scored_at": "2026-12-09T03:23:22.841359+00:00",
   "season": "2026-27",
+  "source": {
+   "p0": 0.685,
+   "total": 6.5,
+   "wp": "poisson-model"
+  },
   "stakes": {
    "away_rec": "11-16",
    "home_rec": "9-18",
    "score": 22.22222222222222
   },
   "start_utc": "2026-12-09T00:30:00+00:00",
-  "status": "live",
-  "video": null
+  "status": "final",
+  "video": {
+   "id": "y6VctJtUiGU",
+   "published": "2026-12-09T03:21:43Z",
+   "source": "youtube"
+  }
  },
  "401892885": {
   "away": {
@@ -31213,7 +31243,11 @@
   },
   "start_utc": "2026-12-09T00:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "5pZc_AimrXM",
+   "published": "2026-12-09T03:12:51Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  },
  "401892886": {
@@ -31231,7 +31265,7 @@
    "away_rank": 99,
    "away_record": "20-7-3",
    "conference": false,
-   "detail": "End of 2nd Period",
+   "detail": "11:17 - 3rd Period",
    "home_rank": 99,
    "home_record": "16-11-3",
    "neutral": false
@@ -31352,7 +31386,7 @@
    "away_rank": 99,
    "away_record": "15-8-7",
    "conference": false,
-   "detail": "20:00 - 3rd Period",
+   "detail": "9:42 - 3rd Period",
    "home_rank": 99,
    "home_record": "12-17-2",
    "neutral": false
@@ -31401,7 +31435,7 @@
    "away_rank": 99,
    "away_record": "21-7-4",
    "conference": false,
-   "detail": "18:15 - 3rd Period",
+   "detail": "6:15 - 3rd Period",
    "home_rank": 99,
    "home_record": "21-5-6",
    "neutral": false
@@ -31450,7 +31484,7 @@
    "away_rank": 99,
    "away_record": "14-12-2",
    "conference": false,
-   "detail": "Tue, December 8th at 10:00 PM EST",
+   "detail": "11:21 - 1st Period",
    "home_rank": 99,
    "home_record": "13-17-3",
    "neutral": false
@@ -31481,7 +31515,7 @@
    "score": 26.0
   },
   "start_utc": "2026-12-09T03:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  }
 }
