@@ -31460,7 +31460,7 @@
   "start_utc": "2026-12-09T01:00:00+00:00",
   "status": "final",
   "video": null,
-  "video_attempts": 8
+  "video_attempts": 9
  },
  "401892889": {
   "away": {
@@ -31600,7 +31600,7 @@
   "start_utc": "2026-12-09T03:00:00+00:00",
   "status": "final",
   "video": null,
-  "video_attempts": 1
+  "video_attempts": 2
  },
  "401892891": {
   "away": {
