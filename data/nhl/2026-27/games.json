@@ -31460,7 +31460,7 @@
   "start_utc": "2026-12-09T01:00:00+00:00",
   "status": "final",
   "video": null,
-  "video_attempts": 3
+  "video_attempts": 4
  },
  "401892889": {
   "away": {
@@ -31549,7 +31549,7 @@
    "away_rank": 99,
    "away_record": "14-12-2",
    "conference": false,
-   "detail": "7:57 - 2nd Period",
+   "detail": "End of 2nd Period",
    "home_rank": 99,
    "home_record": "13-17-3",
    "neutral": false
