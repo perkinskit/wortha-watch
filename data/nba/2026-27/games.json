@@ -22884,7 +22884,7 @@
    "away_rank": null,
    "away_record": "15-8",
    "conference": false,
-   "detail": "Tue, December 8th at 7:00 PM EST",
+   "detail": "7:13 - 1st Quarter",
    "home_rank": null,
    "home_record": "14-8",
    "neutral": false
@@ -22915,7 +22915,7 @@
    "score": 53.656126482213445
   },
   "start_utc": "2026-12-09T00:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401937080": {
