@@ -31625,7 +31625,7 @@
    "away_rank": 99,
    "away_record": "10-16-3",
    "conference": false,
-   "detail": "11:06 - 1st Period",
+   "detail": "0:39 - 1st Period",
    "home_rank": 99,
    "home_record": "23-8-0",
    "neutral": false
@@ -31674,7 +31674,7 @@
    "away_rank": 99,
    "away_record": "11-15-5",
    "conference": false,
-   "detail": "Wed, December 9th at 7:30 PM EST",
+   "detail": "19:32 - 1st Period",
    "home_rank": 99,
    "home_record": "18-9-2",
    "neutral": false
@@ -31705,7 +31705,7 @@
    "score": 29.615384615384617
   },
   "start_utc": "2026-12-10T00:30:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401892893": {
