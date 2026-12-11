@@ -24442,7 +24442,11 @@
   },
   "start_utc": "2026-12-11T03:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "SieaDZD8-LM",
+   "published": "2026-12-11T06:08:52Z",
+   "source": "youtube"
+  },
   "video_attempts": 2
  },
  "401937116": {
@@ -24579,7 +24583,7 @@
   "start_utc": "2026-12-11T03:30:00+00:00",
   "status": "final",
   "video": null,
-  "video_attempts": 1
+  "video_attempts": 2
  },
  "401938680": {
   "away": {
