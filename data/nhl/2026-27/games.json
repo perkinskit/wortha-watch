@@ -31837,11 +31837,11 @@
   "date_et": "2026-12-10",
   "espn": {
    "away_rank": 99,
-   "away_record": "22-7-4",
+   "away_record": "23-7-4",
    "conference": false,
-   "detail": "18:33 - 3rd Period",
+   "detail": "Final",
    "home_rank": 99,
-   "home_record": "13-12-5",
+   "home_record": "13-13-5",
    "neutral": false
   },
   "home": {
@@ -31858,20 +31858,42 @@
    "day": "Thu",
    "time": "7 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.6706827309236948,
+   "drama": 0.06079115919676591,
+   "finish": 0.004074378324038987,
+   "max_swing": 0.14875018704326132,
+   "n_plays": 249,
+   "ot": false,
+   "volatility": 0.7624278141944091
+  },
   "period": "2026-12-10",
   "period_label": "Dec 10",
   "period_sort": "2026-12-10",
-  "result": null,
+  "result": {
+   "away": 3,
+   "detail": "Final",
+   "home": 1
+  },
+  "scored_at": "2026-12-11T05:48:23.898306+00:00",
   "season": "2026-27",
+  "source": {
+   "p0": 0.449,
+   "total": 6.5,
+   "wp": "poisson-model"
+  },
   "stakes": {
    "away_rec": "20-10",
    "home_rec": "11-16",
    "score": 32.22222222222222
   },
   "start_utc": "2026-12-11T00:00:00+00:00",
-  "status": "live",
-  "video": null
+  "status": "final",
+  "video": {
+   "id": "4aZEYrH9Tho",
+   "published": "2026-12-11T02:59:46Z",
+   "source": "youtube"
+  }
  },
  "401892895": {
   "away": {
@@ -31886,11 +31908,11 @@
   "date_et": "2026-12-10",
   "espn": {
    "away_rank": 99,
-   "away_record": "14-16-2",
+   "away_record": "15-16-2",
    "conference": false,
-   "detail": "17:09 - 3rd Period",
+   "detail": "Final/OT",
    "home_rank": 99,
-   "home_record": "15-12-5",
+   "home_record": "15-12-6",
    "neutral": false
   },
   "home": {
@@ -31907,20 +31929,42 @@
    "day": "Thu",
    "time": "7 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.8477366255144033,
+   "drama": 1.3975550306526006,
+   "finish": 0.7900414330258504,
+   "max_swing": 0.5868375072801397,
+   "n_plays": 243,
+   "ot": true,
+   "volatility": 3.809386036538929
+  },
   "period": "2026-12-10",
   "period_label": "Dec 10",
   "period_sort": "2026-12-10",
-  "result": null,
+  "result": {
+   "away": 4,
+   "detail": "Final/OT",
+   "home": 3
+  },
+  "scored_at": "2026-12-11T05:48:24.194485+00:00",
   "season": "2026-27",
+  "source": {
+   "p0": 0.645,
+   "total": 6.5,
+   "wp": "poisson-model"
+  },
   "stakes": {
    "away_rec": "12-18",
    "home_rec": "14-15",
    "score": 26.482758620689655
   },
   "start_utc": "2026-12-11T00:00:00+00:00",
-  "status": "live",
-  "video": null
+  "status": "final",
+  "video": {
+   "id": "0bANDZHdbNc",
+   "published": "2026-12-11T03:03:28Z",
+   "source": "youtube"
+  }
  },
  "401892896": {
   "away": {
@@ -31935,11 +31979,11 @@
   "date_et": "2026-12-10",
   "espn": {
    "away_rank": 99,
-   "away_record": "19-7-6",
+   "away_record": "19-8-6",
    "conference": false,
-   "detail": "18:18 - 3rd Period",
+   "detail": "Final",
    "home_rank": 99,
-   "home_record": "21-9-3",
+   "home_record": "22-9-3",
    "neutral": false
   },
   "home": {
@@ -31956,20 +32000,42 @@
    "day": "Thu",
    "time": "7 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.7566371681415929,
+   "drama": 0.32240314043238205,
+   "finish": 0.003237910081498837,
+   "max_swing": 0.21681064526227245,
+   "n_plays": 226,
+   "ot": false,
+   "volatility": 1.9047439843922378
+  },
   "period": "2026-12-10",
   "period_label": "Dec 10",
   "period_sort": "2026-12-10",
-  "result": null,
+  "result": {
+   "away": 2,
+   "detail": "Final",
+   "home": 5
+  },
+  "scored_at": "2026-12-11T05:48:24.483320+00:00",
   "season": "2026-27",
+  "source": {
+   "p0": 0.532,
+   "total": 5.5,
+   "wp": "poisson-model"
+  },
   "stakes": {
    "away_rec": "16-12",
    "home_rec": "19-11",
    "score": 51.14285714285714
   },
   "start_utc": "2026-12-11T00:00:00+00:00",
-  "status": "live",
-  "video": null
+  "status": "final",
+  "video": {
+   "id": "ZbPwmu9Og-4",
+   "published": "2026-12-11T02:55:14Z",
+   "source": "youtube"
+  }
  },
  "401892897": {
   "away": {
@@ -31984,11 +32050,11 @@
   "date_et": "2026-12-10",
   "espn": {
    "away_rank": 99,
-   "away_record": "17-11-1",
+   "away_record": "18-11-1",
    "conference": false,
-   "detail": "End of 2nd Period",
+   "detail": "Final",
    "home_rank": 99,
-   "home_record": "17-9-3",
+   "home_record": "17-10-3",
    "neutral": false
   },
   "home": {
@@ -32005,20 +32071,42 @@
    "day": "Thu",
    "time": "7 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.5330578512396694,
+   "drama": 0.15615088714967817,
+   "finish": 3.189858798714532e-05,
+   "max_swing": 0.18176797905692602,
+   "n_plays": 242,
+   "ot": false,
+   "volatility": 1.2652936321399193
+  },
   "period": "2026-12-10",
   "period_label": "Dec 10",
   "period_sort": "2026-12-10",
-  "result": null,
+  "result": {
+   "away": 5,
+   "detail": "Final",
+   "home": 1
+  },
+  "scored_at": "2026-12-11T05:48:24.817105+00:00",
   "season": "2026-27",
+  "source": {
+   "p0": 0.6,
+   "total": 5.5,
+   "wp": "poisson-model"
+  },
   "stakes": {
    "away_rec": "15-10",
    "home_rec": "15-11",
    "score": 50.3076923076923
   },
   "start_utc": "2026-12-11T00:00:00+00:00",
-  "status": "live",
-  "video": null
+  "status": "final",
+  "video": {
+   "id": "-Sp8OaXW5F8",
+   "published": "2026-12-11T03:12:05Z",
+   "source": "youtube"
+  }
  },
  "401892898": {
   "away": {
@@ -32033,11 +32121,11 @@
   "date_et": "2026-12-10",
   "espn": {
    "away_rank": 99,
-   "away_record": "12-17-2",
+   "away_record": "12-18-2",
    "conference": false,
-   "detail": "End of 2nd Period",
+   "detail": "Final",
    "home_rank": 99,
-   "home_record": "18-10-3",
+   "home_record": "19-10-3",
    "neutral": false
   },
   "home": {
@@ -32054,20 +32142,42 @@
    "day": "Thu",
    "time": "7 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.9126984126984127,
+   "drama": 0.23748164787823234,
+   "finish": 0.02457619496498844,
+   "max_swing": 0.3468943222027724,
+   "n_plays": 252,
+   "ot": false,
+   "volatility": 0.8975178194990263
+  },
   "period": "2026-12-10",
   "period_label": "Dec 10",
   "period_sort": "2026-12-10",
-  "result": null,
+  "result": {
+   "away": 0,
+   "detail": "Final",
+   "home": 2
+  },
+  "scored_at": "2026-12-11T05:48:25.131845+00:00",
   "season": "2026-27",
+  "source": {
+   "p0": 0.637,
+   "total": 6.5,
+   "wp": "poisson-model"
+  },
   "stakes": {
    "away_rec": "10-18",
    "home_rec": "16-11",
    "score": 28.492063492063494
   },
   "start_utc": "2026-12-11T00:00:00+00:00",
-  "status": "live",
-  "video": null
+  "status": "final",
+  "video": {
+   "id": "aPgt_hTVn4Y",
+   "published": "2026-12-11T03:06:48Z",
+   "source": "youtube"
+  }
  },
  "401892899": {
   "away": {
@@ -32082,11 +32192,11 @@
   "date_et": "2026-12-10",
   "espn": {
    "away_rank": 99,
-   "away_record": "13-17-2",
+   "away_record": "14-17-2",
    "conference": false,
-   "detail": "18:37 - 3rd Period",
+   "detail": "Final",
    "home_rank": 99,
-   "home_record": "14-10-6",
+   "home_record": "14-11-6",
    "neutral": false
   },
   "home": {
@@ -32103,20 +32213,42 @@
    "day": "Thu",
    "time": "7 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.4344569288389513,
+   "drama": 0.1642684358852076,
+   "finish": 0.05435808420357309,
+   "max_swing": 0.20092347321314552,
+   "n_plays": 267,
+   "ot": false,
+   "volatility": 1.5749453825908357
+  },
   "period": "2026-12-10",
   "period_label": "Dec 10",
   "period_sort": "2026-12-10",
-  "result": null,
+  "result": {
+   "away": 3,
+   "detail": "Final",
+   "home": 2
+  },
+  "scored_at": "2026-12-11T05:48:25.439221+00:00",
   "season": "2026-27",
+  "source": {
+   "p0": 0.616,
+   "total": 5.5,
+   "wp": "poisson-model"
+  },
   "stakes": {
    "away_rec": "13-16",
    "home_rec": "13-14",
    "score": 27.892720306513407
   },
   "start_utc": "2026-12-11T00:00:00+00:00",
-  "status": "live",
-  "video": null
+  "status": "final",
+  "video": {
+   "id": "OG_l5RrNa3A",
+   "published": "2026-12-11T02:59:54Z",
+   "source": "youtube"
+  }
  },
  "401892900": {
   "away": {
@@ -32131,11 +32263,11 @@
   "date_et": "2026-12-10",
   "espn": {
    "away_rank": 99,
-   "away_record": "21-6-6",
+   "away_record": "21-7-6",
    "conference": false,
-   "detail": "End of 2nd Period",
+   "detail": "Final",
    "home_rank": 99,
-   "home_record": "13-14-1",
+   "home_record": "14-14-1",
    "neutral": false
   },
   "home": {
@@ -32152,20 +32284,42 @@
    "day": "Thu",
    "time": "7 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.48484848484848486,
+   "drama": 0.25120832218322764,
+   "finish": 0.007377342788359955,
+   "max_swing": 0.18257584692821283,
+   "n_plays": 264,
+   "ot": false,
+   "volatility": 2.2322731811327845
+  },
   "period": "2026-12-10",
   "period_label": "Dec 10",
   "period_sort": "2026-12-10",
-  "result": null,
+  "result": {
+   "away": 4,
+   "detail": "Final",
+   "home": 7
+  },
+  "scored_at": "2026-12-11T05:48:25.762410+00:00",
   "season": "2026-27",
+  "source": {
+   "p0": 0.449,
+   "total": 5.5,
+   "wp": "poisson-model"
+  },
   "stakes": {
    "away_rec": "19-11",
    "home_rec": "12-14",
    "score": 32.84615384615385
   },
   "start_utc": "2026-12-11T00:00:00+00:00",
-  "status": "live",
-  "video": null
+  "status": "final",
+  "video": {
+   "id": "pAI_xUV3GBw",
+   "published": "2026-12-11T03:04:58Z",
+   "source": "youtube"
+  }
  },
  "401892901": {
   "away": {
@@ -32180,11 +32334,11 @@
   "date_et": "2026-12-10",
   "espn": {
    "away_rank": 99,
-   "away_record": "12-18-2",
+   "away_record": "12-19-2",
    "conference": false,
-   "detail": "14:49 - 3rd Period",
+   "detail": "Final",
    "home_rank": 99,
-   "home_record": "15-13-5",
+   "home_record": "16-13-5",
    "neutral": false
   },
   "home": {
@@ -32201,20 +32355,42 @@
    "day": "Thu",
    "time": "7 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.6818181818181818,
+   "drama": 0.3999650830079643,
+   "finish": 0.03186508539458322,
+   "max_swing": 0.2880028192338536,
+   "n_plays": 242,
+   "ot": false,
+   "volatility": 2.0948267808433427
+  },
   "period": "2026-12-10",
   "period_label": "Dec 10",
   "period_sort": "2026-12-10",
-  "result": null,
+  "result": {
+   "away": 2,
+   "detail": "Final",
+   "home": 5
+  },
+  "scored_at": "2026-12-11T05:48:26.119143+00:00",
   "season": "2026-27",
+  "source": {
+   "p0": 0.664,
+   "total": 6.5,
+   "wp": "poisson-model"
+  },
   "stakes": {
    "away_rec": "11-17",
    "home_rec": "13-17",
    "score": 24.785714285714285
   },
   "start_utc": "2026-12-11T00:00:00+00:00",
-  "status": "live",
-  "video": null
+  "status": "final",
+  "video": {
+   "id": "63TUg4WN1AI",
+   "published": "2026-12-11T03:06:30Z",
+   "source": "youtube"
+  }
  },
  "401892902": {
   "away": {
@@ -32229,11 +32405,11 @@
   "date_et": "2026-12-10",
   "espn": {
    "away_rank": 99,
-   "away_record": "17-11-3",
+   "away_record": "17-12-3",
    "conference": false,
-   "detail": "Thu, December 10th at 9:00 PM EST",
+   "detail": "Final",
    "home_rank": 99,
-   "home_record": "16-13-3",
+   "home_record": "17-13-3",
    "neutral": false
   },
   "home": {
@@ -32250,20 +32426,42 @@
    "day": "Thu",
    "time": "9 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.6345381526104418,
+   "drama": 0.09683932023937374,
+   "finish": 0.07509592201062118,
+   "max_swing": 0.17154597951570005,
+   "n_plays": 249,
+   "ot": false,
+   "volatility": 1.0348077052482587
+  },
   "period": "2026-12-10",
   "period_label": "Dec 10",
   "period_sort": "2026-12-10",
-  "result": null,
+  "result": {
+   "away": 1,
+   "detail": "Final",
+   "home": 3
+  },
+  "scored_at": "2026-12-11T05:48:26.426733+00:00",
   "season": "2026-27",
+  "source": {
+   "p0": 0.604,
+   "total": 6.5,
+   "wp": "poisson-model"
+  },
   "stakes": {
    "away_rec": "16-12",
    "home_rec": "13-15",
    "score": 31.07142857142857
   },
   "start_utc": "2026-12-11T02:00:00+00:00",
-  "status": "pending",
-  "video": null
+  "status": "final",
+  "video": {
+   "id": "Myr_V7ATuis",
+   "published": "2026-12-11T05:12:22Z",
+   "source": "youtube"
+  }
  },
  "401892903": {
   "away": {
@@ -32278,11 +32476,11 @@
   "date_et": "2026-12-10",
   "espn": {
    "away_rank": 99,
-   "away_record": "15-9-7",
+   "away_record": "16-9-7",
    "conference": false,
-   "detail": "Thu, December 10th at 9:00 PM EST",
+   "detail": "Final",
    "home_rank": 99,
-   "home_record": "6-25-2",
+   "home_record": "6-26-2",
    "neutral": false
   },
   "home": {
@@ -32299,20 +32497,42 @@
    "day": "Thu",
    "time": "9 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.018018018018018018,
+   "drama": 0.027665464005141367,
+   "finish": 1.0428195331607659e-05,
+   "max_swing": 0.12318888824500093,
+   "n_plays": 222,
+   "ot": false,
+   "volatility": 0.3378603009965101
+  },
   "period": "2026-12-10",
   "period_label": "Dec 10",
   "period_sort": "2026-12-10",
-  "result": null,
+  "result": {
+   "away": 5,
+   "detail": "Final",
+   "home": 1
+  },
+  "scored_at": "2026-12-11T05:48:26.737893+00:00",
   "season": "2026-27",
+  "source": {
+   "p0": 0.3,
+   "total": 6.5,
+   "wp": "poisson-model"
+  },
   "stakes": {
    "away_rec": "14-14",
    "home_rec": "4-25",
    "score": 19.13793103448276
   },
   "start_utc": "2026-12-11T02:00:00+00:00",
-  "status": "pending",
-  "video": null
+  "status": "final",
+  "video": {
+   "id": "-_pDhCFm07U",
+   "published": "2026-12-11T05:19:10Z",
+   "source": "youtube"
+  }
  },
  "401892904": {
   "away": {
@@ -32327,11 +32547,11 @@
   "date_et": "2026-12-10",
   "espn": {
    "away_rank": 99,
-   "away_record": "15-13-0",
+   "away_record": "16-13-0",
    "conference": false,
-   "detail": "Thu, December 10th at 9:30 PM EST",
+   "detail": "Final",
    "home_rank": 99,
-   "home_record": "14-12-3",
+   "home_record": "14-13-3",
    "neutral": false
   },
   "home": {
@@ -32346,20 +32566,238 @@
   "id": "401892904",
   "labels": {
    "day": "Thu",
-   "time": "9:30 PM ET"
+   "time": "9:50 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.5128205128205128,
+   "drama": 0.14986499436160383,
+   "finish": 4.4986077238292686e-05,
+   "max_swing": 0.1844116753902494,
+   "n_plays": 234,
+   "ot": false,
+   "volatility": 1.1962969268676207
+  },
   "period": "2026-12-10",
   "period_label": "Dec 10",
   "period_sort": "2026-12-10",
-  "result": null,
+  "result": {
+   "away": 6,
+   "detail": "Final",
+   "home": 3
+  },
+  "scored_at": "2026-12-11T05:48:27.021611+00:00",
   "season": "2026-27",
+  "source": {
+   "p0": 0.369,
+   "total": 6.5,
+   "wp": "poisson-model"
+  },
   "stakes": {
    "away_rec": "14-12",
    "home_rec": "12-13",
    "score": 30.55384615384615
   },
-  "start_utc": "2026-12-11T02:30:00+00:00",
+  "start_utc": "2026-12-11T02:50:00+00:00",
+  "status": "final",
+  "video": {
+   "id": "0rqfHO0o3yU",
+   "published": "2026-12-11T05:40:51Z",
+   "source": "youtube"
+  }
+ },
+ "401892905": {
+  "away": {
+   "abbr": "NYR",
+   "alt": "#e51937",
+   "color": "#0056ae",
+   "id": "13",
+   "name": "New York Rangers",
+   "nick": "Rangers",
+   "short": "New York"
+  },
+  "date_et": "2026-12-11",
+  "espn": {
+   "away_rank": 99,
+   "away_record": "15-14-2",
+   "conference": false,
+   "detail": "Fri, December 11th at 7:00 PM EST",
+   "home_rank": 99,
+   "home_record": "10-17-3",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "DET",
+   "alt": "#ffffff",
+   "color": "#e30526",
+   "id": "5",
+   "name": "Detroit Red Wings",
+   "nick": "Red Wings",
+   "short": "Detroit"
+  },
+  "id": "401892905",
+  "labels": {
+   "day": "Fri",
+   "time": "7 PM ET"
+  },
+  "metrics": null,
+  "period": "2026-12-11",
+  "period_label": "Dec 11",
+  "period_sort": "2026-12-11",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "11-15",
+   "home_rec": "9-18",
+   "score": 22.692307692307693
+  },
+  "start_utc": "2026-12-12T00:00:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401892906": {
+  "away": {
+   "abbr": "CGY",
+   "alt": "#000000",
+   "color": "#dd1a32",
+   "id": "3",
+   "name": "Calgary Flames",
+   "nick": "Flames",
+   "short": "Calgary"
+  },
+  "date_et": "2026-12-11",
+  "espn": {
+   "away_rank": 99,
+   "away_record": "14-17-2",
+   "conference": false,
+   "detail": "Fri, December 11th at 7:00 PM EST",
+   "home_rank": 99,
+   "home_record": "10-17-6",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "PHI",
+   "alt": "#000000",
+   "color": "#fe5823",
+   "id": "15",
+   "name": "Philadelphia Flyers",
+   "nick": "Flyers",
+   "short": "Philadelphia"
+  },
+  "id": "401892906",
+  "labels": {
+   "day": "Fri",
+   "time": "7 PM ET"
+  },
+  "metrics": null,
+  "period": "2026-12-11",
+  "period_label": "Dec 11",
+  "period_sort": "2026-12-11",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "14-16",
+   "home_rec": "10-19",
+   "score": 24.344827586206897
+  },
+  "start_utc": "2026-12-12T00:00:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401892907": {
+  "away": {
+   "abbr": "NYI",
+   "alt": "#f47d31",
+   "color": "#00529b",
+   "id": "12",
+   "name": "New York Islanders",
+   "nick": "Islanders",
+   "short": "New York"
+  },
+  "date_et": "2026-12-11",
+  "espn": {
+   "away_rank": 99,
+   "away_record": "14-11-6",
+   "conference": false,
+   "detail": "Fri, December 11th at 7:00 PM EST",
+   "home_rank": 99,
+   "home_record": "23-4-3",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "CAR",
+   "alt": "#000000",
+   "color": "#e30426",
+   "id": "7",
+   "name": "Carolina Hurricanes",
+   "nick": "Hurricanes",
+   "short": "Carolina"
+  },
+  "id": "401892907",
+  "labels": {
+   "day": "Fri",
+   "time": "7 PM ET"
+  },
+  "metrics": null,
+  "period": "2026-12-11",
+  "period_label": "Dec 11",
+  "period_sort": "2026-12-11",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "13-15",
+   "home_rec": "21-5",
+   "score": 38.15934065934066
+  },
+  "start_utc": "2026-12-12T00:00:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401892908": {
+  "away": {
+   "abbr": "LA",
+   "alt": "#a2aaad",
+   "color": "#121212",
+   "id": "8",
+   "name": "Los Angeles Kings",
+   "nick": "Kings",
+   "short": "Los Angeles"
+  },
+  "date_et": "2026-12-11",
+  "espn": {
+   "away_rank": 99,
+   "away_record": "13-13-2",
+   "conference": false,
+   "detail": "Fri, December 11th at 10:00 PM EST",
+   "home_rank": 99,
+   "home_record": "14-18-3",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "SJ",
+   "alt": "#070707",
+   "color": "#00788a",
+   "id": "18",
+   "name": "San Jose Sharks",
+   "nick": "Sharks",
+   "short": "San Jose"
+  },
+  "id": "401892908",
+  "labels": {
+   "day": "Fri",
+   "time": "10 PM ET"
+  },
+  "metrics": null,
+  "period": "2026-12-11",
+  "period_label": "Dec 11",
+  "period_sort": "2026-12-11",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "13-12",
+   "home_rec": "12-20",
+   "score": 26.85
+  },
+  "start_utc": "2026-12-12T03:00:00+00:00",
   "status": "pending",
   "video": null
  }
