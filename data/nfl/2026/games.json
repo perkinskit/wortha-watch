@@ -14972,7 +14972,11 @@
   },
   "start_utc": "2026-12-13T18:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "jQQeI2wZGxA",
+   "published": "2026-12-13T21:53:13Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  },
  "401873113": {
@@ -15040,7 +15044,11 @@
   },
   "start_utc": "2026-12-13T18:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "VXcRodg7YOE",
+   "published": "2026-12-13T21:48:11Z",
+   "source": "youtube"
+  },
   "video_attempts": 2
  },
  "401873114": {
@@ -15180,7 +15188,7 @@
   "start_utc": "2026-12-13T18:00:00+00:00",
   "status": "final",
   "video": null,
-  "video_attempts": 2
+  "video_attempts": 3
  },
  "401873116": {
   "away": {
@@ -15248,7 +15256,7 @@
   "start_utc": "2026-12-13T18:00:00+00:00",
   "status": "final",
   "video": null,
-  "video_attempts": 1
+  "video_attempts": 2
  },
  "401873117": {
   "away": {
@@ -15316,7 +15324,7 @@
   "start_utc": "2026-12-13T18:00:00+00:00",
   "status": "final",
   "video": null,
-  "video_attempts": 2
+  "video_attempts": 3
  },
  "401873118": {
   "away": {
@@ -15333,7 +15341,7 @@
    "away_rank": 99,
    "away_record": "1-11",
    "conference": false,
-   "detail": "15:00 - 2nd Quarter",
+   "detail": "9:08 - 2nd Quarter",
    "home_rank": 99,
    "home_record": "5-7",
    "neutral": false
@@ -15434,7 +15442,11 @@
   },
   "start_utc": "2026-12-13T18:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "iV5xpvlL5TA",
+   "published": "2026-12-13T21:43:40Z",
+   "source": "youtube"
+  },
   "video_attempts": 2
  },
  "401873120": {
@@ -15452,7 +15464,7 @@
    "away_rank": 99,
    "away_record": "7-5",
    "conference": false,
-   "detail": "7:35 - 1st Quarter",
+   "detail": "15:00 - 2nd Quarter",
    "home_rank": 99,
    "home_record": "11-1",
    "neutral": false
@@ -15503,7 +15515,7 @@
    "away_rank": 99,
    "away_record": "7-4-1",
    "conference": false,
-   "detail": "7:41 - 1st Quarter",
+   "detail": "15:00 - 2nd Quarter",
    "home_rank": 99,
    "home_record": "7-5",
    "neutral": false
