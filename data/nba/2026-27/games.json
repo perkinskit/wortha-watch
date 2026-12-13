@@ -23023,7 +23023,7 @@
    "away_rank": null,
    "away_record": "5-17",
    "conference": false,
-   "detail": "6:11 - 4th Quarter",
+   "detail": "8.8 - 4th Quarter",
    "home_rank": null,
    "home_record": "9-15",
    "neutral": false
@@ -23072,7 +23072,7 @@
    "away_rank": null,
    "away_record": "11-11",
    "conference": false,
-   "detail": "10:13 - 3rd Quarter",
+   "detail": "4:46 - 3rd Quarter",
    "home_rank": null,
    "home_record": "18-7",
    "neutral": false
@@ -23121,7 +23121,7 @@
    "away_rank": null,
    "away_record": "13-10",
    "conference": false,
-   "detail": "4:08 - 2nd Quarter",
+   "detail": "Halftime",
    "home_rank": null,
    "home_record": "10-14",
    "neutral": false
@@ -23170,7 +23170,7 @@
    "away_rank": null,
    "away_record": "13-11",
    "conference": false,
-   "detail": "1:51 - 1st Quarter",
+   "detail": "8:13 - 2nd Quarter",
    "home_rank": null,
    "home_record": "15-8",
    "neutral": false
@@ -23219,7 +23219,7 @@
    "away_rank": null,
    "away_record": "18-7",
    "conference": false,
-   "detail": "Sat, December 12th at 9:00 PM EST",
+   "detail": "4:07 - 1st Quarter",
    "home_rank": null,
    "home_record": "10-13",
    "neutral": false
@@ -23250,7 +23250,7 @@
    "score": 34.643478260869564
   },
   "start_utc": "2026-12-13T02:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401910096": {
