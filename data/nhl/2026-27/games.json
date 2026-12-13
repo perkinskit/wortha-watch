@@ -33190,7 +33190,7 @@
    "away_rank": 99,
    "away_record": "15-16-2",
    "conference": false,
-   "detail": "Sat, December 12th at 7:00 PM EST",
+   "detail": "11:14 - 1st Period",
    "home_rank": 99,
    "home_record": "13-13-5",
    "neutral": false
@@ -33221,7 +33221,7 @@
    "score": 24.36635944700461
   },
   "start_utc": "2026-12-13T00:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401892914": {
@@ -33239,7 +33239,7 @@
    "away_rank": 99,
    "away_record": "19-8-6",
    "conference": false,
-   "detail": "Sat, December 12th at 7:00 PM EST",
+   "detail": "14:59 - 1st Period",
    "home_rank": 99,
    "home_record": "11-16-5",
    "neutral": false
@@ -33270,7 +33270,7 @@
    "score": 26.194581280788178
   },
   "start_utc": "2026-12-13T00:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401892915": {
@@ -33288,7 +33288,7 @@
    "away_rank": 99,
    "away_record": "23-7-4",
    "conference": false,
-   "detail": "Sat, December 12th at 7:00 PM EST",
+   "detail": "13:41 - 1st Period",
    "home_rank": 99,
    "home_record": "22-9-3",
    "neutral": false
@@ -33319,7 +33319,7 @@
    "score": 54.677419354838705
   },
   "start_utc": "2026-12-13T00:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401892916": {
@@ -33337,7 +33337,7 @@
    "away_rank": 99,
    "away_record": "19-10-3",
    "conference": false,
-   "detail": "Sat, December 12th at 7:00 PM EST",
+   "detail": "11:43 - 1st Period",
    "home_rank": 99,
    "home_record": "10-17-4",
    "neutral": false
@@ -33368,7 +33368,7 @@
    "score": 27.857142857142858
   },
   "start_utc": "2026-12-13T00:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401892917": {
@@ -33386,7 +33386,7 @@
    "away_rank": 99,
    "away_record": "17-13-3",
    "conference": false,
-   "detail": "Sat, December 12th at 7:00 PM EST",
+   "detail": "12:16 - 1st Period",
    "home_rank": 99,
    "home_record": "12-19-2",
    "neutral": false
@@ -33417,7 +33417,7 @@
    "score": 25.86206896551724
   },
   "start_utc": "2026-12-13T00:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401892918": {
