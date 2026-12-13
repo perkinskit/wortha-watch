@@ -23141,7 +23141,11 @@
   },
   "start_utc": "2026-12-13T00:30:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "IEBLCIoFWio",
+   "published": "2026-12-13T03:33:31Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  },
  "401910093": {
@@ -23157,11 +23161,11 @@
   "date_et": "2026-12-12",
   "espn": {
    "away_rank": null,
-   "away_record": "13-10",
+   "away_record": "14-10",
    "conference": false,
-   "detail": "End of 4th Quarter",
+   "detail": "Final",
    "home_rank": null,
-   "home_record": "10-14",
+   "home_record": "10-15",
    "neutral": false
   },
   "home": {
@@ -23178,20 +23182,40 @@
    "day": "Sat",
    "time": "8 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.6716101694915254,
+   "drama": 0.5856891843402778,
+   "finish": 0.016625000000000008,
+   "max_swing": 0.12799999999999995,
+   "n_plays": 472,
+   "ot": false,
+   "volatility": 14.037286840277776
+  },
   "period": "2026-12-12",
   "period_label": "Dec 12",
   "period_sort": "2026-12-12",
-  "result": null,
+  "result": {
+   "away": 116,
+   "detail": "Final",
+   "home": 106
+  },
+  "scored_at": "2026-12-13T03:49:27.179401+00:00",
   "season": "2026-27",
+  "source": {
+   "wp": "espn"
+  },
   "stakes": {
    "away_rec": "13-10",
    "home_rec": "10-14",
    "score": 29.456521739130434
   },
   "start_utc": "2026-12-13T01:00:00+00:00",
-  "status": "live",
-  "video": null
+  "status": "final",
+  "video": {
+   "id": "LVqHyaGPKBs",
+   "published": "2026-12-13T03:41:54Z",
+   "source": "youtube"
+  }
  },
  "401910094": {
   "away": {
@@ -23208,7 +23232,7 @@
    "away_rank": null,
    "away_record": "13-11",
    "conference": false,
-   "detail": "0.0 - 3rd Quarter",
+   "detail": "6:34 - 4th Quarter",
    "home_rank": null,
    "home_record": "15-8",
    "neutral": false
@@ -23257,7 +23281,7 @@
    "away_rank": null,
    "away_record": "18-7",
    "conference": false,
-   "detail": "10:12 - 3rd Quarter",
+   "detail": "1:10 - 3rd Quarter",
    "home_rank": null,
    "home_record": "10-13",
    "neutral": false
@@ -23306,7 +23330,7 @@
    "away_rank": null,
    "away_record": "12-10",
    "conference": false,
-   "detail": "7:21 - 2nd Quarter",
+   "detail": "Halftime",
    "home_rank": null,
    "home_record": "7-18",
    "neutral": false
@@ -23355,7 +23379,7 @@
    "away_rank": null,
    "away_record": "14-9",
    "conference": false,
-   "detail": "3:56 - 1st Quarter",
+   "detail": "9:38 - 2nd Quarter",
    "home_rank": null,
    "home_record": "15-9",
    "neutral": false
