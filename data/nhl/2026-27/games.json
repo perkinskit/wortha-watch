@@ -33260,11 +33260,11 @@
   "date_et": "2026-12-12",
   "espn": {
    "away_rank": 99,
-   "away_record": "19-8-6",
+   "away_record": "19-8-7",
    "conference": false,
-   "detail": "1:09 - OT",
+   "detail": "Final/OT",
    "home_rank": 99,
-   "home_record": "11-16-5",
+   "home_record": "12-16-5",
    "neutral": false
   },
   "home": {
@@ -33281,20 +33281,39 @@
    "day": "Sat",
    "time": "7 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.6830357142857143,
+   "drama": 1.5026124441673403,
+   "finish": 0.2608210519352463,
+   "max_swing": 0.5308646688299294,
+   "n_plays": 224,
+   "ot": true,
+   "volatility": 4.313007101377623
+  },
   "period": "2026-12-12",
   "period_label": "Dec 12",
   "period_sort": "2026-12-12",
-  "result": null,
+  "result": {
+   "away": 3,
+   "detail": "Final/OT",
+   "home": 4
+  },
+  "scored_at": "2026-12-13T03:28:52.379092+00:00",
   "season": "2026-27",
+  "source": {
+   "p0": 0.449,
+   "total": 6.5,
+   "wp": "poisson-model"
+  },
   "stakes": {
    "away_rec": "16-13",
    "home_rec": "9-19",
    "score": 26.194581280788178
   },
   "start_utc": "2026-12-13T00:00:00+00:00",
-  "status": "live",
-  "video": null
+  "status": "final",
+  "video": null,
+  "video_attempts": 1
  },
  "401892915": {
   "away": {
@@ -33433,7 +33452,11 @@
   },
   "start_utc": "2026-12-13T00:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "oS--X58mh90",
+   "published": "2026-12-13T03:20:24Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  },
  "401892917": {
@@ -33523,7 +33546,7 @@
    "away_rank": 99,
    "away_record": "17-12-3",
    "conference": false,
-   "detail": "18:40 - 3rd Period",
+   "detail": "7:51 - 3rd Period",
    "home_rank": 99,
    "home_record": "19-9-2",
    "neutral": false
@@ -33572,7 +33595,7 @@
    "away_rank": 99,
    "away_record": "16-13-0",
    "conference": false,
-   "detail": "15:21 - 2nd Period",
+   "detail": "4:42 - 2nd Period",
    "home_rank": 99,
    "home_record": "20-8-3",
    "neutral": false
@@ -33621,7 +33644,7 @@
    "away_rank": 99,
    "away_record": "6-26-2",
    "conference": false,
-   "detail": "Sat, December 12th at 10:00 PM EST",
+   "detail": "9:51 - 1st Period",
    "home_rank": 99,
    "home_record": "13-14-2",
    "neutral": false
@@ -33652,7 +33675,7 @@
    "score": 19.0
   },
   "start_utc": "2026-12-13T03:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401892921": {
@@ -33670,7 +33693,7 @@
    "away_rank": 99,
    "away_record": "16-9-7",
    "conference": false,
-   "detail": "20:00 - 1st Period",
+   "detail": "9:07 - 1st Period",
    "home_rank": 99,
    "home_record": "14-13-3",
    "neutral": false
