@@ -23768,7 +23768,11 @@
   },
   "start_utc": "2026-12-13T23:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "9yarXauGyx8",
+   "published": "2026-12-14T01:42:48Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  },
  "401910102": {
@@ -23786,7 +23790,7 @@
    "away_rank": null,
    "away_record": "5-18",
    "conference": false,
-   "detail": "9:32 - 3rd Quarter",
+   "detail": "34.4 - 3rd Quarter",
    "home_rank": null,
    "home_record": "20-5",
    "neutral": false
