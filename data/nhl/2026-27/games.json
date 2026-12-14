@@ -34122,7 +34122,7 @@
    "away_rank": 99,
    "away_record": "14-13-5",
    "conference": false,
-   "detail": "Mon, December 14th at 2:00 PM EST",
+   "detail": "13:23 - 1st Period",
    "home_rank": 99,
    "home_record": "22-9-4",
    "neutral": false
@@ -34153,7 +34153,7 @@
    "score": 31.163793103448274
   },
   "start_utc": "2026-12-14T19:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401892927": {
