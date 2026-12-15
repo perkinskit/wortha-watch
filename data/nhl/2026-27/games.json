@@ -34457,7 +34457,11 @@
   },
   "start_utc": "2026-12-15T03:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "qsQ-AYFPs0M",
+   "published": "2026-12-15T06:06:02Z",
+   "source": "youtube"
+  },
   "video_attempts": 2
  },
  "401892931": {
