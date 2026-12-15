@@ -34385,7 +34385,11 @@
   },
   "start_utc": "2026-12-15T02:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "3QARoOlPbj4",
+   "published": "2026-12-15T05:06:33Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  },
  "401892930": {
@@ -34403,7 +34407,7 @@
    "away_rank": 99,
    "away_record": "7-26-2",
    "conference": false,
-   "detail": "17:10 - 3rd Period",
+   "detail": "6:19 - 3rd Period",
    "home_rank": 99,
    "home_record": "15-18-3",
    "neutral": false
