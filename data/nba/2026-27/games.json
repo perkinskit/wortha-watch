@@ -24670,7 +24670,11 @@
   },
   "start_utc": "2026-12-15T03:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "oCJ2zlMeXH8",
+   "published": "2026-12-15T05:51:33Z",
+   "source": "youtube"
+  },
   "video_attempts": 20
  },
  "401910115": {
