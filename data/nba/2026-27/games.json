@@ -24620,11 +24620,11 @@
   "date_et": "2026-12-14",
   "espn": {
    "away_rank": null,
-   "away_record": "8-18",
+   "away_record": "8-19",
    "conference": false,
-   "detail": "44.7 - 4th Quarter",
+   "detail": "Final",
    "home_rank": null,
-   "home_record": "18-6",
+   "home_record": "19-6",
    "neutral": false
   },
   "home": {
@@ -24641,20 +24641,37 @@
    "day": "Mon",
    "time": "10 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.6957446808510638,
+   "drama": 0.7949307282291667,
+   "finish": 0.07331343283582091,
+   "max_swing": 0.14500000000000002,
+   "n_plays": 470,
+   "ot": false,
+   "volatility": 16.72395795138889
+  },
   "period": "2026-12-14",
   "period_label": "Dec 14",
   "period_sort": "2026-12-14",
-  "result": null,
+  "result": {
+   "away": 103,
+   "detail": "Final",
+   "home": 111
+  },
+  "scored_at": "2026-12-15T05:45:30.380765+00:00",
   "season": "2026-27",
+  "source": {
+   "wp": "espn"
+  },
   "stakes": {
    "away_rec": "8-18",
    "home_rec": "18-6",
    "score": 31.73076923076923
   },
   "start_utc": "2026-12-15T03:00:00+00:00",
-  "status": "live",
-  "video": null
+  "status": "final",
+  "video": null,
+  "video_attempts": 1
  },
  "401910115": {
   "away": {
