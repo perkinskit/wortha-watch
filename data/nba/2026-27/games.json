@@ -24531,7 +24531,11 @@
   },
   "start_utc": "2026-12-15T02:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "c2tB-88kGOI",
+   "published": "2026-12-15T04:49:15Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  },
  "401910113": {
@@ -24618,7 +24622,7 @@
    "away_rank": null,
    "away_record": "8-18",
    "conference": false,
-   "detail": "2:33 - 3rd Quarter",
+   "detail": "5:49 - 4th Quarter",
    "home_rank": null,
    "home_record": "18-6",
    "neutral": false
@@ -24650,6 +24654,104 @@
   },
   "start_utc": "2026-12-15T03:00:00+00:00",
   "status": "live",
+  "video": null
+ },
+ "401910115": {
+  "away": {
+   "abbr": "SA",
+   "alt": "#c4ced4",
+   "color": "#000000",
+   "id": "24",
+   "name": "San Antonio Spurs",
+   "nick": "Spurs",
+   "short": "San Antonio"
+  },
+  "date_et": "2026-12-15",
+  "espn": {
+   "away_rank": null,
+   "away_record": "21-5",
+   "conference": false,
+   "detail": "Tue, December 15th at 8:00 PM EST",
+   "home_rank": null,
+   "home_record": "10-15",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "CLE",
+   "alt": "#bc945c",
+   "color": "#860038",
+   "id": "5",
+   "name": "Cleveland Cavaliers",
+   "nick": "Cavaliers",
+   "short": "Cleveland"
+  },
+  "id": "401910115",
+  "labels": {
+   "day": "Tue",
+   "time": "8 PM ET"
+  },
+  "metrics": null,
+  "period": "2026-12-15",
+  "period_label": "Dec 15",
+  "period_sort": "2026-12-15",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "21-6",
+   "home_rec": "10-15",
+   "score": 35.333333333333336
+  },
+  "start_utc": "2026-12-16T01:00:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401910116": {
+  "away": {
+   "abbr": "DEN",
+   "alt": "#fec524",
+   "color": "#0e2240",
+   "id": "7",
+   "name": "Denver Nuggets",
+   "nick": "Nuggets",
+   "short": "Denver"
+  },
+  "date_et": "2026-12-15",
+  "espn": {
+   "away_rank": null,
+   "away_record": "13-10",
+   "conference": false,
+   "detail": "Tue, December 15th at 11:00 PM EST",
+   "home_rank": null,
+   "home_record": "15-10",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "POR",
+   "alt": "#000000",
+   "color": "#e03a3e",
+   "id": "22",
+   "name": "Portland Trail Blazers",
+   "nick": "Trail Blazers",
+   "short": "Portland"
+  },
+  "id": "401910116",
+  "labels": {
+   "day": "Tue",
+   "time": "11 PM ET"
+  },
+  "metrics": null,
+  "period": "2026-12-15",
+  "period_label": "Dec 15",
+  "period_sort": "2026-12-15",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "13-10",
+   "home_rec": "15-10",
+   "score": 49.95652173913043
+  },
+  "start_utc": "2026-12-16T04:00:00+00:00",
+  "status": "pending",
   "video": null
  },
  "401937079": {
