@@ -35269,11 +35269,11 @@
   "date_et": "2026-12-16",
   "espn": {
    "away_rank": 99,
-   "away_record": "18-14-2",
+   "away_record": "18-15-2",
    "conference": false,
-   "detail": "2:34 - 3rd Period",
+   "detail": "Final",
    "home_rank": 99,
-   "home_record": "12-17-6",
+   "home_record": "13-17-6",
    "neutral": false
   },
   "home": {
@@ -35290,20 +35290,39 @@
    "day": "Wed",
    "time": "7:30 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.312,
+   "drama": 0.06976833130705418,
+   "finish": 0.07735503169343699,
+   "max_swing": 0.1588409199598576,
+   "n_plays": 250,
+   "ot": false,
+   "volatility": 0.9083605462542315
+  },
   "period": "2026-12-16",
   "period_label": "Dec 16",
   "period_sort": "2026-12-16",
-  "result": null,
+  "result": {
+   "away": 2,
+   "detail": "Final",
+   "home": 4
+  },
+  "scored_at": "2026-12-17T03:28:43.555912+00:00",
   "season": "2026-27",
+  "source": {
+   "p0": 0.583,
+   "total": 5.5,
+   "wp": "poisson-model"
+  },
   "stakes": {
    "away_rec": "14-15",
    "home_rec": "12-19",
    "score": 26.095661846496107
   },
   "start_utc": "2026-12-17T00:30:00+00:00",
-  "status": "live",
-  "video": null
+  "status": "final",
+  "video": null,
+  "video_attempts": 1
  },
  "401892943": {
   "away": {
@@ -35320,7 +35339,7 @@
    "away_rank": 99,
    "away_record": "15-11-7",
    "conference": false,
-   "detail": "18:06 - 2nd Period",
+   "detail": "7:30 - 2nd Period",
    "home_rank": 99,
    "home_record": "20-9-4",
    "neutral": false
@@ -35369,7 +35388,7 @@
    "away_rank": 99,
    "away_record": "7-27-2",
    "conference": false,
-   "detail": "End of 1st Period",
+   "detail": "10:04 - 2nd Period",
    "home_rank": 99,
    "home_record": "16-16-3",
    "neutral": false
@@ -35418,7 +35437,7 @@
    "away_rank": 99,
    "away_record": "16-18-3",
    "conference": false,
-   "detail": "Wed, December 16th at 10:00 PM EST",
+   "detail": "12:47 - 1st Period",
    "home_rank": 99,
    "home_record": "19-8-7",
    "neutral": false
@@ -35449,7 +35468,7 @@
    "score": 28.352941176470587
   },
   "start_utc": "2026-12-17T03:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  }
 }
