@@ -24830,11 +24830,11 @@
   "date_et": "2026-12-16",
   "espn": {
    "away_rank": null,
-   "away_record": "9-17",
+   "away_record": "9-18",
    "conference": false,
-   "detail": "8:01 - 4th Quarter",
+   "detail": "Final",
    "home_rank": null,
-   "home_record": "18-8",
+   "home_record": "19-8",
    "neutral": false
   },
   "home": {
@@ -24851,20 +24851,37 @@
    "day": "Wed",
    "time": "7 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.26703499079189685,
+   "drama": 1.0035623269444447,
+   "finish": 0.514,
+   "max_swing": 0.278,
+   "n_plays": 543,
+   "ot": false,
+   "volatility": 15.605633750000003
+  },
   "period": "2026-12-16",
   "period_label": "Dec 16",
   "period_sort": "2026-12-16",
-  "result": null,
+  "result": {
+   "away": 114,
+   "detail": "Final",
+   "home": 119
+  },
+  "scored_at": "2026-12-17T02:47:25.704962+00:00",
   "season": "2026-27",
+  "source": {
+   "wp": "espn"
+  },
   "stakes": {
    "away_rec": "9-17",
    "home_rec": "19-8",
    "score": 31.4957264957265
   },
   "start_utc": "2026-12-17T00:00:00+00:00",
-  "status": "live",
-  "video": null
+  "status": "final",
+  "video": null,
+  "video_attempts": 1
  },
  "401910118": {
   "away": {
@@ -24930,7 +24947,7 @@
   "start_utc": "2026-12-17T00:00:00+00:00",
   "status": "final",
   "video": null,
-  "video_attempts": 1
+  "video_attempts": 2
  },
  "401910119": {
   "away": {
@@ -24995,7 +25012,11 @@
   },
   "start_utc": "2026-12-17T00:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "61HFtGpPtgo",
+   "published": "2026-12-17T02:40:07Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  },
  "401910120": {
@@ -25061,7 +25082,11 @@
   },
   "start_utc": "2026-12-17T00:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "62z9oaf2LtE",
+   "published": "2026-12-17T02:41:39Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  },
  "401910121": {
@@ -25077,11 +25102,11 @@
   "date_et": "2026-12-16",
   "espn": {
    "away_rank": null,
-   "away_record": "10-16",
+   "away_record": "11-16",
    "conference": false,
-   "detail": "50.4 - 4th Quarter",
+   "detail": "Final",
    "home_rank": null,
-   "home_record": "13-11",
+   "home_record": "13-12",
    "neutral": false
   },
   "home": {
@@ -25098,20 +25123,40 @@
    "day": "Wed",
    "time": "7 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.15821501014198783,
+   "drama": 0.10061525927083334,
+   "finish": 0.0018947368421052648,
+   "max_swing": 0.05299999999999999,
+   "n_plays": 493,
+   "ot": false,
+   "volatility": 4.717486354166666
+  },
   "period": "2026-12-16",
   "period_label": "Dec 16",
   "period_sort": "2026-12-16",
-  "result": null,
+  "result": {
+   "away": 130,
+   "detail": "Final",
+   "home": 112
+  },
+  "scored_at": "2026-12-17T02:47:26.003496+00:00",
   "season": "2026-27",
+  "source": {
+   "wp": "espn"
+  },
   "stakes": {
    "away_rec": "10-16",
    "home_rec": "13-11",
    "score": 27.78846153846154
   },
   "start_utc": "2026-12-17T00:00:00+00:00",
-  "status": "live",
-  "video": null
+  "status": "final",
+  "video": {
+   "id": "4UguZeBTmZ0",
+   "published": "2026-12-17T02:43:59Z",
+   "source": "youtube"
+  }
  },
  "401910122": {
   "away": {
@@ -25128,7 +25173,7 @@
    "away_rank": null,
    "away_record": "14-10",
    "conference": false,
-   "detail": "11:29 - 4th Quarter",
+   "detail": "3:26 - 4th Quarter",
    "home_rank": null,
    "home_record": "9-16",
    "neutral": false
@@ -25177,7 +25222,7 @@
    "away_rank": null,
    "away_record": "22-5",
    "conference": false,
-   "detail": "End of 3rd Quarter",
+   "detail": "4:16 - 4th Quarter",
    "home_rank": null,
    "home_record": "10-15",
    "neutral": false
@@ -25226,7 +25271,7 @@
    "away_rank": null,
    "away_record": "7-20",
    "conference": false,
-   "detail": "Halftime",
+   "detail": "3:15 - 3rd Quarter",
    "home_rank": null,
    "home_record": "10-15",
    "neutral": false
@@ -25275,7 +25320,7 @@
    "away_rank": null,
    "away_record": "17-8",
    "conference": false,
-   "detail": "11:44 - 3rd Quarter",
+   "detail": "1:17 - 3rd Quarter",
    "home_rank": null,
    "home_record": "18-9",
    "neutral": false
@@ -25324,7 +25369,7 @@
    "away_rank": null,
    "away_record": "14-12",
    "conference": false,
-   "detail": "10:36 - 3rd Quarter",
+   "detail": "2:49 - 3rd Quarter",
    "home_rank": null,
    "home_record": "8-19",
    "neutral": false
@@ -25373,7 +25418,7 @@
    "away_rank": null,
    "away_record": "3-21",
    "conference": false,
-   "detail": "11:05 - 3rd Quarter",
+   "detail": "3:37 - 3rd Quarter",
    "home_rank": null,
    "home_record": "13-12",
    "neutral": false
@@ -25422,7 +25467,7 @@
    "away_rank": null,
    "away_record": "5-22",
    "conference": false,
-   "detail": "6:12 - 2nd Quarter",
+   "detail": "Halftime",
    "home_rank": null,
    "home_record": "19-7",
    "neutral": false
@@ -25471,7 +25516,7 @@
    "away_rank": null,
    "away_record": "19-6",
    "conference": false,
-   "detail": "Wed, December 16th at 9:30 PM EST",
+   "detail": "Wed, December 16th at 9:47 PM EST",
    "home_rank": null,
    "home_record": "20-7",
    "neutral": false
@@ -25488,7 +25533,7 @@
   "id": "401910129",
   "labels": {
    "day": "Wed",
-   "time": "9:30 PM ET"
+   "time": "9:47 PM ET"
   },
   "metrics": null,
   "period": "2026-12-16",
@@ -25501,7 +25546,7 @@
    "home_rec": "20-7",
    "score": 60.02222222222222
   },
-  "start_utc": "2026-12-17T02:30:00+00:00",
+  "start_utc": "2026-12-17T02:47:00+00:00",
   "status": "pending",
   "video": null
  },
