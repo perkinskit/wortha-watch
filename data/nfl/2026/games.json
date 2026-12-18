@@ -15783,7 +15783,7 @@
    "away_rank": 99,
    "away_record": "12-1",
    "conference": false,
-   "detail": "Thu, December 17th at 8:15 PM EST",
+   "detail": "9:34 - 1st Quarter",
    "home_rank": 99,
    "home_record": "2-11",
    "neutral": false
@@ -15816,7 +15816,7 @@
    "score": 32.307692307692314
   },
   "start_utc": "2026-12-18T01:15:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401873125": {
