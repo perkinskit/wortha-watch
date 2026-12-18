@@ -55,25 +55,58 @@ jobs:
         run: |
           git config user.name "wortha-watch bot"
           git config user.email "bot@wortha.watch"
+          single=false
+          if [ "$ONCE" = "true" ] || [ "${{ github.event_name }}" = "push" ]; then single=true; fi
+          # Network blips to github.com must not kill a multi-hour run: retry, and if GitHub still
+          # can't be reached, skip this iteration and try again at the next interval.
+          sync_main() {
+            for attempt in 1 2 3; do
+              git fetch --quiet origin main && git reset --quiet --hard origin/main && return 0
+              sleep 15
+            done
+            return 1
+          }
+          push_data() {
+            for attempt in 1 2 3; do
+              git push -q origin HEAD:main && return 0
+              sleep 15
+              # someone else pushed first: replay our data commit on top; give up cleanly on conflict
+              git pull --rebase --quiet origin main || git rebase --abort 2>/dev/null || true
+            done
+            return 1
+          }
           start=$(date +%s)
           iteration=0
+          deployed=false
           while true; do
             iteration=$((iteration + 1))
             echo "::group::iteration $iteration at $(date -u +'%H:%M UTC')"
-            git pull --rebase --quiet origin main || true
-            python scripts/build.py
-            git add data
-            if ! git diff --cached --quiet; then
-              git commit -q -m "data: $(date -u +'%Y-%m-%d %H:%M UTC')"
-              git push -q origin HEAD:main || (git pull --rebase --quiet origin main && git push -q origin HEAD:main)
-              netlify deploy --prod --dir=site --message "build $(date -u +'%Y-%m-%d %H:%M UTC')" | tail -3
-            elif [ "$iteration" = "1" ]; then
-              netlify deploy --prod --dir=site --message "build $(date -u +'%Y-%m-%d %H:%M UTC') (code)" | tail -3
+            if ! sync_main; then
+              echo "::warning::could not reach GitHub; skipping iteration $iteration"
+              if [ "$single" = "true" ]; then exit 1; fi
             else
-              echo "no new data; skipping deploy"
+              python scripts/build.py
+              git add data
+              if ! git diff --cached --quiet; then
+                git commit -q -m "data: $(date -u +'%Y-%m-%d %H:%M UTC')"
+                if push_data; then
+                  netlify deploy --prod --dir=site --message "build $(date -u +'%Y-%m-%d %H:%M UTC')" | tail -3
+                  deployed=true
+                else
+                  echo "::warning::could not push data; dropping this iteration's commit and retrying next interval"
+                  git rebase --abort 2>/dev/null || true
+                  git reset --quiet --hard origin/main
+                  if [ "$single" = "true" ]; then exit 1; fi
+                fi
+              elif [ "$deployed" = "false" ]; then
+                netlify deploy --prod --dir=site --message "build $(date -u +'%Y-%m-%d %H:%M UTC') (code)" | tail -3
+                deployed=true
+              else
+                echo "no new data; skipping deploy"
+              fi
             fi
             echo "::endgroup::"
-            if [ "$ONCE" = "true" ] || [ "${{ github.event_name }}" = "push" ]; then
+            if [ "$single" = "true" ]; then
               echo "single build requested"; break
             fi
             elapsed=$(( ($(date +%s) - start) / 60 ))
