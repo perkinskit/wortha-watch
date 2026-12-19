@@ -36207,7 +36207,7 @@
    "away_rank": 99,
    "away_record": "17-12-6",
    "conference": false,
-   "detail": "End of 2nd Period",
+   "detail": "18:07 - 3rd Period",
    "home_rank": 99,
    "home_record": "16-13-5",
    "neutral": false
@@ -36256,7 +36256,7 @@
    "away_rank": 99,
    "away_record": "17-10-7",
    "conference": false,
-   "detail": "12:45 - 3rd Period",
+   "detail": "4:38 - 3rd Period",
    "home_rank": 99,
    "home_record": "18-15-2",
    "neutral": false
@@ -36303,11 +36303,11 @@
   "date_et": "2026-12-18",
   "espn": {
    "away_rank": 99,
-   "away_record": "12-17-5",
+   "away_record": "12-18-5",
    "conference": false,
-   "detail": "11:45 - 3rd Period",
+   "detail": "Final",
    "home_rank": 99,
-   "home_record": "13-17-6",
+   "home_record": "14-17-6",
    "neutral": false
   },
   "home": {
@@ -36324,20 +36324,39 @@
    "day": "Fri",
    "time": "7 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.603448275862069,
+   "drama": 0.22047889187402558,
+   "finish": 0.001556982932584411,
+   "max_swing": 0.2002982927043656,
+   "n_plays": 232,
+   "ot": false,
+   "volatility": 1.565560959399554
+  },
   "period": "2026-12-18",
   "period_label": "Dec 18",
   "period_sort": "2026-12-18",
-  "result": null,
+  "result": {
+   "away": 2,
+   "detail": "Final",
+   "home": 5
+  },
+  "scored_at": "2026-12-19T02:34:50.795479+00:00",
   "season": "2026-27",
+  "source": {
+   "p0": 0.583,
+   "total": 5.5,
+   "wp": "poisson-model"
+  },
   "stakes": {
    "away_rec": "11-20",
    "home_rec": "13-19",
    "score": 22.83266129032258
   },
   "start_utc": "2026-12-19T00:00:00+00:00",
-  "status": "live",
-  "video": null
+  "status": "final",
+  "video": null,
+  "video_attempts": 1
  },
  "401892957": {
   "away": {
@@ -36354,7 +36373,7 @@
    "away_rank": 99,
    "away_record": "15-13-5",
    "conference": false,
-   "detail": "13:57 - 3rd Period",
+   "detail": "2:52 - 3rd Period",
    "home_rank": 99,
    "home_record": "14-18-3",
    "neutral": false
@@ -36403,7 +36422,7 @@
    "away_rank": 99,
    "away_record": "17-16-3",
    "conference": false,
-   "detail": "13:51 - 2nd Period",
+   "detail": "5:39 - 2nd Period",
    "home_rank": 99,
    "home_record": "23-7-6",
    "neutral": false
@@ -36452,7 +36471,7 @@
    "away_rank": 99,
    "away_record": "26-5-3",
    "conference": false,
-   "detail": "19:03 - 1st Period",
+   "detail": "8:36 - 1st Period",
    "home_rank": 99,
    "home_record": "21-9-4",
    "neutral": false
