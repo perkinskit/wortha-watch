@@ -36688,7 +36688,11 @@
   },
   "start_utc": "2026-12-19T03:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "Ps3DD7u-I_s",
+   "published": "2026-12-19T06:18:10Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  },
  "401892961": {
