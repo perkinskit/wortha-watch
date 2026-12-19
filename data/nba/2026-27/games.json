@@ -25948,7 +25948,7 @@
    "away_rank": null,
    "away_record": "14-12",
    "conference": false,
-   "detail": "Halftime",
+   "detail": "6:31 - 3rd Quarter",
    "home_rank": null,
    "home_record": "8-17",
    "neutral": false
@@ -25997,7 +25997,7 @@
    "away_rank": null,
    "away_record": "5-20",
    "conference": false,
-   "detail": "Fri, December 18th at 8:00 PM EST",
+   "detail": "3:28 - 1st Quarter",
    "home_rank": null,
    "home_record": "17-9",
    "neutral": false
@@ -26028,7 +26028,7 @@
    "score": 25.615384615384617
   },
   "start_utc": "2026-12-19T01:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401910135": {
@@ -26046,7 +26046,7 @@
    "away_rank": null,
    "away_record": "15-12",
    "conference": false,
-   "detail": "Halftime",
+   "detail": "9:11 - 3rd Quarter",
    "home_rank": null,
    "home_record": "9-18",
    "neutral": false
@@ -26095,7 +26095,7 @@
    "away_rank": null,
    "away_record": "7-21",
    "conference": false,
-   "detail": "10:49 - 2nd Quarter",
+   "detail": "3:59 - 2nd Quarter",
    "home_rank": null,
    "home_record": "19-8",
    "neutral": false
@@ -26144,7 +26144,7 @@
    "away_rank": null,
    "away_record": "13-12",
    "conference": false,
-   "detail": "12:00 - 2nd Quarter",
+   "detail": "2:18 - 2nd Quarter",
    "home_rank": null,
    "home_record": "9-17",
    "neutral": false
@@ -26193,7 +26193,7 @@
    "away_rank": null,
    "away_record": "11-16",
    "conference": false,
-   "detail": "10:45 - 2nd Quarter",
+   "detail": "2:46 - 2nd Quarter",
    "home_rank": null,
    "home_record": "15-11",
    "neutral": false
@@ -26242,7 +26242,7 @@
    "away_rank": null,
    "away_record": "14-12",
    "conference": false,
-   "detail": "1:25 - 2nd Quarter",
+   "detail": "End of 3rd Quarter",
    "home_rank": null,
    "home_record": "10-16",
    "neutral": false
@@ -26291,7 +26291,7 @@
    "away_rank": null,
    "away_record": "20-7",
    "conference": false,
-   "detail": "9:47 - 1st Quarter",
+   "detail": "4:12 - 1st Quarter",
    "home_rank": null,
    "home_record": "19-9",
    "neutral": false
@@ -26340,7 +26340,7 @@
    "away_rank": null,
    "away_record": "12-14",
    "conference": false,
-   "detail": "10:26 - 1st Quarter",
+   "detail": "1.4 - 1st Quarter",
    "home_rank": null,
    "home_record": "5-23",
    "neutral": false
@@ -26389,7 +26389,7 @@
    "away_rank": null,
    "away_record": "20-6",
    "conference": false,
-   "detail": "11:07 - 1st Quarter",
+   "detail": "3:14 - 1st Quarter",
    "home_rank": null,
    "home_record": "20-8",
    "neutral": false
@@ -26438,7 +26438,7 @@
    "away_rank": null,
    "away_record": "3-22",
    "conference": false,
-   "detail": "10:20 - 1st Quarter",
+   "detail": "2:53 - 1st Quarter",
    "home_rank": null,
    "home_record": "8-20",
    "neutral": false
@@ -26487,7 +26487,7 @@
    "away_rank": null,
    "away_record": "11-15",
    "conference": false,
-   "detail": "10:43 - 1st Quarter",
+   "detail": "2:41 - 1st Quarter",
    "home_rank": null,
    "home_record": "23-5",
    "neutral": false
