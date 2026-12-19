@@ -25997,7 +25997,7 @@
   "start_utc": "2026-12-19T00:00:00+00:00",
   "status": "final",
   "video": null,
-  "video_attempts": 1
+  "video_attempts": 2
  },
  "401910134": {
   "away": {
@@ -26014,7 +26014,7 @@
    "away_rank": null,
    "away_record": "5-20",
    "conference": false,
-   "detail": "6:55 - 3rd Quarter",
+   "detail": "6:26 - 3rd Quarter",
    "home_rank": null,
    "home_record": "17-9",
    "neutral": false
@@ -26112,7 +26112,7 @@
   "start_utc": "2026-12-19T00:00:00+00:00",
   "status": "final",
   "video": null,
-  "video_attempts": 1
+  "video_attempts": 2
  },
  "401910136": {
   "away": {
@@ -26129,7 +26129,7 @@
    "away_rank": null,
    "away_record": "7-21",
    "conference": false,
-   "detail": "8:13 - 4th Quarter",
+   "detail": "7:01 - 4th Quarter",
    "home_rank": null,
    "home_record": "19-8",
    "neutral": false
@@ -26178,7 +26178,7 @@
    "away_rank": null,
    "away_record": "13-12",
    "conference": false,
-   "detail": "9:45 - 4th Quarter",
+   "detail": "8:59 - 4th Quarter",
    "home_rank": null,
    "home_record": "9-17",
    "neutral": false
@@ -26325,7 +26325,7 @@
    "away_rank": null,
    "away_record": "20-7",
    "conference": false,
-   "detail": "9:52 - 3rd Quarter",
+   "detail": "9:21 - 3rd Quarter",
    "home_rank": null,
    "home_record": "19-9",
    "neutral": false
@@ -26374,7 +26374,7 @@
    "away_rank": null,
    "away_record": "12-14",
    "conference": false,
-   "detail": "4:59 - 3rd Quarter",
+   "detail": "3:21 - 3rd Quarter",
    "home_rank": null,
    "home_record": "5-23",
    "neutral": false
@@ -26423,7 +26423,7 @@
    "away_rank": null,
    "away_record": "20-6",
    "conference": false,
-   "detail": "8:57 - 3rd Quarter",
+   "detail": "7:42 - 3rd Quarter",
    "home_rank": null,
    "home_record": "20-8",
    "neutral": false
@@ -26472,7 +26472,7 @@
    "away_rank": null,
    "away_record": "3-22",
    "conference": false,
-   "detail": "7:19 - 3rd Quarter",
+   "detail": "6:37 - 3rd Quarter",
    "home_rank": null,
    "home_record": "8-20",
    "neutral": false
@@ -26521,7 +26521,7 @@
    "away_rank": null,
    "away_record": "11-15",
    "conference": false,
-   "detail": "7:49 - 3rd Quarter",
+   "detail": "7:44 - 3rd Quarter",
    "home_rank": null,
    "home_record": "23-5",
    "neutral": false
