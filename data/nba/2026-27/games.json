@@ -26066,7 +26066,11 @@
   },
   "start_utc": "2026-12-19T01:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "tHjn2MHZifU",
+   "published": "2026-12-19T04:03:04Z",
+   "source": "youtube"
+  },
   "video_attempts": 2
  },
  "401910135": {
@@ -26692,7 +26696,11 @@
   },
   "start_utc": "2026-12-19T01:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "XzUtZmJJd64",
+   "published": "2026-12-19T04:02:27Z",
+   "source": "youtube"
+  },
   "video_attempts": 2
  },
  "401910144": {
@@ -26758,7 +26766,11 @@
   },
   "start_utc": "2026-12-19T01:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "fDm9HPvflnI",
+   "published": "2026-12-19T04:01:43Z",
+   "source": "youtube"
+  },
   "video_attempts": 2
  },
  "401937079": {
