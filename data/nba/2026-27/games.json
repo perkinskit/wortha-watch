@@ -26773,6 +26773,202 @@
   },
   "video_attempts": 2
  },
+ "401910145": {
+  "away": {
+   "abbr": "POR",
+   "alt": "#000000",
+   "color": "#e03a3e",
+   "id": "22",
+   "name": "Portland Trail Blazers",
+   "nick": "Trail Blazers",
+   "short": "Portland"
+  },
+  "date_et": "2026-12-19",
+  "espn": {
+   "away_rank": null,
+   "away_record": "16-11",
+   "conference": false,
+   "detail": "Sat, December 19th at 6:00 PM EST",
+   "home_rank": null,
+   "home_record": "9-17",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "CHA",
+   "alt": "#1d1060",
+   "color": "#008ca8",
+   "id": "30",
+   "name": "Charlotte Hornets",
+   "nick": "Hornets",
+   "short": "Charlotte"
+  },
+  "id": "401910145",
+  "labels": {
+   "day": "Sat",
+   "time": "6 PM ET"
+  },
+  "metrics": null,
+  "period": "2026-12-19",
+  "period_label": "Dec 19",
+  "period_sort": "2026-12-19",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "16-11",
+   "home_rec": "9-17",
+   "score": 28.162393162393162
+  },
+  "start_utc": "2026-12-19T23:00:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401910146": {
+  "away": {
+   "abbr": "ORL",
+   "alt": "#9ca0a3",
+   "color": "#0150b5",
+   "id": "19",
+   "name": "Orlando Magic",
+   "nick": "Magic",
+   "short": "Orlando"
+  },
+  "date_et": "2026-12-19",
+  "espn": {
+   "away_rank": null,
+   "away_record": "14-12",
+   "conference": false,
+   "detail": "Sat, December 19th at 7:00 PM EST",
+   "home_rank": null,
+   "home_record": "16-10",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "ATL",
+   "alt": "#fdb927",
+   "color": "#c8102e",
+   "id": "1",
+   "name": "Atlanta Hawks",
+   "nick": "Hawks",
+   "short": "Atlanta"
+  },
+  "id": "401910146",
+  "labels": {
+   "day": "Sat",
+   "time": "7 PM ET"
+  },
+  "metrics": null,
+  "period": "2026-12-19",
+  "period_label": "Dec 19",
+  "period_sort": "2026-12-19",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "14-12",
+   "home_rec": "16-10",
+   "score": 49.61538461538461
+  },
+  "start_utc": "2026-12-20T00:00:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401910147": {
+  "away": {
+   "abbr": "CHI",
+   "alt": "#000000",
+   "color": "#ce1141",
+   "id": "4",
+   "name": "Chicago Bulls",
+   "nick": "Bulls",
+   "short": "Chicago"
+  },
+  "date_et": "2026-12-19",
+  "espn": {
+   "away_rank": null,
+   "away_record": "12-15",
+   "conference": false,
+   "detail": "Sat, December 19th at 8:00 PM EST",
+   "home_rank": null,
+   "home_record": "15-11",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "DAL",
+   "alt": "#bbc4ca",
+   "color": "#0064b1",
+   "id": "6",
+   "name": "Dallas Mavericks",
+   "nick": "Mavericks",
+   "short": "Dallas"
+  },
+  "id": "401910147",
+  "labels": {
+   "day": "Sat",
+   "time": "8 PM ET"
+  },
+  "metrics": null,
+  "period": "2026-12-19",
+  "period_label": "Dec 19",
+  "period_sort": "2026-12-19",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "12-15",
+   "home_rec": "15-11",
+   "score": 30.64102564102564
+  },
+  "start_utc": "2026-12-20T01:00:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401910148": {
+  "away": {
+   "abbr": "LAL",
+   "alt": "#fdb927",
+   "color": "#552583",
+   "id": "13",
+   "name": "Los Angeles Lakers",
+   "nick": "Lakers",
+   "short": "Los Angeles"
+  },
+  "date_et": "2026-12-19",
+  "espn": {
+   "away_rank": null,
+   "away_record": "21-6",
+   "conference": false,
+   "detail": "Sat, December 19th at 9:00 PM EST",
+   "home_rank": null,
+   "home_record": "14-11",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "DEN",
+   "alt": "#fec524",
+   "color": "#0e2240",
+   "id": "7",
+   "name": "Denver Nuggets",
+   "nick": "Nuggets",
+   "short": "Denver"
+  },
+  "id": "401910148",
+  "labels": {
+   "day": "Sat",
+   "time": "9 PM ET"
+  },
+  "metrics": null,
+  "period": "2026-12-19",
+  "period_label": "Dec 19",
+  "period_sort": "2026-12-19",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "21-6",
+   "home_rec": "14-11",
+   "score": 55.13333333333333
+  },
+  "start_utc": "2026-12-20T02:00:00+00:00",
+  "status": "pending",
+  "video": null
+ },
  "401937079": {
   "away": {
    "abbr": "BOS",
