@@ -36205,11 +36205,11 @@
   "date_et": "2026-12-18",
   "espn": {
    "away_rank": 99,
-   "away_record": "17-12-6",
+   "away_record": "17-12-7",
    "conference": false,
-   "detail": "4:47 - OT",
+   "detail": "Final/OT",
    "home_rank": 99,
-   "home_record": "16-13-5",
+   "home_record": "17-13-5",
    "neutral": false
   },
   "home": {
@@ -36226,20 +36226,42 @@
    "day": "Fri",
    "time": "7:30 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.5625,
+   "drama": 1.178306040470667,
+   "finish": 0.3176515921968273,
+   "max_swing": 0.5156519511570319,
+   "n_plays": 240,
+   "ot": true,
+   "volatility": 3.674696843868877
+  },
   "period": "2026-12-18",
   "period_label": "Dec 18",
   "period_sort": "2026-12-18",
-  "result": null,
+  "result": {
+   "away": 3,
+   "detail": "Final/OT",
+   "home": 4
+  },
+  "scored_at": "2026-12-19T03:38:47.900247+00:00",
   "season": "2026-27",
+  "source": {
+   "p0": 0.474,
+   "total": 6.5,
+   "wp": "poisson-model"
+  },
   "stakes": {
    "away_rec": "16-16",
    "home_rec": "14-17",
    "score": 28.548387096774196
   },
   "start_utc": "2026-12-19T00:30:00+00:00",
-  "status": "live",
-  "video": null
+  "status": "final",
+  "video": {
+   "id": "KCUWuOgZdZ0",
+   "published": "2026-12-19T03:35:16Z",
+   "source": "youtube"
+  }
  },
  "401892955": {
   "away": {
@@ -36472,7 +36494,7 @@
    "away_rank": 99,
    "away_record": "17-16-3",
    "conference": false,
-   "detail": "10:49 - 3rd Period",
+   "detail": "1:35 - 3rd Period",
    "home_rank": 99,
    "home_record": "23-7-6",
    "neutral": false
@@ -36521,7 +36543,7 @@
    "away_rank": 99,
    "away_record": "26-5-3",
    "conference": false,
-   "detail": "15:27 - 2nd Period",
+   "detail": "5:56 - 2nd Period",
    "home_rank": 99,
    "home_record": "21-9-4",
    "neutral": false
@@ -36570,7 +36592,7 @@
    "away_rank": 99,
    "away_record": "15-12-7",
    "conference": false,
-   "detail": "14:11 - 1st Period",
+   "detail": "2:51 - 1st Period",
    "home_rank": 99,
    "home_record": "19-8-8",
    "neutral": false
