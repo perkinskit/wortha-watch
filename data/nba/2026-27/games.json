@@ -25948,7 +25948,7 @@
    "away_rank": null,
    "away_record": "14-12",
    "conference": false,
-   "detail": "3:13 - 1st Quarter",
+   "detail": "6:05 - 2nd Quarter",
    "home_rank": null,
    "home_record": "8-17",
    "neutral": false
@@ -26046,7 +26046,7 @@
    "away_rank": null,
    "away_record": "15-12",
    "conference": false,
-   "detail": "2:21 - 1st Quarter",
+   "detail": "6:55 - 2nd Quarter",
    "home_rank": null,
    "home_record": "9-18",
    "neutral": false
@@ -26095,7 +26095,7 @@
    "away_rank": null,
    "away_record": "7-21",
    "conference": false,
-   "detail": "Fri, December 18th at 7:30 PM EST",
+   "detail": "6:49 - 1st Quarter",
    "home_rank": null,
    "home_record": "19-8",
    "neutral": false
@@ -26126,7 +26126,7 @@
    "score": 28.92857142857143
   },
   "start_utc": "2026-12-19T00:30:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401910137": {
@@ -26144,7 +26144,7 @@
    "away_rank": null,
    "away_record": "13-12",
    "conference": false,
-   "detail": "Fri, December 18th at 7:30 PM EST",
+   "detail": "6:46 - 1st Quarter",
    "home_rank": null,
    "home_record": "9-17",
    "neutral": false
@@ -26175,7 +26175,7 @@
    "score": 25.984615384615385
   },
   "start_utc": "2026-12-19T00:30:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401910138": {
@@ -26193,7 +26193,7 @@
    "away_rank": null,
    "away_record": "11-16",
    "conference": false,
-   "detail": "Fri, December 18th at 7:30 PM EST",
+   "detail": "6:39 - 1st Quarter",
    "home_rank": null,
    "home_record": "15-11",
    "neutral": false
@@ -26224,7 +26224,7 @@
    "score": 29.529914529914528
   },
   "start_utc": "2026-12-19T00:30:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401910139": {
@@ -26242,7 +26242,7 @@
    "away_rank": null,
    "away_record": "14-12",
    "conference": false,
-   "detail": "4:52 - 1st Quarter",
+   "detail": "8:55 - 2nd Quarter",
    "home_rank": null,
    "home_record": "10-16",
    "neutral": false
