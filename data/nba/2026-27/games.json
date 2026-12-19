@@ -26067,7 +26067,7 @@
   "start_utc": "2026-12-19T01:00:00+00:00",
   "status": "final",
   "video": null,
-  "video_attempts": 1
+  "video_attempts": 2
  },
  "401910135": {
   "away": {
@@ -26482,7 +26482,11 @@
   },
   "start_utc": "2026-12-19T01:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "Jk4svU6SwFE",
+   "published": "2026-12-19T03:46:15Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  },
  "401910141": {
@@ -26548,7 +26552,11 @@
   },
   "start_utc": "2026-12-19T01:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "zdv4bOtKs5w",
+   "published": "2026-12-19T03:46:42Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  },
  "401910142": {
@@ -26614,7 +26622,11 @@
   },
   "start_utc": "2026-12-19T01:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "Rw7leM81txk",
+   "published": "2026-12-19T03:45:51Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  },
  "401910143": {
@@ -26681,7 +26693,7 @@
   "start_utc": "2026-12-19T01:00:00+00:00",
   "status": "final",
   "video": null,
-  "video_attempts": 1
+  "video_attempts": 2
  },
  "401910144": {
   "away": {
@@ -26747,7 +26759,7 @@
   "start_utc": "2026-12-19T01:00:00+00:00",
   "status": "final",
   "video": null,
-  "video_attempts": 1
+  "video_attempts": 2
  },
  "401937079": {
   "away": {
