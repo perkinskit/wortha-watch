@@ -36616,7 +36616,11 @@
   },
   "start_utc": "2026-12-19T02:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "BO_tEXBoKYc",
+   "published": "2026-12-19T05:22:50Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  },
  "401892960": {
@@ -36634,7 +36638,7 @@
    "away_rank": 99,
    "away_record": "15-12-7",
    "conference": false,
-   "detail": "9:23 - 3rd Period",
+   "detail": "End of 3rd Period",
    "home_rank": 99,
    "home_record": "19-8-8",
    "neutral": false
