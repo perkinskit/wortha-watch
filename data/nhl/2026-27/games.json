@@ -37480,7 +37480,11 @@
   },
   "start_utc": "2026-12-20T18:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "BPsAdaxGxJ0",
+   "published": "2026-12-20T20:57:12Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  },
  "401892971": {
