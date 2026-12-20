@@ -423,7 +423,7 @@
   "start_utc": "2026-12-20T13:00:00+00:00",
   "status": "final",
   "video": null,
-  "video_attempts": 6
+  "video_attempts": 7
  },
  "401891820": {
   "away": {
@@ -37426,7 +37426,7 @@
    "away_rank": 99,
    "away_record": "14-17-6",
    "conference": false,
-   "detail": "Sun, December 20th at 1:00 PM EST",
+   "detail": "15:55 - 1st Period",
    "home_rank": 99,
    "home_record": "19-15-1",
    "neutral": false
@@ -37457,7 +37457,7 @@
    "score": 29.178885630498534
   },
   "start_utc": "2026-12-20T18:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401892971": {
