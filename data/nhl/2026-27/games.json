@@ -359,25 +359,6 @@
  },
  "401891811": {
   "away": {
-   "abbr": "CHI",
-   "alt": "#000000",
-   "color": "#e31937",
-   "id": "4",
-   "name": "Chicago Blackhawks",
-   "nick": "Blackhawks",
-   "short": "Chicago"
-  },
-  "date_et": "2026-12-20",
-  "espn": {
-   "away_rank": 99,
-   "away_record": "13-20-2",
-   "conference": false,
-   "detail": "14:29 - 1st Period",
-   "home_rank": 99,
-   "home_record": "22-10-5",
-   "neutral": true
-  },
-  "home": {
    "abbr": "OTT",
    "alt": "#b79257",
    "color": "#dd1a32",
@@ -385,6 +366,25 @@
    "name": "Ottawa Senators",
    "nick": "Senators",
    "short": "Ottawa"
+  },
+  "date_et": "2026-12-20",
+  "espn": {
+   "away_rank": 99,
+   "away_record": "22-10-5",
+   "conference": false,
+   "detail": "4:47 - 1st Period",
+   "home_rank": 99,
+   "home_record": "13-20-2",
+   "neutral": true
+  },
+  "home": {
+   "abbr": "CHI",
+   "alt": "#000000",
+   "color": "#e31937",
+   "id": "4",
+   "name": "Chicago Blackhawks",
+   "nick": "Blackhawks",
+   "short": "Chicago"
   },
   "id": "401891811",
   "labels": {
@@ -398,8 +398,8 @@
   "result": null,
   "season": "2026-27",
   "stakes": {
-   "away_rec": "12-19",
-   "home_rec": "20-14",
+   "away_rec": "20-14",
+   "home_rec": "12-19",
    "score": 29.259962049335865
   },
   "start_utc": "2026-12-20T13:00:00+00:00",
