@@ -27604,7 +27604,11 @@
   },
   "start_utc": "2026-12-21T01:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "QIu0yeVk9Kg",
+   "published": "2026-12-21T03:58:18Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  },
  "401910157": {
@@ -27692,7 +27696,7 @@
    "away_rank": null,
    "away_record": "11-16",
    "conference": false,
-   "detail": "6:09 - 2nd Quarter",
+   "detail": "Halftime",
    "home_rank": null,
    "home_record": "5-21",
    "neutral": false
