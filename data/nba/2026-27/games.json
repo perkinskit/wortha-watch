@@ -27696,7 +27696,7 @@
    "away_rank": null,
    "away_record": "11-16",
    "conference": false,
-   "detail": "11:46 - 4th Quarter",
+   "detail": "2:51 - 4th Quarter",
    "home_rank": null,
    "home_record": "5-21",
    "neutral": false
@@ -27728,6 +27728,496 @@
   },
   "start_utc": "2026-12-21T03:00:00+00:00",
   "status": "live",
+  "video": null
+ },
+ "401910159": {
+  "away": {
+   "abbr": "PHI",
+   "alt": "#e01234",
+   "color": "#1d428a",
+   "id": "20",
+   "name": "Philadelphia 76ers",
+   "nick": "76ers",
+   "short": "Philadelphia"
+  },
+  "date_et": "2026-12-21",
+  "espn": {
+   "away_rank": null,
+   "away_record": "19-9",
+   "conference": false,
+   "detail": "Mon, December 21st at 7:00 PM EST",
+   "home_rank": null,
+   "home_record": "9-18",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "CHA",
+   "alt": "#1d1060",
+   "color": "#008ca8",
+   "id": "30",
+   "name": "Charlotte Hornets",
+   "nick": "Hornets",
+   "short": "Charlotte"
+  },
+  "id": "401910159",
+  "labels": {
+   "day": "Mon",
+   "time": "7 PM ET"
+  },
+  "metrics": null,
+  "period": "2026-12-21",
+  "period_label": "Dec 21",
+  "period_sort": "2026-12-21",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "19-9",
+   "home_rec": "9-18",
+   "score": 30.357142857142854
+  },
+  "start_utc": "2026-12-22T00:00:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401910160": {
+  "away": {
+   "abbr": "NY",
+   "alt": "#f58426",
+   "color": "#1d428a",
+   "id": "18",
+   "name": "New York Knicks",
+   "nick": "Knicks",
+   "short": "New York"
+  },
+  "date_et": "2026-12-21",
+  "espn": {
+   "away_rank": null,
+   "away_record": "15-13",
+   "conference": false,
+   "detail": "Mon, December 21st at 7:00 PM EST",
+   "home_rank": null,
+   "home_record": "12-17",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "CLE",
+   "alt": "#bc945c",
+   "color": "#860038",
+   "id": "5",
+   "name": "Cleveland Cavaliers",
+   "nick": "Cavaliers",
+   "short": "Cleveland"
+  },
+  "id": "401910160",
+  "labels": {
+   "day": "Mon",
+   "time": "7 PM ET"
+  },
+  "metrics": null,
+  "period": "2026-12-21",
+  "period_label": "Dec 21",
+  "period_sort": "2026-12-21",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "15-13",
+   "home_rec": "12-17",
+   "score": 28.485221674876847
+  },
+  "start_utc": "2026-12-22T00:00:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401910161": {
+  "away": {
+   "abbr": "SAC",
+   "alt": "#6a7a82",
+   "color": "#5a2d81",
+   "id": "23",
+   "name": "Sacramento Kings",
+   "nick": "Kings",
+   "short": "Sacramento"
+  },
+  "date_et": "2026-12-21",
+  "espn": {
+   "away_rank": null,
+   "away_record": "4-23",
+   "conference": false,
+   "detail": "Mon, December 21st at 7:00 PM EST",
+   "home_rank": null,
+   "home_record": "14-13",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "ORL",
+   "alt": "#9ca0a3",
+   "color": "#0150b5",
+   "id": "19",
+   "name": "Orlando Magic",
+   "nick": "Magic",
+   "short": "Orlando"
+  },
+  "id": "401910161",
+  "labels": {
+   "day": "Mon",
+   "time": "7 PM ET"
+  },
+  "metrics": null,
+  "period": "2026-12-21",
+  "period_label": "Dec 21",
+  "period_sort": "2026-12-21",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "4-23",
+   "home_rec": "14-13",
+   "score": 20.0
+  },
+  "start_utc": "2026-12-22T00:00:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401910162": {
+  "away": {
+   "abbr": "POR",
+   "alt": "#000000",
+   "color": "#e03a3e",
+   "id": "22",
+   "name": "Portland Trail Blazers",
+   "nick": "Trail Blazers",
+   "short": "Portland"
+  },
+  "date_et": "2026-12-21",
+  "espn": {
+   "away_rank": null,
+   "away_record": "17-11",
+   "conference": false,
+   "detail": "Mon, December 21st at 7:30 PM EST",
+   "home_rank": null,
+   "home_record": "10-18",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "BKN",
+   "alt": "#ffffff",
+   "color": "#000000",
+   "id": "17",
+   "name": "Brooklyn Nets",
+   "nick": "Nets",
+   "short": "Brooklyn"
+  },
+  "id": "401910162",
+  "labels": {
+   "day": "Mon",
+   "time": "7:30 PM ET"
+  },
+  "metrics": null,
+  "period": "2026-12-21",
+  "period_label": "Dec 21",
+  "period_sort": "2026-12-21",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "17-11",
+   "home_rec": "10-18",
+   "score": 28.928571428571427
+  },
+  "start_utc": "2026-12-22T00:30:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401910163": {
+  "away": {
+   "abbr": "CHI",
+   "alt": "#000000",
+   "color": "#ce1141",
+   "id": "4",
+   "name": "Chicago Bulls",
+   "nick": "Bulls",
+   "short": "Chicago"
+  },
+  "date_et": "2026-12-21",
+  "espn": {
+   "away_rank": null,
+   "away_record": "12-16",
+   "conference": false,
+   "detail": "Mon, December 21st at 7:30 PM EST",
+   "home_rank": null,
+   "home_record": "19-9",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "MIA",
+   "alt": "#000000",
+   "color": "#98002e",
+   "id": "14",
+   "name": "Miami Heat",
+   "nick": "Heat",
+   "short": "Miami"
+  },
+  "id": "401910163",
+  "labels": {
+   "day": "Mon",
+   "time": "7:30 PM ET"
+  },
+  "metrics": null,
+  "period": "2026-12-21",
+  "period_label": "Dec 21",
+  "period_sort": "2026-12-21",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "12-16",
+   "home_rec": "19-9",
+   "score": 33.214285714285715
+  },
+  "start_utc": "2026-12-22T00:30:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401910164": {
+  "away": {
+   "abbr": "PHX",
+   "alt": "#e56020",
+   "color": "#29127a",
+   "id": "21",
+   "name": "Phoenix Suns",
+   "nick": "Suns",
+   "short": "Phoenix"
+  },
+  "date_et": "2026-12-21",
+  "espn": {
+   "away_rank": null,
+   "away_record": "14-14",
+   "conference": false,
+   "detail": "Mon, December 21st at 8:00 PM EST",
+   "home_rank": null,
+   "home_record": "20-9",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "MIN",
+   "alt": "#79bc43",
+   "color": "#266092",
+   "id": "16",
+   "name": "Minnesota Timberwolves",
+   "nick": "Timberwolves",
+   "short": "Minnesota"
+  },
+  "id": "401910164",
+  "labels": {
+   "day": "Mon",
+   "time": "8 PM ET"
+  },
+  "metrics": null,
+  "period": "2026-12-21",
+  "period_label": "Dec 21",
+  "period_sort": "2026-12-21",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "14-14",
+   "home_rec": "20-9",
+   "score": 50.689655172413794
+  },
+  "start_utc": "2026-12-22T01:00:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401910165": {
+  "away": {
+   "abbr": "MEM",
+   "alt": "#12173f",
+   "color": "#5d76a9",
+   "id": "29",
+   "name": "Memphis Grizzlies",
+   "nick": "Grizzlies",
+   "short": "Memphis"
+  },
+  "date_et": "2026-12-21",
+  "espn": {
+   "away_rank": null,
+   "away_record": "19-11",
+   "conference": false,
+   "detail": "Mon, December 21st at 8:00 PM EST",
+   "home_rank": null,
+   "home_record": "8-22",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "NO",
+   "alt": "#b4975a",
+   "color": "#0a2240",
+   "id": "3",
+   "name": "New Orleans Pelicans",
+   "nick": "Pelicans",
+   "short": "New Orleans"
+  },
+  "id": "401910165",
+  "labels": {
+   "day": "Mon",
+   "time": "8 PM ET"
+  },
+  "metrics": null,
+  "period": "2026-12-21",
+  "period_label": "Dec 21",
+  "period_sort": "2026-12-21",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "19-11",
+   "home_rec": "8-22",
+   "score": 26.999999999999996
+  },
+  "start_utc": "2026-12-22T01:00:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401910166": {
+  "away": {
+   "abbr": "MIL",
+   "alt": "#eee1c6",
+   "color": "#00471b",
+   "id": "15",
+   "name": "Milwaukee Bucks",
+   "nick": "Bucks",
+   "short": "Milwaukee"
+  },
+  "date_et": "2026-12-21",
+  "espn": {
+   "away_rank": null,
+   "away_record": "5-25",
+   "conference": false,
+   "detail": "Mon, December 21st at 8:00 PM EST",
+   "home_rank": null,
+   "home_record": "24-6",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "SA",
+   "alt": "#c4ced4",
+   "color": "#000000",
+   "id": "24",
+   "name": "San Antonio Spurs",
+   "nick": "Spurs",
+   "short": "San Antonio"
+  },
+  "id": "401910166",
+  "labels": {
+   "day": "Mon",
+   "time": "8 PM ET"
+  },
+  "metrics": null,
+  "period": "2026-12-21",
+  "period_label": "Dec 21",
+  "period_sort": "2026-12-21",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "5-25",
+   "home_rec": "24-7",
+   "score": 28.2258064516129
+  },
+  "start_utc": "2026-12-22T01:00:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401910167": {
+  "away": {
+   "abbr": "IND",
+   "alt": "#ffd520",
+   "color": "#0c2340",
+   "id": "11",
+   "name": "Indiana Pacers",
+   "nick": "Pacers",
+   "short": "Indiana"
+  },
+  "date_et": "2026-12-21",
+  "espn": {
+   "away_rank": null,
+   "away_record": "11-16",
+   "conference": false,
+   "detail": "Mon, December 21st at 10:00 PM EST",
+   "home_rank": null,
+   "home_record": "22-6",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "LAL",
+   "alt": "#fdb927",
+   "color": "#552583",
+   "id": "13",
+   "name": "Los Angeles Lakers",
+   "nick": "Lakers",
+   "short": "Los Angeles"
+  },
+  "id": "401910167",
+  "labels": {
+   "day": "Mon",
+   "time": "10 PM ET"
+  },
+  "metrics": null,
+  "period": "2026-12-21",
+  "period_label": "Dec 21",
+  "period_sort": "2026-12-21",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "11-16",
+   "home_rec": "22-6",
+   "score": 35.79365079365079
+  },
+  "start_utc": "2026-12-22T03:00:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401910168": {
+  "away": {
+   "abbr": "DEN",
+   "alt": "#fec524",
+   "color": "#0e2240",
+   "id": "7",
+   "name": "Denver Nuggets",
+   "nick": "Nuggets",
+   "short": "Denver"
+  },
+  "date_et": "2026-12-21",
+  "espn": {
+   "away_rank": null,
+   "away_record": "14-12",
+   "conference": false,
+   "detail": "Mon, December 21st at 10:30 PM EST",
+   "home_rank": null,
+   "home_record": "5-21",
+   "neutral": false
+  },
+  "home": {
+   "abbr": "LAC",
+   "alt": "#c8102e",
+   "color": "#12173f",
+   "id": "12",
+   "name": "LA Clippers",
+   "nick": "Clippers",
+   "short": "LA"
+  },
+  "id": "401910168",
+  "labels": {
+   "day": "Mon",
+   "time": "10:30 PM ET"
+  },
+  "metrics": null,
+  "period": "2026-12-21",
+  "period_label": "Dec 21",
+  "period_sort": "2026-12-21",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "14-12",
+   "home_rec": "5-21",
+   "score": 21.923076923076923
+  },
+  "start_utc": "2026-12-22T03:30:00+00:00",
+  "status": "pending",
   "video": null
  },
  "401937079": {
