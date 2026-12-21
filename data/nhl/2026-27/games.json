@@ -37768,7 +37768,11 @@
   },
   "start_utc": "2026-12-21T00:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "gMa2-VLM0-E",
+   "published": "2026-12-21T03:04:42Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  },
  "401892975": {
@@ -37837,7 +37841,7 @@
   "start_utc": "2026-12-21T00:00:00+00:00",
   "status": "final",
   "video": null,
-  "video_attempts": 1
+  "video_attempts": 2
  },
  "401892976": {
   "away": {
@@ -37905,7 +37909,7 @@
   "start_utc": "2026-12-21T00:00:00+00:00",
   "status": "final",
   "video": null,
-  "video_attempts": 1
+  "video_attempts": 2
  },
  "401892977": {
   "away": {
@@ -37922,7 +37926,7 @@
    "away_rank": 99,
    "away_record": "15-13-6",
    "conference": false,
-   "detail": "End of 2nd Period",
+   "detail": "13:33 - 3rd Period",
    "home_rank": 99,
    "home_record": "21-9-5",
    "neutral": false
