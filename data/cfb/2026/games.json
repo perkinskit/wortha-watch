@@ -64989,7 +64989,7 @@
    "away_rank": 99,
    "away_record": "7-5",
    "conference": false,
-   "detail": "Mon, December 21st at 11:00 AM EST",
+   "detail": "8:30 - 1st Quarter",
    "headline": "Myrtle Beach Bowl",
    "home_rank": 99,
    "home_record": "7-5",
@@ -65027,7 +65027,7 @@
    "score": 60.0
   },
   "start_utc": "2026-12-21T16:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401874408": {
