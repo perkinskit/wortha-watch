@@ -45,10 +45,22 @@ class NFL(League):
     def wp_series(self, g):
         return self.espn_wp_series(g, period_seconds=900.0, regulation_periods=4)
 
+    def include_event(self, ev):
+        """Skip the Pro Bowl Games (AFC/NFC pseudo-teams) in postseason week 4."""
+        comps = ev["competitions"][0]["competitors"]
+        return all(c["team"]["id"] in self.teams for c in comps) if self.teams else True
+
+    PLAYOFF_BONUS = {1: 25, 2: 30, 3: 35, 5: 40}
+
     def extra_stakes(self, g):
         h, a = g["home"]["abbr"], g["away"]["abbr"]
         pair = frozenset((h, a))
+        e = g.get("espn", {})
+        postseason = e.get("season_type") == 3
+        round_no = g["period_sort"] - 100 if postseason else 0
         return dict(
             division=DIV_OF.get(h) is not None and DIV_OF.get(h) == DIV_OF.get(a),
             rivalry=10 if pair in BIG_RIVALRIES else 5 if pair in RIVALRIES else 0,
+            ranked_bonus=self.PLAYOFF_BONUS.get(round_no, 25) if postseason else 0.0,
+            postseason=postseason, playoff=postseason,
         )

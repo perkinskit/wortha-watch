@@ -10,7 +10,7 @@
     <span class="chip"></span>
     <span class="rank">{{ r.rank if r.rank else '–' }}</span>
     <span class="matchup">{{ r.matchup }}<small>
-      {% if show_period %}{{ r.period_label }} · {% endif %}{{ r.when }}
+      {% if show_period %}{{ r.period_label }} · {% endif %}{{ r.when }}{% if r.tag %} · <b class="tag{% if r.playoff %} cfp{% endif %}">{{ r.tag }}</b>{% endif %}
       {% if r.status == 'pending' %} · not played yet
       {% elif r.status == 'live' %} · in progress
       {% elif r.status == 'unscored' %} · final, scoring soon

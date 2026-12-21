@@ -17,6 +17,17 @@ env = Environment(loader=FileSystemLoader(str(TEMPLATES)), autoescape=select_aut
 STATUS_ORDER = {"scored": 0, "unscored": 1, "live": 2, "pending": 3}
 
 
+def short_headline(h: str | None) -> str | None:
+    """'College Football Playoff Quarterfinal at the Vrbo Fiesta Bowl' -> 'CFP Quarterfinal · Vrbo Fiesta Bowl'."""
+    if not h:
+        return None
+    import re
+    h = re.sub(r"\s+presented by .*$", "", h, flags=re.I)
+    h = h.replace("College Football Playoff", "CFP").replace(" Game", "")
+    h = re.sub(r"\s+at the\s+", " · ", h, flags=re.I)
+    return h.strip()
+
+
 def row_for(g: dict, league) -> dict:
     """Public-safe projection of a game record. No result fields pass through."""
     st = g["stakes"] if g.get("stakes") else {}
@@ -35,6 +46,7 @@ def row_for(g: dict, league) -> dict:
         if hour >= 8 or (g["labels"]["day"] in ("Mon", "Thu")):
             when = f"{g['labels']['day']} night"
     espn = g.get("espn") or {}
+    tag = short_headline(espn.get("headline")) if espn.get("season_type") == 3 else None
     def rank_prefix(side):
         r = espn.get(f"{side}_rank")
         return f"#{r} " if league.slug == "cfb" and r and r <= 25 else ""
@@ -46,6 +58,7 @@ def row_for(g: dict, league) -> dict:
         away=g["away"], home=g["home"], away_rank=rank_prefix("away"), home_rank=rank_prefix("home"),
         matchup=f"{rank_prefix('away')}{g['away']['abbr']} @ {rank_prefix('home')}{g['home']['abbr']}",
         when=when, recs=recs, flags=flags, video=(g.get("video") or {}).get("id"),
+        tag=tag, playoff=bool(st.get("playoff")),
         start_utc=g["start_utc"], period=g["period"], period_label=g["period_label"], period_sort=g["period_sort"],
     )
 

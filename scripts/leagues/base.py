@@ -79,14 +79,23 @@ class League:
 
     # ---------- schedule via ESPN scoreboard ----------
     def scoreboard_pages(self) -> list[dict]:
-        """Which scoreboard requests to make this run. Weekly leagues: weeks not yet complete + current.
+        """Which scoreboard requests to make this run.
+        Weekly leagues: regular-season weeks that are missing, recent, or still have unfinished games, plus the
+        postseason pages once ESPN's season type flips to 3 (bowls / playoffs).
         Daily leagues: dates from the last incomplete date through today (ET)."""
         if self.cadence == "weekly":
-            cur = self.current_week()
-            have = {g["period_sort"] for g in self.games.values()}
-            weeks = {w for w in range(1, cur + 1) if w not in have} | {cur}
-            weeks |= {g["period_sort"] for g in self.games.values() if g["status"] != "final"}
-            return [dict(week=w, seasontype=2, **self.espn_scoreboard_params) for w in sorted(weeks)]
+            stype, wk = self.season_state()
+            reg_cur = wk if stype == 2 else self.week_count
+            have = {g["period_sort"] for g in self.games.values() if g["period_sort"] < 100}
+            last = max(have, default=0)
+            weeks = {w for w in range(1, reg_cur + 1) if w not in have}
+            weeks |= set(range(max(1, last - 2), reg_cur + 1))          # recent weeks: late adds, reschedules
+            weeks |= {g["period_sort"] for g in self.games.values() if g["status"] != "final" and g["period_sort"] < 100}
+            pages = [dict(week=w, seasontype=2, **self.espn_scoreboard_params) for w in sorted(weeks)]
+            if stype == 3 or any(g["period_sort"] >= 100 for g in self.games.values()):
+                pages += [dict(week=w, seasontype=3, **self.espn_scoreboard_params)
+                          for w in self.postseason_weeks(wk if stype == 3 else 1)]
+            return pages
         today = datetime.now(ET).date()
         if not self.games:
             start = self.season_start
@@ -100,12 +109,19 @@ class League:
             d += timedelta(days=1)
         return out
 
-    def current_week(self) -> int:
+    def season_state(self) -> tuple[int, int]:
+        """(season type, week) from ESPN's default scoreboard: type 2 = regular season, 3 = postseason."""
         j = espn(f"{self.espn_path}/scoreboard", **self.espn_scoreboard_params)
-        wk = (j.get("week") or {}).get("number")
-        if wk:
-            return int(wk)
-        return max([g["period_sort"] for g in self.games.values()] + [1])
+        stype = int((j.get("season") or {}).get("type") or 2)
+        wk = int((j.get("week") or {}).get("number") or 1)
+        return stype, wk
+
+    def postseason_weeks(self, current: int) -> list[int]:
+        """ESPN postseason week numbers to request. NFL rounds are weeks 1-5; CFB puts every bowl in week 1."""
+        return list(range(1, max(current, 1) + 1))
+
+    def include_event(self, ev: dict) -> bool:
+        return True
 
     def sync_schedule(self) -> None:
         """Create/refresh game records (teams, status, period, records, ranks) from ESPN scoreboards."""
@@ -121,6 +137,8 @@ class League:
         save_json(self.games_path, self.games)
 
     def ingest_event(self, ev: dict, page: dict) -> None:
+        if not self.include_event(ev):
+            return
         comp = ev["competitions"][0]
         status = comp["status"]["type"]
         state = "final" if status.get("completed") else ("live" if status.get("state") == "in" else "pending")
@@ -150,7 +168,9 @@ class League:
             labels=dict(day=day_label(start), time=et_time_label(start)),
             espn=dict(home_rank=home["rank"], away_rank=away["rank"], conference=bool(comp.get("conferenceCompetition")),
                       neutral=bool(comp.get("neutralSite")), detail=status.get("detail"),
-                      home_record=home["record"], away_record=away["record"]),
+                      home_record=home["record"], away_record=away["record"],
+                      season_type=int((ev.get("season") or page.get("season") or {}).get("type") or 2),
+                      headline=((comp.get("notes") or [{}])[0].get("headline") or None)),
         )
         if state == "final":
             rec["result"] = dict(home=home["score"], away=away["score"], detail=status.get("detail"))
@@ -164,10 +184,19 @@ class League:
     def period_for(self, ev: dict, page: dict, start: datetime):
         if self.cadence == "weekly":
             wk = int((ev.get("week") or page.get("week") or {}).get("number") or 0)
+            stype = int((ev.get("season") or page.get("season") or {}).get("type") or 2)
+            if stype == 3:
+                return self.postseason_period(ev, wk, start)
             return wk, f"week-{wk:02d}", f"Week {wk}"
         d = et_date(start)
         dt = datetime.fromisoformat(d)
         return d, d, dt.strftime("%b %-d")
+
+    POSTSEASON_ROUNDS = {1: "Wild Card", 2: "Divisional Round", 3: "Conference Championships", 4: "Pro Bowl", 5: "Super Bowl"}
+
+    def postseason_period(self, ev: dict, wk: int, start: datetime):
+        """Default (NFL-style): one period per playoff round, sorted after every regular-season week."""
+        return 100 + wk, f"playoffs-{wk}", self.POSTSEASON_ROUNDS.get(wk, f"Playoffs week {wk}")
 
     # ---------- metrics ----------
     def compute_metrics(self) -> int:
