@@ -38076,7 +38076,11 @@
   },
   "start_utc": "2026-12-21T19:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "9qw1vOZ_TFI",
+   "published": "2026-12-21T21:52:10Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  },
  "401892979": {
