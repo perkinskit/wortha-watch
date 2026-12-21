@@ -373,9 +373,11 @@
    "away_record": "23-10-5",
    "conference": false,
    "detail": "Final",
+   "headline": "NHL Global Series",
    "home_rank": 99,
    "home_record": "13-21-2",
-   "neutral": true
+   "neutral": true,
+   "season_type": 2
   },
   "home": {
    "abbr": "CHI",
@@ -37431,9 +37433,11 @@
    "away_record": "15-17-6",
    "conference": false,
    "detail": "Final",
+   "headline": null,
    "home_rank": 99,
    "home_record": "19-16-1",
-   "neutral": false
+   "neutral": false,
+   "season_type": 2
   },
   "home": {
    "abbr": "BOS",
@@ -37503,9 +37507,11 @@
    "away_record": "20-12-4",
    "conference": false,
    "detail": "Final",
+   "headline": null,
    "home_rank": 99,
    "home_record": "13-18-5",
-   "neutral": false
+   "neutral": false,
+   "season_type": 2
   },
   "home": {
    "abbr": "DET",
@@ -37575,9 +37581,11 @@
    "away_record": "14-17-3",
    "conference": false,
    "detail": "Final",
+   "headline": null,
    "home_rank": 99,
    "home_record": "18-13-5",
-   "neutral": false
+   "neutral": false,
+   "season_type": 2
   },
   "home": {
    "abbr": "BUF",
@@ -37647,9 +37655,11 @@
    "away_record": "21-12-2",
    "conference": false,
    "detail": "Final",
+   "headline": null,
    "home_rank": 99,
    "home_record": "18-15-5",
-   "neutral": false
+   "neutral": false,
+   "season_type": 2
   },
   "home": {
    "abbr": "WPG",
@@ -37719,9 +37729,11 @@
    "away_record": "19-10-7",
    "conference": false,
    "detail": "Final",
+   "headline": null,
    "home_rank": 99,
    "home_record": "27-10-0",
-   "neutral": false
+   "neutral": false,
+   "season_type": 2
   },
   "home": {
    "abbr": "NJ",
@@ -37791,9 +37803,11 @@
    "away_record": "18-16-3",
    "conference": false,
    "detail": "Final/OT",
+   "headline": null,
    "home_rank": 99,
    "home_record": "17-12-7",
-   "neutral": false
+   "neutral": false,
+   "season_type": 2
   },
   "home": {
    "abbr": "NYI",
@@ -37863,9 +37877,11 @@
    "away_record": "17-18-3",
    "conference": false,
    "detail": "Final",
+   "headline": null,
    "home_rank": 99,
    "home_record": "27-8-4",
-   "neutral": false
+   "neutral": false,
+   "season_type": 2
   },
   "home": {
    "abbr": "EDM",
@@ -37935,9 +37951,11 @@
    "away_record": "15-13-7",
    "conference": false,
    "detail": "Final/OT",
+   "headline": null,
    "home_rank": 99,
    "home_record": "22-9-5",
-   "neutral": false
+   "neutral": false,
+   "season_type": 2
   },
   "home": {
    "abbr": "COL",
@@ -38007,9 +38025,11 @@
    "away_record": "18-15-0",
    "conference": false,
    "detail": "Mon, December 21st at 2:00 PM EST",
+   "headline": null,
    "home_rank": 99,
    "home_record": "12-19-6",
-   "neutral": false
+   "neutral": false,
+   "season_type": 2
   },
   "home": {
    "abbr": "TOR",
@@ -38056,9 +38076,11 @@
    "away_record": "19-14-4",
    "conference": false,
    "detail": "Mon, December 21st at 7:00 PM EST",
+   "headline": null,
    "home_rank": 99,
    "home_record": "21-10-5",
-   "neutral": false
+   "neutral": false,
+   "season_type": 2
   },
   "home": {
    "abbr": "FLA",
@@ -38105,9 +38127,11 @@
    "away_record": "16-17-1",
    "conference": false,
    "detail": "Mon, December 21st at 7:00 PM EST",
+   "headline": null,
    "home_rank": 99,
    "home_record": "15-17-6",
-   "neutral": false
+   "neutral": false,
+   "season_type": 2
   },
   "home": {
    "abbr": "PHI",
@@ -38154,9 +38178,11 @@
    "away_record": "20-13-5",
    "conference": false,
    "detail": "Mon, December 21st at 9:00 PM EST",
+   "headline": null,
    "home_rank": 99,
    "home_record": "7-29-2",
-   "neutral": false
+   "neutral": false,
+   "season_type": 2
   },
   "home": {
    "abbr": "VAN",
@@ -38203,9 +38229,11 @@
    "away_record": "27-5-3",
    "conference": false,
    "detail": "Mon, December 21st at 10:00 PM EST",
+   "headline": null,
    "home_rank": 99,
    "home_record": "19-8-9",
-   "neutral": false
+   "neutral": false,
+   "season_type": 2
   },
   "home": {
    "abbr": "VGK",

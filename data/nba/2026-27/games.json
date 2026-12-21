@@ -27068,9 +27068,11 @@
    "away_record": "10-19",
    "conference": false,
    "detail": "Final",
+   "headline": null,
    "home_rank": null,
    "home_record": "10-18",
-   "neutral": false
+   "neutral": false,
+   "season_type": 2
   },
   "home": {
    "abbr": "BKN",
@@ -27138,9 +27140,11 @@
    "away_record": "21-8",
    "conference": false,
    "detail": "Final",
+   "headline": null,
    "home_rank": null,
    "home_record": "12-16",
-   "neutral": false
+   "neutral": false,
+   "season_type": 2
   },
   "home": {
    "abbr": "TOR",
@@ -27207,9 +27211,11 @@
    "away_record": "14-14",
    "conference": false,
    "detail": "Final",
+   "headline": null,
    "home_rank": null,
    "home_record": "19-11",
-   "neutral": false
+   "neutral": false,
+   "season_type": 2
   },
   "home": {
    "abbr": "MEM",
@@ -27277,9 +27283,11 @@
    "away_record": "7-23",
    "conference": false,
    "detail": "Final",
+   "headline": null,
    "home_rank": null,
    "home_record": "12-17",
-   "neutral": false
+   "neutral": false,
+   "season_type": 2
   },
   "home": {
    "abbr": "CLE",
@@ -27347,9 +27355,11 @@
    "away_record": "4-23",
    "conference": false,
    "detail": "Final",
+   "headline": null,
    "home_rank": null,
    "home_record": "19-9",
-   "neutral": false
+   "neutral": false,
+   "season_type": 2
   },
   "home": {
    "abbr": "MIA",
@@ -27417,9 +27427,11 @@
    "away_record": "15-13",
    "conference": false,
    "detail": "Final",
+   "headline": null,
    "home_rank": null,
    "home_record": "17-11",
-   "neutral": false
+   "neutral": false,
+   "season_type": 2
   },
   "home": {
    "abbr": "ATL",
@@ -27487,9 +27499,11 @@
    "away_record": "24-6",
    "conference": false,
    "detail": "Final",
+   "headline": null,
    "home_rank": null,
    "home_record": "8-22",
-   "neutral": false
+   "neutral": false,
+   "season_type": 2
   },
   "home": {
    "abbr": "NO",
@@ -27557,9 +27571,11 @@
    "away_record": "16-12",
    "conference": false,
    "detail": "Final",
+   "headline": null,
    "home_rank": null,
    "home_record": "21-8",
-   "neutral": false
+   "neutral": false,
+   "season_type": 2
   },
   "home": {
    "abbr": "BOS",
@@ -27627,9 +27643,11 @@
    "away_record": "15-13",
    "conference": false,
    "detail": "Final",
+   "headline": null,
    "home_rank": null,
    "home_record": "5-25",
-   "neutral": false
+   "neutral": false,
+   "season_type": 2
   },
   "home": {
    "abbr": "MIL",
@@ -27696,10 +27714,12 @@
    "away_rank": null,
    "away_record": "11-16",
    "conference": false,
-   "detail": "2:51 - 4th Quarter",
+   "detail": "1:34 - 4th Quarter",
+   "headline": null,
    "home_rank": null,
    "home_record": "5-21",
-   "neutral": false
+   "neutral": false,
+   "season_type": 2
   },
   "home": {
    "abbr": "LAC",
@@ -27746,9 +27766,11 @@
    "away_record": "19-9",
    "conference": false,
    "detail": "Mon, December 21st at 7:00 PM EST",
+   "headline": null,
    "home_rank": null,
    "home_record": "9-18",
-   "neutral": false
+   "neutral": false,
+   "season_type": 2
   },
   "home": {
    "abbr": "CHA",
@@ -27795,9 +27817,11 @@
    "away_record": "15-13",
    "conference": false,
    "detail": "Mon, December 21st at 7:00 PM EST",
+   "headline": null,
    "home_rank": null,
    "home_record": "12-17",
-   "neutral": false
+   "neutral": false,
+   "season_type": 2
   },
   "home": {
    "abbr": "CLE",
@@ -27844,9 +27868,11 @@
    "away_record": "4-23",
    "conference": false,
    "detail": "Mon, December 21st at 7:00 PM EST",
+   "headline": null,
    "home_rank": null,
    "home_record": "14-13",
-   "neutral": false
+   "neutral": false,
+   "season_type": 2
   },
   "home": {
    "abbr": "ORL",
@@ -27893,9 +27919,11 @@
    "away_record": "17-11",
    "conference": false,
    "detail": "Mon, December 21st at 7:30 PM EST",
+   "headline": null,
    "home_rank": null,
    "home_record": "10-18",
-   "neutral": false
+   "neutral": false,
+   "season_type": 2
   },
   "home": {
    "abbr": "BKN",
@@ -27942,9 +27970,11 @@
    "away_record": "12-16",
    "conference": false,
    "detail": "Mon, December 21st at 7:30 PM EST",
+   "headline": null,
    "home_rank": null,
    "home_record": "19-9",
-   "neutral": false
+   "neutral": false,
+   "season_type": 2
   },
   "home": {
    "abbr": "MIA",
@@ -27991,9 +28021,11 @@
    "away_record": "14-14",
    "conference": false,
    "detail": "Mon, December 21st at 8:00 PM EST",
+   "headline": null,
    "home_rank": null,
    "home_record": "20-9",
-   "neutral": false
+   "neutral": false,
+   "season_type": 2
   },
   "home": {
    "abbr": "MIN",
@@ -28040,9 +28072,11 @@
    "away_record": "19-11",
    "conference": false,
    "detail": "Mon, December 21st at 8:00 PM EST",
+   "headline": null,
    "home_rank": null,
    "home_record": "8-22",
-   "neutral": false
+   "neutral": false,
+   "season_type": 2
   },
   "home": {
    "abbr": "NO",
@@ -28089,9 +28123,11 @@
    "away_record": "5-25",
    "conference": false,
    "detail": "Mon, December 21st at 8:00 PM EST",
+   "headline": null,
    "home_rank": null,
    "home_record": "24-6",
-   "neutral": false
+   "neutral": false,
+   "season_type": 2
   },
   "home": {
    "abbr": "SA",
@@ -28138,9 +28174,11 @@
    "away_record": "11-16",
    "conference": false,
    "detail": "Mon, December 21st at 10:00 PM EST",
+   "headline": null,
    "home_rank": null,
    "home_record": "22-6",
-   "neutral": false
+   "neutral": false,
+   "season_type": 2
   },
   "home": {
    "abbr": "LAL",
@@ -28187,9 +28225,11 @@
    "away_record": "14-12",
    "conference": false,
    "detail": "Mon, December 21st at 10:30 PM EST",
+   "headline": null,
    "home_rank": null,
    "home_record": "5-21",
-   "neutral": false
+   "neutral": false,
+   "season_type": 2
   },
   "home": {
    "abbr": "LAC",
