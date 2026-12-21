@@ -65061,7 +65061,7 @@
    "away_rank": 99,
    "away_record": "8-5",
    "conference": false,
-   "detail": "End of 4th Quarter",
+   "detail": "Final",
    "headline": "Famous Idaho Potato Bowl",
    "home_rank": 99,
    "home_record": "8-5",
@@ -65082,12 +65082,28 @@
    "day": "Mon",
    "time": "2:30 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.12849162011173185,
+   "drama": 0.021840017852777775,
+   "finish": 0.0014285714285714299,
+   "max_swing": 0.0534,
+   "n_plays": 179,
+   "ot": false,
+   "volatility": 1.0812225277777778
+  },
   "period": "bowls-2026-12-21",
   "period_label": "Bowls Dec 21\u201327",
   "period_sort": 118,
-  "result": null,
+  "result": {
+   "away": 17,
+   "detail": "Final",
+   "home": 65
+  },
+  "scored_at": "2026-12-21T23:26:01.814712+00:00",
   "season": "2026",
+  "source": {
+   "wp": "espn"
+  },
   "stakes": {
    "away_rec": "8-4",
    "conference": false,
@@ -65099,7 +65115,7 @@
    "score": 62.5
   },
   "start_utc": "2026-12-21T19:30:00+00:00",
-  "status": "live",
+  "status": "final",
   "video": null
  },
  "401874409": {
