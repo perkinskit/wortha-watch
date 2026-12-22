@@ -28195,7 +28195,11 @@
   },
   "start_utc": "2026-12-22T01:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "4viL6BiV6U8",
+   "published": "2026-12-22T05:16:47Z",
+   "source": "youtube"
+  },
   "video_attempts": 5
  },
  "401910165": {
@@ -28357,7 +28361,7 @@
    "away_rank": null,
    "away_record": "12-16",
    "conference": false,
-   "detail": "10:13 - 4th Quarter",
+   "detail": "2:19 - 4th Quarter",
    "headline": null,
    "home_rank": null,
    "home_record": "22-6",
@@ -28408,7 +28412,7 @@
    "away_rank": null,
    "away_record": "14-12",
    "conference": false,
-   "detail": "7:30 - 3rd Quarter",
+   "detail": "End of 3rd Quarter",
    "headline": null,
    "home_rank": null,
    "home_record": "5-22",
@@ -28442,6 +28446,159 @@
   },
   "start_utc": "2026-12-22T03:30:00+00:00",
   "status": "live",
+  "video": null
+ },
+ "401910169": {
+  "away": {
+   "abbr": "TOR",
+   "alt": "#000000",
+   "color": "#d91244",
+   "id": "28",
+   "name": "Toronto Raptors",
+   "nick": "Raptors",
+   "short": "Toronto"
+  },
+  "date_et": "2026-12-22",
+  "espn": {
+   "away_rank": null,
+   "away_record": "12-16",
+   "conference": false,
+   "detail": "Tue, December 22nd at 7:00 PM EST",
+   "headline": null,
+   "home_rank": null,
+   "home_record": "10-19",
+   "neutral": false,
+   "season_type": 2
+  },
+  "home": {
+   "abbr": "WSH",
+   "alt": "#002b5c",
+   "color": "#e31837",
+   "id": "27",
+   "name": "Washington Wizards",
+   "nick": "Wizards",
+   "short": "Washington"
+  },
+  "id": "401910169",
+  "labels": {
+   "day": "Tue",
+   "time": "7 PM ET"
+  },
+  "metrics": null,
+  "period": "2026-12-22",
+  "period_label": "Dec 22",
+  "period_sort": "2026-12-22",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "12-16",
+   "home_rec": "10-19",
+   "score": 23.201970443349754
+  },
+  "start_utc": "2026-12-23T00:00:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401910170": {
+  "away": {
+   "abbr": "DET",
+   "alt": "#c8102e",
+   "color": "#1d428a",
+   "id": "8",
+   "name": "Detroit Pistons",
+   "nick": "Pistons",
+   "short": "Detroit"
+  },
+  "date_et": "2026-12-22",
+  "espn": {
+   "away_rank": null,
+   "away_record": "16-12",
+   "conference": false,
+   "detail": "Tue, December 22nd at 8:00 PM EST",
+   "headline": null,
+   "home_rank": null,
+   "home_record": "15-13",
+   "neutral": false,
+   "season_type": 2
+  },
+  "home": {
+   "abbr": "OKC",
+   "alt": "#ef3b24",
+   "color": "#007ac1",
+   "id": "25",
+   "name": "Oklahoma City Thunder",
+   "nick": "Thunder",
+   "short": "Oklahoma City"
+  },
+  "id": "401910170",
+  "labels": {
+   "day": "Tue",
+   "time": "8 PM ET"
+  },
+  "metrics": null,
+  "period": "2026-12-22",
+  "period_label": "Dec 22",
+  "period_sort": "2026-12-22",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "16-12",
+   "home_rec": "15-13",
+   "score": 48.214285714285715
+  },
+  "start_utc": "2026-12-23T01:00:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401910171": {
+  "away": {
+   "abbr": "DAL",
+   "alt": "#bbc4ca",
+   "color": "#0064b1",
+   "id": "6",
+   "name": "Dallas Mavericks",
+   "nick": "Mavericks",
+   "short": "Dallas"
+  },
+  "date_et": "2026-12-22",
+  "espn": {
+   "away_rank": null,
+   "away_record": "16-11",
+   "conference": false,
+   "detail": "Tue, December 22nd at 10:30 PM EST",
+   "headline": null,
+   "home_rank": null,
+   "home_record": "15-13",
+   "neutral": false,
+   "season_type": 2
+  },
+  "home": {
+   "abbr": "GS",
+   "alt": "#1d428a",
+   "color": "#fdb927",
+   "id": "9",
+   "name": "Golden State Warriors",
+   "nick": "Warriors",
+   "short": "Golden State"
+  },
+  "id": "401910171",
+  "labels": {
+   "day": "Tue",
+   "time": "10:30 PM ET"
+  },
+  "metrics": null,
+  "period": "2026-12-22",
+  "period_label": "Dec 22",
+  "period_sort": "2026-12-22",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "16-11",
+   "home_rec": "15-13",
+   "score": 48.84920634920634
+  },
+  "start_utc": "2026-12-23T03:30:00+00:00",
+  "status": "pending",
   "video": null
  },
  "401937079": {
