@@ -65131,12 +65131,12 @@
   "date_et": "2026-12-22",
   "espn": {
    "away_rank": 99,
-   "away_record": "6-6",
+   "away_record": "6-7",
    "conference": false,
-   "detail": "5:00 - 4th Quarter",
+   "detail": "Final",
    "headline": "Sanders Grossman Law Puerto Rico Bowl",
    "home_rank": 99,
-   "home_record": "8-4",
+   "home_record": "9-4",
    "neutral": true,
    "season_type": 3
   },
@@ -65154,12 +65154,28 @@
    "day": "Tue",
    "time": "1:30 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.6923076923076923,
+   "drama": 0.2862650227722223,
+   "finish": 0.0017888888888888893,
+   "max_swing": 0.2103,
+   "n_plays": 182,
+   "ot": false,
+   "volatility": 5.286648555555556
+  },
   "period": "bowls-2026-12-21",
   "period_label": "Bowls Dec 21\u201327",
   "period_sort": 118,
-  "result": null,
+  "result": {
+   "away": 9,
+   "detail": "Final",
+   "home": 28
+  },
+  "scored_at": "2026-12-22T22:04:06.127457+00:00",
   "season": "2026",
+  "source": {
+   "wp": "espn"
+  },
   "stakes": {
    "away_rec": "6-6",
    "conference": false,
@@ -65171,7 +65187,7 @@
    "score": 59.99999999999999
   },
   "start_utc": "2026-12-22T18:30:00+00:00",
-  "status": "live",
+  "status": "final",
   "video": null
  },
  "401874410": {
