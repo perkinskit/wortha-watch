@@ -28483,7 +28483,11 @@
   },
   "start_utc": "2026-12-22T03:30:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "fAbyf-pmx6U",
+   "published": "2026-12-22T06:09:19Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  },
  "401910169": {
