@@ -65423,7 +65423,7 @@
    "away_rank": 99,
    "away_record": "11-2",
    "conference": false,
-   "detail": "Wed, December 23rd at 5:30 PM EST",
+   "detail": "10:48 - 1st Quarter",
    "headline": "Lockheed Martin Armed Forces Bowl",
    "home_rank": 99,
    "home_record": "9-3",
@@ -65461,7 +65461,7 @@
    "score": 72.88461538461539
   },
   "start_utc": "2026-12-23T22:30:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401874414": {
