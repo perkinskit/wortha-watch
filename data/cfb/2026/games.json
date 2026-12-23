@@ -65349,12 +65349,12 @@
   "date_et": "2026-12-23",
   "espn": {
    "away_rank": 99,
-   "away_record": "9-3",
+   "away_record": "10-3",
    "conference": false,
-   "detail": "2:00 - 4th Quarter",
+   "detail": "Final",
    "headline": "AWM New Orleans Bowl",
    "home_rank": 99,
-   "home_record": "10-3",
+   "home_record": "10-4",
    "neutral": true,
    "season_type": 3
   },
@@ -65372,12 +65372,28 @@
    "day": "Wed",
    "time": "2 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.49079754601226994,
+   "drama": 0.21072853996666668,
+   "finish": 0.028464,
+   "max_swing": 0.1649,
+   "n_plays": 163,
+   "ot": false,
+   "volatility": 3.8313811666666666
+  },
   "period": "bowls-2026-12-21",
   "period_label": "Bowls Dec 21\u201327",
   "period_sort": 118,
-  "result": null,
+  "result": {
+   "away": 31,
+   "detail": "Final",
+   "home": 25
+  },
+  "scored_at": "2026-12-23T22:26:37.451387+00:00",
   "season": "2026",
+  "source": {
+   "wp": "espn"
+  },
   "stakes": {
    "away_rec": "9-3",
    "conference": false,
@@ -65389,7 +65405,7 @@
    "score": 70.57692307692307
   },
   "start_utc": "2026-12-23T19:00:00+00:00",
-  "status": "live",
+  "status": "final",
   "video": null
  },
  "401874413": {
