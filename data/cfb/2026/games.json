@@ -65203,12 +65203,12 @@
   "date_et": "2026-12-22",
   "espn": {
    "away_rank": 99,
-   "away_record": "11-2",
+   "away_record": "11-3",
    "conference": false,
-   "detail": "1:43 - 4th Quarter",
+   "detail": "Final",
    "headline": "StaffDNA Cure Bowl",
    "home_rank": 99,
-   "home_record": "9-4",
+   "home_record": "10-4",
    "neutral": true,
    "season_type": 3
   },
@@ -65226,12 +65226,28 @@
    "day": "Tue",
    "time": "5 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.47540983606557374,
+   "drama": 0.20650576639722223,
+   "finish": 0.05231818181818182,
+   "max_swing": 0.1321,
+   "n_plays": 183,
+   "ot": false,
+   "volatility": 4.854428194444447
+  },
   "period": "bowls-2026-12-21",
   "period_label": "Bowls Dec 21\u201327",
   "period_sort": 118,
-  "result": null,
+  "result": {
+   "away": 13,
+   "detail": "Final",
+   "home": 21
+  },
+  "scored_at": "2026-12-23T01:52:46.041290+00:00",
   "season": "2026",
+  "source": {
+   "wp": "espn"
+  },
   "stakes": {
    "away_rec": "11-2",
    "conference": false,
@@ -65243,7 +65259,7 @@
    "score": 71.15384615384615
   },
   "start_utc": "2026-12-22T22:00:00+00:00",
-  "status": "live",
+  "status": "final",
   "video": null
  },
  "401874411": {
@@ -65261,7 +65277,7 @@
    "away_rank": 99,
    "away_record": "6-6",
    "conference": false,
-   "detail": "Tue, December 22nd at 8:40 PM EST",
+   "detail": "13:20 - 1st Quarter",
    "headline": "Radiance Technologies Independence Bowl",
    "home_rank": 22,
    "home_record": "8-4",
@@ -65301,7 +65317,7 @@
    "score": 66.0
   },
   "start_utc": "2026-12-23T01:40:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401874412": {
