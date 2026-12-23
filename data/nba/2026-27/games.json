@@ -28698,7 +28698,11 @@
   },
   "start_utc": "2026-12-23T03:30:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "73exliMSYmA",
+   "published": "2026-12-23T06:14:38Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  },
  "401910172": {
@@ -29377,7 +29381,7 @@
   "date_et": "2026-12-23",
   "espn": {
    "away_rank": null,
-   "away_record": "16-11",
+   "away_record": "17-11",
    "conference": false,
    "detail": "Wed, December 23rd at 10:00 PM EST",
    "headline": null,
