@@ -65275,12 +65275,12 @@
   "date_et": "2026-12-22",
   "espn": {
    "away_rank": 99,
-   "away_record": "6-6",
+   "away_record": "6-7",
    "conference": false,
-   "detail": "1:56 - 4th Quarter",
+   "detail": "Final",
    "headline": "Radiance Technologies Independence Bowl",
    "home_rank": 22,
-   "home_record": "8-4",
+   "home_record": "9-4",
    "neutral": true,
    "season_type": 3
   },
@@ -65298,12 +65298,28 @@
    "day": "Tue",
    "time": "8:40 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.37362637362637363,
+   "drama": 0.15006669833888894,
+   "finish": 0.001799999999999999,
+   "max_swing": 0.16210000000000002,
+   "n_plays": 182,
+   "ot": false,
+   "volatility": 2.557167111111112
+  },
   "period": "bowls-2026-12-21",
   "period_label": "Bowls Dec 21\u201327",
   "period_sort": 118,
-  "result": null,
+  "result": {
+   "away": 23,
+   "detail": "Final",
+   "home": 41
+  },
+  "scored_at": "2026-12-23T05:22:12.691649+00:00",
   "season": "2026",
+  "source": {
+   "wp": "espn"
+  },
   "stakes": {
    "away_rec": "6-6",
    "conference": false,
@@ -65317,7 +65333,7 @@
    "score": 66.0
   },
   "start_utc": "2026-12-23T01:40:00+00:00",
-  "status": "live",
+  "status": "final",
   "video": null
  },
  "401874412": {
