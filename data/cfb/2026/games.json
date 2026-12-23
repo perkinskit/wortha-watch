@@ -65351,7 +65351,7 @@
    "away_rank": 99,
    "away_record": "9-3",
    "conference": false,
-   "detail": "Wed, December 23rd at 2:00 PM EST",
+   "detail": "7:30 - 1st Quarter",
    "headline": "AWM New Orleans Bowl",
    "home_rank": 99,
    "home_record": "10-3",
@@ -65389,7 +65389,7 @@
    "score": 70.57692307692307
   },
   "start_utc": "2026-12-23T19:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401874413": {
