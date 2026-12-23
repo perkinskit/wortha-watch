@@ -28646,12 +28646,12 @@
   "date_et": "2026-12-22",
   "espn": {
    "away_rank": null,
-   "away_record": "16-11",
+   "away_record": "17-11",
    "conference": false,
-   "detail": "8:15 - 4th Quarter",
+   "detail": "Final",
    "headline": null,
    "home_rank": null,
-   "home_record": "15-13",
+   "home_record": "15-14",
    "neutral": false,
    "season_type": 2
   },
@@ -28669,20 +28669,37 @@
    "day": "Tue",
    "time": "10:30 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.510548523206751,
+   "drama": 0.2523423894444444,
+   "finish": 0.028043478260869576,
+   "max_swing": 0.07799999999999996,
+   "n_plays": 474,
+   "ot": false,
+   "volatility": 9.336432986111111
+  },
   "period": "2026-12-22",
   "period_label": "Dec 22",
   "period_sort": "2026-12-22",
-  "result": null,
+  "result": {
+   "away": 128,
+   "detail": "Final",
+   "home": 118
+  },
+  "scored_at": "2026-12-23T06:03:39.677534+00:00",
   "season": "2026-27",
+  "source": {
+   "wp": "espn"
+  },
   "stakes": {
    "away_rec": "16-11",
    "home_rec": "15-13",
    "score": 48.84920634920634
   },
   "start_utc": "2026-12-23T03:30:00+00:00",
-  "status": "live",
-  "video": null
+  "status": "final",
+  "video": null,
+  "video_attempts": 1
  },
  "401910172": {
   "away": {
@@ -29390,9 +29407,9 @@
   "result": null,
   "season": "2026-27",
   "stakes": {
-   "away_rec": "16-11",
+   "away_rec": "17-11",
    "home_rec": "4-24",
-   "score": 22.06349206349206
+   "score": 22.5
   },
   "start_utc": "2026-12-24T03:00:00+00:00",
   "status": "pending",
@@ -29411,7 +29428,7 @@
   "date_et": "2026-12-23",
   "espn": {
    "away_rank": null,
-   "away_record": "15-13",
+   "away_record": "15-14",
    "conference": false,
    "detail": "Wed, December 23rd at 10:30 PM EST",
    "headline": null,
@@ -29441,9 +29458,9 @@
   "result": null,
   "season": "2026-27",
   "stakes": {
-   "away_rec": "15-13",
+   "away_rec": "15-14",
    "home_rec": "5-23",
-   "score": 21.42857142857143
+   "score": 20.874384236453203
   },
   "start_utc": "2026-12-24T03:30:00+00:00",
   "status": "pending",
