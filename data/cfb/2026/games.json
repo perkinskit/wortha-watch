@@ -65205,7 +65205,7 @@
    "away_rank": 99,
    "away_record": "11-2",
    "conference": false,
-   "detail": "9:10 - 4th Quarter",
+   "detail": "1:43 - 4th Quarter",
    "headline": "StaffDNA Cure Bowl",
    "home_rank": 99,
    "home_record": "9-4",
@@ -65261,7 +65261,7 @@
    "away_rank": 99,
    "away_record": "6-6",
    "conference": false,
-   "detail": "Tue, December 22nd at 8:30 PM EST",
+   "detail": "Tue, December 22nd at 8:40 PM EST",
    "headline": "Radiance Technologies Independence Bowl",
    "home_rank": 22,
    "home_record": "8-4",
@@ -65280,7 +65280,7 @@
   "id": "401874411",
   "labels": {
    "day": "Tue",
-   "time": "8:30 PM ET"
+   "time": "8:40 PM ET"
   },
   "metrics": null,
   "period": "bowls-2026-12-21",
@@ -65300,7 +65300,7 @@
    ],
    "score": 66.0
   },
-  "start_utc": "2026-12-23T01:30:00+00:00",
+  "start_utc": "2026-12-23T01:40:00+00:00",
   "status": "pending",
   "video": null
  },
