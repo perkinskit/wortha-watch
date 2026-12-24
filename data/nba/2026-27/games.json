@@ -28986,7 +28986,11 @@
   },
   "start_utc": "2026-12-24T00:30:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "cwAeVortx4Y",
+   "published": "2026-12-24T03:40:15Z",
+   "source": "youtube"
+  },
   "video_attempts": 2
  },
  "401910176": {
@@ -29342,7 +29346,11 @@
   },
   "start_utc": "2026-12-24T01:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "5RhM6OxzI10",
+   "published": "2026-12-24T03:44:32Z",
+   "source": "youtube"
+  },
   "video_attempts": 2
  },
  "401910181": {
@@ -29410,7 +29418,11 @@
   },
   "start_utc": "2026-12-24T01:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "LwBkFMtVqrY",
+   "published": "2026-12-24T03:47:56Z",
+   "source": "youtube"
+  },
   "video_attempts": 2
  },
  "401910182": {
@@ -29479,7 +29491,7 @@
   "start_utc": "2026-12-24T01:00:00+00:00",
   "status": "final",
   "video": null,
-  "video_attempts": 2
+  "video_attempts": 3
  },
  "401910183": {
   "away": {
@@ -29496,7 +29508,7 @@
    "away_rank": null,
    "away_record": "12-17",
    "conference": false,
-   "detail": "7:16 - 3rd Quarter",
+   "detail": "11:34 - 4th Quarter",
    "headline": null,
    "home_rank": null,
    "home_record": "15-14",
@@ -29547,7 +29559,7 @@
    "away_rank": null,
    "away_record": "15-12",
    "conference": false,
-   "detail": "38.0 - 1st Quarter",
+   "detail": "4:53 - 2nd Quarter",
    "headline": null,
    "home_rank": null,
    "home_record": "23-6",
@@ -29598,7 +29610,7 @@
    "away_rank": null,
    "away_record": "17-11",
    "conference": false,
-   "detail": "11.5 - 1st Quarter",
+   "detail": "7:11 - 2nd Quarter",
    "headline": null,
    "home_rank": null,
    "home_record": "4-24",
@@ -29649,7 +29661,7 @@
    "away_rank": null,
    "away_record": "15-14",
    "conference": false,
-   "detail": "Wed, December 23rd at 10:30 PM EST",
+   "detail": "2:49 - 1st Quarter",
    "headline": null,
    "home_rank": null,
    "home_record": "5-23",
@@ -29682,7 +29694,7 @@
    "score": 20.874384236453203
   },
   "start_utc": "2026-12-24T03:30:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401937079": {
