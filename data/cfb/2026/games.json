@@ -65567,7 +65567,7 @@
    "away_rank": 99,
    "away_record": "7-5",
    "conference": false,
-   "detail": "Thu, December 24th at 2:30 PM EST",
+   "detail": "13:32 - 1st Quarter",
    "headline": "Isleta New Mexico Bowl",
    "home_rank": 99,
    "home_record": "6-6",
@@ -65605,7 +65605,7 @@
    "score": 57.50000000000001
   },
   "start_utc": "2026-12-24T19:30:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401874416": {
