@@ -65421,12 +65421,12 @@
   "date_et": "2026-12-23",
   "espn": {
    "away_rank": 99,
-   "away_record": "11-2",
+   "away_record": "11-3",
    "conference": false,
-   "detail": "End of 4th Quarter",
+   "detail": "Final",
    "headline": "Lockheed Martin Armed Forces Bowl",
    "home_rank": 99,
-   "home_record": "9-3",
+   "home_record": "10-3",
    "neutral": true,
    "season_type": 3
   },
@@ -65444,12 +65444,28 @@
    "day": "Wed",
    "time": "5:30 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.21232876712328766,
+   "drama": 0.05157335725833333,
+   "finish": 0.0016000000000000014,
+   "max_swing": 0.16380000000000006,
+   "n_plays": 146,
+   "ot": false,
+   "volatility": 1.2273709722222221
+  },
   "period": "bowls-2026-12-21",
   "period_label": "Bowls Dec 21\u201327",
   "period_sort": 118,
-  "result": null,
+  "result": {
+   "away": 7,
+   "detail": "Final",
+   "home": 31
+  },
+  "scored_at": "2026-12-24T01:53:07.972122+00:00",
   "season": "2026",
+  "source": {
+   "wp": "espn"
+  },
   "stakes": {
    "away_rec": "11-2",
    "conference": false,
@@ -65461,7 +65477,7 @@
    "score": 72.88461538461539
   },
   "start_utc": "2026-12-23T22:30:00+00:00",
-  "status": "live",
+  "status": "final",
   "video": null
  },
  "401874414": {
@@ -66558,7 +66574,7 @@
    "away_rank": 99,
    "away_record": "7-5",
    "conference": false,
-   "detail": "0:30 - 1st Quarter",
+   "detail": "9:25 - 2nd Quarter",
    "headline": "San Diego County Credit Union Poinsettia Bowl",
    "home_rank": 99,
    "home_record": "7-5",
