@@ -65423,7 +65423,7 @@
    "away_rank": 99,
    "away_record": "11-2",
    "conference": false,
-   "detail": "11:02 - 3rd Quarter",
+   "detail": "End of 3rd Quarter",
    "headline": "Lockheed Martin Armed Forces Bowl",
    "home_rank": 99,
    "home_record": "9-3",
@@ -66558,7 +66558,7 @@
    "away_rank": 99,
    "away_record": "7-5",
    "conference": false,
-   "detail": "Wed, December 23rd at 7:30 PM EST",
+   "detail": "11:53 - 1st Quarter",
    "headline": "San Diego County Credit Union Poinsettia Bowl",
    "home_rank": 99,
    "home_record": "7-5",
@@ -66596,7 +66596,7 @@
    "score": 60.0
   },
   "start_utc": "2026-12-24T00:30:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401915453": {
