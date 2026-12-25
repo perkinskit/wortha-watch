@@ -638,7 +638,7 @@
    "away_rank": null,
    "away_record": "26-6",
    "conference": false,
-   "detail": "Fri, December 25th at 12:00 PM EST",
+   "detail": "5:15 - 1st Quarter",
    "headline": null,
    "home_rank": null,
    "home_record": "15-15",
@@ -671,7 +671,7 @@
    "score": 53.63636363636363
   },
   "start_utc": "2026-12-25T17:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401909098": {
