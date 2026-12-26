@@ -65709,12 +65709,12 @@
   "date_et": "2026-12-26",
   "espn": {
    "away_rank": 99,
-   "away_record": "7-5",
+   "away_record": "7-6",
    "conference": false,
-   "detail": "0:18 - 4th Quarter",
+   "detail": "Final",
    "headline": "Bad Boy Mowers Pinstripe Bowl",
    "home_rank": 99,
-   "home_record": "7-5",
+   "home_record": "8-5",
    "neutral": true,
    "season_type": 3
   },
@@ -65732,12 +65732,28 @@
    "day": "Sat",
    "time": "12 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.7897727272727273,
+   "drama": 0.6603893653749999,
+   "finish": 0.2423894736842105,
+   "max_swing": 0.2832,
+   "n_plays": 176,
+   "ot": false,
+   "volatility": 7.635223527777776
+  },
   "period": "bowls-2026-12-21",
   "period_label": "Bowls Dec 21\u201327",
   "period_sort": 118,
-  "result": null,
+  "result": {
+   "away": 14,
+   "detail": "Final",
+   "home": 20
+  },
+  "scored_at": "2026-12-26T20:37:12.930167+00:00",
   "season": "2026",
+  "source": {
+   "wp": "espn"
+  },
   "stakes": {
    "away_rec": "7-5",
    "conference": false,
@@ -65749,7 +65765,7 @@
    "score": 60.0
   },
   "start_utc": "2026-12-26T17:00:00+00:00",
-  "status": "live",
+  "status": "final",
   "video": null
  },
  "401874418": {
@@ -65767,7 +65783,7 @@
    "away_rank": 99,
    "away_record": "9-3",
    "conference": false,
-   "detail": "9:36 - 2nd Quarter",
+   "detail": "2:41 - 2nd Quarter",
    "headline": "Wasabi Fenway Bowl",
    "home_rank": 99,
    "home_record": "6-6",
@@ -65823,7 +65839,7 @@
    "away_rank": 99,
    "away_record": "6-6",
    "conference": false,
-   "detail": "Sat, December 26th at 3:30 PM EST",
+   "detail": "15:00 - 1st Quarter",
    "headline": "Duke's Mayo Bowl",
    "home_rank": 99,
    "home_record": "6-6",
@@ -65861,7 +65877,7 @@
    "score": 55.0
   },
   "start_utc": "2026-12-26T20:30:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401874420": {
