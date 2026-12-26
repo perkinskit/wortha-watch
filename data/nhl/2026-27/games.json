@@ -39207,7 +39207,7 @@
    "away_rank": 99,
    "away_record": "20-12-5",
    "conference": false,
-   "detail": "Sat, December 26th at 6:00 PM EST",
+   "detail": "9:51 - 1st Period",
    "headline": null,
    "home_rank": 99,
    "home_record": "21-11-5",
@@ -39240,7 +39240,7 @@
    "score": 48.155080213903744
   },
   "start_utc": "2026-12-26T23:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401892995": {
