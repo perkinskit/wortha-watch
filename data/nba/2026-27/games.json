@@ -30211,7 +30211,7 @@
   "start_utc": "2026-12-26T18:00:00+00:00",
   "status": "final",
   "video": null,
-  "video_attempts": 2
+  "video_attempts": 3
  },
  "401910188": {
   "away": {
@@ -30228,7 +30228,7 @@
    "away_rank": null,
    "away_record": "11-18",
    "conference": false,
-   "detail": "Sat, December 26th at 3:30 PM EST",
+   "detail": "3:22 - 1st Quarter",
    "headline": null,
    "home_rank": null,
    "home_record": "18-11",
@@ -30261,7 +30261,7 @@
    "score": 30.0
   },
   "start_utc": "2026-12-26T20:30:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401910189": {
