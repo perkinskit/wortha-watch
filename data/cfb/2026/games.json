@@ -65853,12 +65853,12 @@
   "date_et": "2026-12-26",
   "espn": {
    "away_rank": 99,
-   "away_record": "6-6",
+   "away_record": "7-6",
    "conference": false,
-   "detail": "4:32 - 4th Quarter",
+   "detail": "Final",
    "headline": "Duke's Mayo Bowl",
    "home_rank": 99,
-   "home_record": "6-6",
+   "home_record": "6-7",
    "neutral": true,
    "season_type": 3
   },
@@ -65876,12 +65876,28 @@
    "day": "Sat",
    "time": "3:30 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.5806451612903226,
+   "drama": 0.12584200898888892,
+   "finish": 0.001837499999999992,
+   "max_swing": 0.122,
+   "n_plays": 155,
+   "ot": false,
+   "volatility": 2.8274434444444445
+  },
   "period": "bowls-2026-12-21",
   "period_label": "Bowls Dec 21\u201327",
   "period_sort": 118,
-  "result": null,
+  "result": {
+   "away": 35,
+   "detail": "Final",
+   "home": 14
+  },
+  "scored_at": "2026-12-26T23:45:08.799783+00:00",
   "season": "2026",
+  "source": {
+   "wp": "espn"
+  },
   "stakes": {
    "away_rec": "6-6",
    "conference": false,
@@ -65893,7 +65909,7 @@
    "score": 55.0
   },
   "start_utc": "2026-12-26T20:30:00+00:00",
-  "status": "live",
+  "status": "final",
   "video": null
  },
  "401874420": {
@@ -65911,7 +65927,7 @@
    "away_rank": 99,
    "away_record": "7-5",
    "conference": false,
-   "detail": "11:39 - 2nd Quarter",
+   "detail": "2:42 - 2nd Quarter",
    "headline": "68 Ventures Bowl",
    "home_rank": 99,
    "home_record": "6-6",
