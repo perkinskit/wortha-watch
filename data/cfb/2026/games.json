@@ -65783,7 +65783,7 @@
    "away_rank": 99,
    "away_record": "9-3",
    "conference": false,
-   "detail": "4:09 - 4th Quarter",
+   "detail": "0:04 - 4th Quarter",
    "headline": "Wasabi Fenway Bowl",
    "home_rank": 99,
    "home_record": "6-6",
@@ -65839,7 +65839,7 @@
    "away_rank": 99,
    "away_record": "6-6",
    "conference": false,
-   "detail": "15:00 - 3rd Quarter",
+   "detail": "4:03 - 3rd Quarter",
    "headline": "Duke's Mayo Bowl",
    "home_rank": 99,
    "home_record": "6-6",
@@ -65895,7 +65895,7 @@
    "away_rank": 99,
    "away_record": "7-5",
    "conference": false,
-   "detail": "Sat, December 26th at 5:30 PM EST",
+   "detail": "15:00 - 1st Quarter",
    "headline": "68 Ventures Bowl",
    "home_rank": 99,
    "home_record": "6-6",
@@ -65933,7 +65933,7 @@
    "score": 57.50000000000001
   },
   "start_utc": "2026-12-26T22:30:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401874422": {
