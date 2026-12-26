@@ -832,7 +832,11 @@
   },
   "start_utc": "2026-12-25T22:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "QKiTnGirLyQ",
+   "published": "2026-12-26T01:08:51Z",
+   "source": "youtube"
+  },
   "video_attempts": 2
  },
  "401909100": {
@@ -850,7 +854,7 @@
    "away_rank": null,
    "away_record": "16-14",
    "conference": false,
-   "detail": "Fri, December 25th at 8:00 PM EST",
+   "detail": "5:08 - 1st Quarter",
    "headline": null,
    "home_rank": null,
    "home_record": "21-10",
@@ -883,7 +887,7 @@
    "score": 51.32258064516129
   },
   "start_utc": "2026-12-26T01:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401909101": {
