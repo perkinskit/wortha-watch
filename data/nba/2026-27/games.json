@@ -976,7 +976,11 @@
   },
   "start_utc": "2026-12-26T03:30:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "IScVljQGVzg",
+   "published": "2026-12-26T06:20:37Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  },
  "401909277": {
