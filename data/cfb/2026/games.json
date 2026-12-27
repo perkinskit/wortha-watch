@@ -65927,7 +65927,7 @@
    "away_rank": 99,
    "away_record": "7-5",
    "conference": false,
-   "detail": "Halftime",
+   "detail": "8:09 - 3rd Quarter",
    "headline": "68 Ventures Bowl",
    "home_rank": 99,
    "home_record": "6-6",
@@ -65983,7 +65983,7 @@
    "away_rank": 99,
    "away_record": "6-6",
    "conference": false,
-   "detail": "Sat, December 26th at 7:30 PM EST",
+   "detail": "10:41 - 1st Quarter",
    "headline": "Cactus Bowl",
    "home_rank": 99,
    "home_record": "6-6",
@@ -66021,7 +66021,7 @@
    "score": 55.0
   },
   "start_utc": "2026-12-27T00:30:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401874423": {
