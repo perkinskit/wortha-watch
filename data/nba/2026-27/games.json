@@ -30662,12 +30662,12 @@
   "date_et": "2026-12-26",
   "espn": {
    "away_rank": null,
-   "away_record": "21-11",
+   "away_record": "22-11",
    "conference": false,
-   "detail": "7:41 - 4th Quarter",
+   "detail": "Final",
    "headline": null,
    "home_rank": null,
-   "home_record": "6-23",
+   "home_record": "6-24",
    "neutral": false,
    "season_type": 2
   },
@@ -30685,20 +30685,37 @@
    "day": "Sat",
    "time": "10:30 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.05242718446601942,
+   "drama": 0.0323475234375,
+   "finish": 0.0018909090909090926,
+   "max_swing": 0.04099999999999998,
+   "n_plays": 515,
+   "ot": false,
+   "volatility": 2.804018020833333
+  },
   "period": "2026-12-26",
   "period_label": "Dec 26",
   "period_sort": "2026-12-26",
-  "result": null,
+  "result": {
+   "away": 122,
+   "detail": "Final",
+   "home": 100
+  },
+  "scored_at": "2026-12-27T05:59:32.284468+00:00",
   "season": "2026-27",
+  "source": {
+   "wp": "espn"
+  },
   "stakes": {
    "away_rec": "21-11",
    "home_rec": "6-23",
    "score": 25.894396551724135
   },
   "start_utc": "2026-12-27T03:30:00+00:00",
-  "status": "live",
-  "video": null
+  "status": "final",
+  "video": null,
+  "video_attempts": 1
  },
  "401910195": {
   "away": {
@@ -31228,7 +31245,7 @@
    "detail": "Sun, December 27th at 9:00 PM EST",
    "headline": null,
    "home_rank": null,
-   "home_record": "6-23",
+   "home_record": "6-24",
    "neutral": false,
    "season_type": 2
   },
@@ -31254,8 +31271,8 @@
   "season": "2026-27",
   "stakes": {
    "away_rec": "20-11",
-   "home_rec": "6-23",
-   "score": 25.561735261401555
+   "home_rec": "6-24",
+   "score": 25.35483870967742
   },
   "start_utc": "2026-12-28T02:00:00+00:00",
   "status": "pending",
@@ -31274,7 +31291,7 @@
   "date_et": "2026-12-27",
   "espn": {
    "away_rank": null,
-   "away_record": "21-11",
+   "away_record": "22-11",
    "conference": false,
    "detail": "Sun, December 27th at 9:00 PM EST",
    "headline": null,
@@ -31304,9 +31321,9 @@
   "result": null,
   "season": "2026-27",
   "stakes": {
-   "away_rec": "21-11",
+   "away_rec": "22-11",
    "home_rec": "23-8",
-   "score": 56.94556451612903
+   "score": 57.25806451612903
   },
   "start_utc": "2026-12-28T02:00:00+00:00",
   "status": "pending",
