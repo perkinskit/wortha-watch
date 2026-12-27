@@ -40073,7 +40073,11 @@
   },
   "start_utc": "2026-12-27T20:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "cpKW_7809bU",
+   "published": "2026-12-27T22:59:09Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  },
  "401893006": {
@@ -40142,7 +40146,7 @@
    "away_rank": 99,
    "away_record": "19-16-3",
    "conference": false,
-   "detail": "0:16 - 1st Period",
+   "detail": "18:38 - 2nd Period",
    "headline": null,
    "home_rank": 99,
    "home_record": "21-14-4",
