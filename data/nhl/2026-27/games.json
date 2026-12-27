@@ -39501,12 +39501,12 @@
   "date_et": "2026-12-26",
   "espn": {
    "away_rank": 99,
-   "away_record": "18-17-1",
+   "away_record": "18-18-1",
    "conference": false,
-   "detail": "2:19 - 3rd Period",
+   "detail": "Final",
    "headline": null,
    "home_rank": 99,
-   "home_record": "19-15-0",
+   "home_record": "20-15-0",
    "neutral": false,
    "season_type": 2
   },
@@ -39524,20 +39524,39 @@
    "day": "Sat",
    "time": "8 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.5555555555555556,
+   "drama": 0.3205272117080956,
+   "finish": 0.06575446731423278,
+   "max_swing": 0.21666405780566056,
+   "n_plays": 225,
+   "ot": false,
+   "volatility": 2.3490485402909282
+  },
   "period": "2026-12-26",
   "period_label": "Dec 26",
   "period_sort": "2026-12-26",
-  "result": null,
+  "result": {
+   "away": 4,
+   "detail": "Final",
+   "home": 6
+  },
+  "scored_at": "2026-12-27T03:55:39.326179+00:00",
   "season": "2026-27",
+  "source": {
+   "p0": 0.622,
+   "total": 6.5,
+   "wp": "poisson-model"
+  },
   "stakes": {
    "away_rec": "17-17",
    "home_rec": "18-14",
    "score": 46.875
   },
   "start_utc": "2026-12-27T01:00:00+00:00",
-  "status": "live",
-  "video": null
+  "status": "final",
+  "video": null,
+  "video_attempts": 1
  },
  "401892999": {
   "away": {
@@ -39776,7 +39795,7 @@
    "away_rank": 99,
    "away_record": "8-29-2",
    "conference": false,
-   "detail": "7:55 - 1st Period",
+   "detail": "End of 1st Period",
    "headline": null,
    "home_rank": 99,
    "home_record": "14-20-4",
@@ -39827,7 +39846,7 @@
    "away_rank": 99,
    "away_record": "20-14-5",
    "conference": false,
-   "detail": "2:45 - 1st Period",
+   "detail": "End of 1st Period",
    "headline": null,
    "home_rank": 99,
    "home_record": "15-17-3",
@@ -39878,7 +39897,7 @@
    "away_rank": 99,
    "away_record": "20-9-9",
    "conference": false,
-   "detail": "5:25 - 1st Period",
+   "detail": "End of 1st Period",
    "headline": null,
    "home_rank": 99,
    "home_record": "19-18-3",

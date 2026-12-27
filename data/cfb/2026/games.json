@@ -65997,12 +65997,12 @@
   "date_et": "2026-12-26",
   "espn": {
    "away_rank": 99,
-   "away_record": "6-6",
+   "away_record": "6-7",
    "conference": false,
-   "detail": "3:41 - 4th Quarter",
+   "detail": "Final",
    "headline": "Cactus Bowl",
    "home_rank": 99,
-   "home_record": "6-6",
+   "home_record": "7-6",
    "neutral": true,
    "season_type": 3
   },
@@ -66020,12 +66020,28 @@
    "day": "Sat",
    "time": "7:30 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.5953757225433526,
+   "drama": 0.14767723686388895,
+   "finish": 0.008463157894736844,
+   "max_swing": 0.118,
+   "n_plays": 173,
+   "ot": false,
+   "volatility": 3.561036861111112
+  },
   "period": "bowls-2026-12-21",
   "period_label": "Bowls Dec 21\u201327",
   "period_sort": 118,
-  "result": null,
+  "result": {
+   "away": 3,
+   "detail": "Final",
+   "home": 24
+  },
+  "scored_at": "2026-12-27T03:55:29.946146+00:00",
   "season": "2026",
+  "source": {
+   "wp": "espn"
+  },
   "stakes": {
    "away_rec": "6-6",
    "conference": false,
@@ -66037,7 +66053,7 @@
    "score": 55.0
   },
   "start_utc": "2026-12-27T00:30:00+00:00",
-  "status": "live",
+  "status": "final",
   "video": null
  },
  "401874423": {
