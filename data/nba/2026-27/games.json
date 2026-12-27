@@ -30714,7 +30714,11 @@
   },
   "start_utc": "2026-12-27T03:30:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "IwC7gVRl1Zg",
+   "published": "2026-12-27T06:11:43Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  },
  "401910195": {
