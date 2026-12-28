@@ -40199,7 +40199,7 @@
   "start_utc": "2026-12-27T22:00:00+00:00",
   "status": "final",
   "video": null,
-  "video_attempts": 1
+  "video_attempts": 2
  },
  "401893008": {
   "away": {
@@ -40216,7 +40216,7 @@
    "away_rank": 99,
    "away_record": "22-12-2",
    "conference": false,
-   "detail": "0:18 - 1st Period",
+   "detail": "End of 1st Period",
    "headline": null,
    "home_rank": 99,
    "home_record": "19-12-8",
