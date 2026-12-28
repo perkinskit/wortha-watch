@@ -18431,7 +18431,7 @@
   "start_utc": "2026-12-27T21:05:00+00:00",
   "status": "final",
   "video": null,
-  "video_attempts": 1
+  "video_attempts": 2
  },
  "401873153": {
   "away": {
@@ -18448,7 +18448,7 @@
    "away_rank": 99,
    "away_record": "13-1",
    "conference": false,
-   "detail": "3:32 - 4th Quarter",
+   "detail": "1:50 - 4th Quarter",
    "headline": null,
    "home_rank": 99,
    "home_record": "9-5",
