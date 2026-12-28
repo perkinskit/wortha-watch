@@ -40295,7 +40295,11 @@
   },
   "start_utc": "2026-12-28T00:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "Ou18LZHEddw",
+   "published": "2026-12-28T03:10:50Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  },
  "401893009": {
@@ -40365,7 +40369,11 @@
   },
   "start_utc": "2026-12-28T00:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "vlEM8QWch7Y",
+   "published": "2026-12-28T03:05:51Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  },
  "401893010": {
@@ -40435,7 +40443,11 @@
   },
   "start_utc": "2026-12-28T00:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "kBX2GHwIBg0",
+   "published": "2026-12-28T03:10:52Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  },
  "401893011": {
@@ -40453,7 +40465,7 @@
    "away_rank": 99,
    "away_record": "22-9-5",
    "conference": false,
-   "detail": "End of 2nd Period",
+   "detail": "15:29 - 3rd Period",
    "headline": null,
    "home_rank": 99,
    "home_record": "18-18-3",
