@@ -40523,5 +40523,362 @@
    "source": "youtube"
   },
   "video_attempts": 1
+ },
+ "401893012": {
+  "away": {
+   "abbr": "VGK",
+   "alt": "#b4975a",
+   "color": "#344043",
+   "id": "37",
+   "name": "Vegas Golden Knights",
+   "nick": "Golden Knights",
+   "short": "Vegas"
+  },
+  "date_et": "2026-12-28",
+  "espn": {
+   "away_rank": 99,
+   "away_record": "20-9-10",
+   "conference": false,
+   "detail": "Mon, December 28th at 2:00 PM EST",
+   "headline": null,
+   "home_rank": 99,
+   "home_record": "24-9-7",
+   "neutral": false,
+   "season_type": 2
+  },
+  "home": {
+   "abbr": "MIN",
+   "alt": "#ae122a",
+   "color": "#124734",
+   "id": "30",
+   "name": "Minnesota Wild",
+   "nick": "Wild",
+   "short": "Minnesota"
+  },
+  "id": "401893012",
+  "labels": {
+   "day": "Mon",
+   "time": "2 PM ET"
+  },
+  "metrics": null,
+  "period": "2026-12-28",
+  "period_label": "Dec 28",
+  "period_sort": "2026-12-28",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "17-18",
+   "home_rec": "22-15",
+   "score": 32.40926640926641
+  },
+  "start_utc": "2026-12-28T19:00:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401893013": {
+  "away": {
+   "abbr": "DET",
+   "alt": "#ffffff",
+   "color": "#e30526",
+   "id": "5",
+   "name": "Detroit Red Wings",
+   "nick": "Red Wings",
+   "short": "Detroit"
+  },
+  "date_et": "2026-12-28",
+  "espn": {
+   "away_rank": 99,
+   "away_record": "14-19-5",
+   "conference": false,
+   "detail": "Mon, December 28th at 7:00 PM EST",
+   "headline": null,
+   "home_rank": 99,
+   "home_record": "20-13-5",
+   "neutral": false,
+   "season_type": 2
+  },
+  "home": {
+   "abbr": "BUF",
+   "alt": "#fdb71a",
+   "color": "#00468b",
+   "id": "2",
+   "name": "Buffalo Sabres",
+   "nick": "Sabres",
+   "short": "Buffalo"
+  },
+  "id": "401893013",
+  "labels": {
+   "day": "Mon",
+   "time": "7 PM ET"
+  },
+  "metrics": null,
+  "period": "2026-12-28",
+  "period_label": "Dec 28",
+  "period_sort": "2026-12-28",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "13-22",
+   "home_rec": "18-17",
+   "score": 26.57142857142857
+  },
+  "start_utc": "2026-12-29T00:00:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401893014": {
+  "away": {
+   "abbr": "NSH",
+   "alt": "#002d62",
+   "color": "#fdba31",
+   "id": "27",
+   "name": "Nashville Predators",
+   "nick": "Predators",
+   "short": "Nashville"
+  },
+  "date_et": "2026-12-28",
+  "espn": {
+   "away_rank": 99,
+   "away_record": "20-10-8",
+   "conference": false,
+   "detail": "Mon, December 28th at 7:00 PM EST",
+   "headline": null,
+   "home_rank": 99,
+   "home_record": "22-11-5",
+   "neutral": false,
+   "season_type": 2
+  },
+  "home": {
+   "abbr": "FLA",
+   "alt": "#002d62",
+   "color": "#e51937",
+   "id": "26",
+   "name": "Florida Panthers",
+   "nick": "Panthers",
+   "short": "Florida"
+  },
+  "id": "401893014",
+  "labels": {
+   "day": "Mon",
+   "time": "7 PM ET"
+  },
+  "metrics": null,
+  "period": "2026-12-28",
+  "period_label": "Dec 28",
+  "period_sort": "2026-12-28",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "19-16",
+   "home_rec": "20-14",
+   "score": 48.9327731092437
+  },
+  "start_utc": "2026-12-29T00:00:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401893015": {
+  "away": {
+   "abbr": "EDM",
+   "alt": "#ff4c00",
+   "color": "#00205b",
+   "id": "6",
+   "name": "Edmonton Oilers",
+   "nick": "Oilers",
+   "short": "Edmonton"
+  },
+  "date_et": "2026-12-28",
+  "espn": {
+   "away_rank": 99,
+   "away_record": "28-8-4",
+   "conference": false,
+   "detail": "Mon, December 28th at 7:00 PM EST",
+   "headline": null,
+   "home_rank": 99,
+   "home_record": "20-15-0",
+   "neutral": false,
+   "season_type": 2
+  },
+  "home": {
+   "abbr": "WSH",
+   "alt": "#0b1f41",
+   "color": "#d71830",
+   "id": "23",
+   "name": "Washington Capitals",
+   "nick": "Capitals",
+   "short": "Washington"
+  },
+  "id": "401893015",
+  "labels": {
+   "day": "Mon",
+   "time": "7 PM ET"
+  },
+  "metrics": null,
+  "period": "2026-12-28",
+  "period_label": "Dec 28",
+  "period_sort": "2026-12-28",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "26-11",
+   "home_rec": "19-14",
+   "score": 53.353808353808354
+  },
+  "start_utc": "2026-12-29T00:00:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401893016": {
+  "away": {
+   "abbr": "TB",
+   "alt": "#ffffff",
+   "color": "#003e7e",
+   "id": "20",
+   "name": "Tampa Bay Lightning",
+   "nick": "Lightning",
+   "short": "Tampa Bay"
+  },
+  "date_et": "2026-12-28",
+  "espn": {
+   "away_rank": 99,
+   "away_record": "20-13-5",
+   "conference": false,
+   "detail": "Mon, December 28th at 7:00 PM EST",
+   "headline": null,
+   "home_rank": 99,
+   "home_record": "28-6-3",
+   "neutral": false,
+   "season_type": 2
+  },
+  "home": {
+   "abbr": "CAR",
+   "alt": "#000000",
+   "color": "#e30426",
+   "id": "7",
+   "name": "Carolina Hurricanes",
+   "nick": "Hurricanes",
+   "short": "Carolina"
+  },
+  "id": "401893016",
+  "labels": {
+   "day": "Mon",
+   "time": "7 PM ET"
+  },
+  "metrics": null,
+  "period": "2026-12-28",
+  "period_label": "Dec 28",
+  "period_sort": "2026-12-28",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "18-17",
+   "home_rec": "26-7",
+   "score": 54.064935064935064
+  },
+  "start_utc": "2026-12-29T00:00:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401893017": {
+  "away": {
+   "abbr": "SJ",
+   "alt": "#070707",
+   "color": "#00788a",
+   "id": "18",
+   "name": "San Jose Sharks",
+   "nick": "Sharks",
+   "short": "San Jose"
+  },
+  "date_et": "2026-12-28",
+  "espn": {
+   "away_rank": 99,
+   "away_record": "20-18-3",
+   "conference": false,
+   "detail": "Mon, December 28th at 8:00 PM EST",
+   "headline": null,
+   "home_rank": 99,
+   "home_record": "20-15-5",
+   "neutral": false,
+   "season_type": 2
+  },
+  "home": {
+   "abbr": "WPG",
+   "alt": "#c41230",
+   "color": "#002d62",
+   "id": "28",
+   "name": "Winnipeg Jets",
+   "nick": "Jets",
+   "short": "Winnipeg"
+  },
+  "id": "401893017",
+  "labels": {
+   "day": "Mon",
+   "time": "8 PM ET"
+  },
+  "metrics": null,
+  "period": "2026-12-28",
+  "period_label": "Dec 28",
+  "period_sort": "2026-12-28",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "18-20",
+   "home_rec": "18-19",
+   "score": 28.80512091038407
+  },
+  "start_utc": "2026-12-29T01:00:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401893018": {
+  "away": {
+   "abbr": "LA",
+   "alt": "#a2aaad",
+   "color": "#121212",
+   "id": "8",
+   "name": "Los Angeles Kings",
+   "nick": "Kings",
+   "short": "Los Angeles"
+  },
+  "date_et": "2026-12-28",
+  "espn": {
+   "away_rank": 99,
+   "away_record": "16-17-3",
+   "conference": false,
+   "detail": "Mon, December 28th at 9:30 PM EST",
+   "headline": null,
+   "home_rank": 99,
+   "home_record": "8-30-2",
+   "neutral": false,
+   "season_type": 2
+  },
+  "home": {
+   "abbr": "VAN",
+   "alt": "#008752",
+   "color": "#003e7e",
+   "id": "22",
+   "name": "Vancouver Canucks",
+   "nick": "Canucks",
+   "short": "Vancouver"
+  },
+  "id": "401893018",
+  "labels": {
+   "day": "Mon",
+   "time": "9:30 PM ET"
+  },
+  "metrics": null,
+  "period": "2026-12-28",
+  "period_label": "Dec 28",
+  "period_sort": "2026-12-28",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "16-17",
+   "home_rec": "6-30",
+   "score": 19.545454545454543
+  },
+  "start_utc": "2026-12-29T02:30:00+00:00",
+  "status": "pending",
+  "video": null
  }
 }
