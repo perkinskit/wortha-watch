@@ -66069,12 +66069,12 @@
   "date_et": "2026-12-28",
   "espn": {
    "away_rank": 99,
-   "away_record": "7-5",
+   "away_record": "8-5",
    "conference": false,
-   "detail": "0:29 - 4th Quarter",
+   "detail": "Final",
    "headline": "Freedom Mortgage Military Bowl",
    "home_rank": 99,
-   "home_record": "6-6",
+   "home_record": "6-7",
    "neutral": true,
    "season_type": 3
   },
@@ -66092,12 +66092,28 @@
    "day": "Mon",
    "time": "2 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.4246575342465753,
+   "drama": 0.18073865276944442,
+   "finish": 0.0019777777777777636,
+   "max_swing": 0.2,
+   "n_plays": 146,
+   "ot": false,
+   "volatility": 2.8577281388888887
+  },
   "period": "bowls-2026-12-28",
   "period_label": "Bowls Dec 28\u2013Jan 3",
   "period_sort": 119,
-  "result": null,
+  "result": {
+   "away": 34,
+   "detail": "Final",
+   "home": 18
+  },
+  "scored_at": "2026-12-28T22:29:44.980943+00:00",
   "season": "2026",
+  "source": {
+   "wp": "espn"
+  },
   "stakes": {
    "away_rec": "7-5",
    "conference": false,
@@ -66109,7 +66125,7 @@
    "score": 57.50000000000001
   },
   "start_utc": "2026-12-28T19:00:00+00:00",
-  "status": "live",
+  "status": "final",
   "video": null
  },
  "401874424": {
@@ -66774,7 +66790,7 @@
    "away_rank": 99,
    "away_record": "7-5",
    "conference": false,
-   "detail": "Mon, December 28th at 5:00 PM EST",
+   "detail": "6:52 - 1st Quarter",
    "headline": "The Onion Holiday Bowl",
    "home_rank": 16,
    "home_record": "9-3",
@@ -66814,7 +66830,7 @@
    "score": 71.0
   },
   "start_utc": "2026-12-28T22:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401923399": {
