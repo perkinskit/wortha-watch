@@ -40591,7 +40591,11 @@
   },
   "start_utc": "2026-12-28T19:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "_NIMNsVU-Xg",
+   "published": "2026-12-28T21:59:34Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  },
  "401893013": {
