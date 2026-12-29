@@ -66788,12 +66788,12 @@
   "date_et": "2026-12-28",
   "espn": {
    "away_rank": 99,
-   "away_record": "7-5",
+   "away_record": "7-6",
    "conference": false,
-   "detail": "0:12 - 4th Quarter",
+   "detail": "Final",
    "headline": "The Onion Holiday Bowl",
    "home_rank": 16,
-   "home_record": "9-3",
+   "home_record": "10-3",
    "neutral": true,
    "season_type": 3
   },
@@ -66811,12 +66811,28 @@
    "day": "Mon",
    "time": "5 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.573170731707317,
+   "drama": 0.39362584421944435,
+   "finish": 0.05150833333333332,
+   "max_swing": 0.2667999999999999,
+   "n_plays": 164,
+   "ot": false,
+   "volatility": 5.644642916666666
+  },
   "period": "bowls-2026-12-28",
   "period_label": "Bowls Dec 28\u2013Jan 3",
   "period_sort": 119,
-  "result": null,
+  "result": {
+   "away": 14,
+   "detail": "Final",
+   "home": 24
+  },
+  "scored_at": "2026-12-29T01:55:50.805276+00:00",
   "season": "2026",
+  "source": {
+   "wp": "espn"
+  },
   "stakes": {
    "away_rec": "7-5",
    "conference": false,
@@ -66830,7 +66846,7 @@
    "score": 71.0
   },
   "start_utc": "2026-12-28T22:00:00+00:00",
-  "status": "live",
+  "status": "final",
   "video": null
  },
  "401923399": {
