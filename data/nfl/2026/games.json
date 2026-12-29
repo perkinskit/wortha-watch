@@ -18603,7 +18603,7 @@
    "away_rank": 99,
    "away_record": "8-5-1",
    "conference": false,
-   "detail": "Mon, December 28th at 8:15 PM EST",
+   "detail": "6:27 - 1st Quarter",
    "headline": null,
    "home_rank": 99,
    "home_record": "11-3",
@@ -18640,7 +18640,7 @@
    "score": 56.785714285714285
   },
   "start_utc": "2026-12-29T01:15:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  }
 }
