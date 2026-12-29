@@ -40665,7 +40665,11 @@
   },
   "start_utc": "2026-12-29T00:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "smUVaenvoV0",
+   "published": "2026-12-29T03:07:00Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  },
  "401893014": {
@@ -40735,7 +40739,11 @@
   },
   "start_utc": "2026-12-29T00:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "HTaaoqWyKtI",
+   "published": "2026-12-29T03:14:40Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  },
  "401893015": {
@@ -40805,7 +40813,11 @@
   },
   "start_utc": "2026-12-29T00:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "0szT-wQFxF8",
+   "published": "2026-12-29T03:18:46Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  },
  "401893016": {
@@ -40875,7 +40887,11 @@
   },
   "start_utc": "2026-12-29T00:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "_XFuIYjQcEY",
+   "published": "2026-12-29T03:11:01Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  },
  "401893017": {
@@ -40945,7 +40961,11 @@
   },
   "start_utc": "2026-12-29T01:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "WqfcA3iyWwc",
+   "published": "2026-12-29T03:01:02Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  },
  "401893018": {
@@ -40963,7 +40983,7 @@
    "away_rank": 99,
    "away_record": "16-17-3",
    "conference": false,
-   "detail": "12:09 - 1st Period",
+   "detail": "1:47 - 1st Period",
    "headline": null,
    "home_rank": 99,
    "home_record": "8-30-2",
