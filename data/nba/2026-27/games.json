@@ -31863,7 +31863,11 @@
   },
   "start_utc": "2026-12-29T03:30:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "2gYxDCWaUQs",
+   "published": "2026-12-29T06:25:52Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  },
  "401910211": {
