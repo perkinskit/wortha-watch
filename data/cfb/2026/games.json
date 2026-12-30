@@ -66436,7 +66436,7 @@
    "away_rank": 99,
    "away_record": "7-5",
    "conference": false,
-   "detail": "Wed, December 30th at 3:00 PM EST",
+   "detail": "7:46 - 1st Quarter",
    "headline": "Liberty Mutual Music City Bowl",
    "home_rank": 24,
    "home_record": "8-4",
@@ -66476,7 +66476,7 @@
    "score": 68.5
   },
   "start_utc": "2026-12-30T20:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401874429": {
