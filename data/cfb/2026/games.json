@@ -66285,12 +66285,12 @@
   "date_et": "2026-12-29",
   "espn": {
    "away_rank": 18,
-   "away_record": "9-3",
+   "away_record": "9-4",
    "conference": false,
-   "detail": "3:32 - 4th Quarter",
+   "detail": "Final",
    "headline": "Valero Alamo Bowl",
    "home_rank": 17,
-   "home_record": "8-4",
+   "home_record": "9-4",
    "neutral": true,
    "season_type": 3
   },
@@ -66308,12 +66308,28 @@
    "day": "Tue",
    "time": "9 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.5478723404255319,
+   "drama": 0.15354956911111106,
+   "finish": 0.0019545454545454514,
+   "max_swing": 0.09619999999999995,
+   "n_plays": 188,
+   "ot": false,
+   "volatility": 4.121556722222222
+  },
   "period": "bowls-2026-12-28",
   "period_label": "Bowls Dec 28\u2013Jan 3",
   "period_sort": 119,
-  "result": null,
+  "result": {
+   "away": 16,
+   "detail": "Final",
+   "home": 38
+  },
+  "scored_at": "2026-12-30T05:41:03.168302+00:00",
   "season": "2026",
+  "source": {
+   "wp": "espn"
+  },
   "stakes": {
    "away_rec": "9-3",
    "conference": false,
@@ -66328,7 +66344,7 @@
    "score": 79.5
   },
   "start_utc": "2026-12-30T02:00:00+00:00",
-  "status": "live",
+  "status": "final",
   "video": null
  },
  "401874427": {
