@@ -41849,7 +41849,11 @@
   },
   "start_utc": "2026-12-30T03:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "aaoWBzOMOA4",
+   "published": "2026-12-30T06:01:29Z",
+   "source": "youtube"
+  },
   "video_attempts": 2
  },
  "401893030": {
