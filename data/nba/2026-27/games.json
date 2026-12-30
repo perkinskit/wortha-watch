@@ -31885,7 +31885,7 @@
    "away_rank": null,
    "away_record": "13-18",
    "conference": false,
-   "detail": "Halftime",
+   "detail": "7:30 - 3rd Quarter",
    "headline": null,
    "home_rank": null,
    "home_record": "18-13",
@@ -31936,7 +31936,7 @@
    "away_rank": null,
    "away_record": "17-14",
    "conference": false,
-   "detail": "13.4 - 2nd Quarter",
+   "detail": "10:23 - 3rd Quarter",
    "headline": null,
    "home_rank": null,
    "home_record": "13-18",
@@ -31987,7 +31987,7 @@
    "away_rank": null,
    "away_record": "6-25",
    "conference": false,
-   "detail": "Halftime",
+   "detail": "7:41 - 3rd Quarter",
    "headline": null,
    "home_rank": null,
    "home_record": "14-18",
@@ -32038,7 +32038,7 @@
    "away_rank": null,
    "away_record": "20-12",
    "conference": false,
-   "detail": "Tue, December 29th at 8:00 PM EST",
+   "detail": "4:29 - 1st Quarter",
    "headline": null,
    "home_rank": null,
    "home_record": "19-11",
@@ -32071,7 +32071,7 @@
    "score": 52.75
   },
   "start_utc": "2026-12-30T01:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401910215": {
@@ -32089,7 +32089,7 @@
    "away_rank": null,
    "away_record": "28-6",
    "conference": false,
-   "detail": "Tue, December 29th at 8:00 PM EST",
+   "detail": "3:29 - 1st Quarter",
    "headline": null,
    "home_rank": null,
    "home_record": "22-12",
@@ -32122,7 +32122,7 @@
    "score": 58.41176470588236
   },
   "start_utc": "2026-12-30T01:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401910216": {
@@ -32140,7 +32140,7 @@
    "away_rank": null,
    "away_record": "5-28",
    "conference": false,
-   "detail": "Tue, December 29th at 8:00 PM EST",
+   "detail": "43.8 - 1st Quarter",
    "headline": null,
    "home_rank": null,
    "home_record": "18-14",
@@ -32173,7 +32173,7 @@
    "score": 21.420454545454543
   },
   "start_utc": "2026-12-30T01:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401910217": {
