@@ -32007,7 +32007,11 @@
   },
   "start_utc": "2026-12-30T00:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "g84IO0Co1Mg",
+   "published": "2026-12-30T02:58:44Z",
+   "source": "youtube"
+  },
   "video_attempts": 2
  },
  "401910213": {
@@ -32076,7 +32080,7 @@
   "start_utc": "2026-12-30T00:00:00+00:00",
   "status": "final",
   "video": null,
-  "video_attempts": 1
+  "video_attempts": 2
  },
  "401910214": {
   "away": {
@@ -32093,7 +32097,7 @@
    "away_rank": null,
    "away_record": "20-12",
    "conference": false,
-   "detail": "3:10 - 3rd Quarter",
+   "detail": "9:27 - 4th Quarter",
    "headline": null,
    "home_rank": null,
    "home_record": "19-11",
@@ -32144,7 +32148,7 @@
    "away_rank": null,
    "away_record": "28-6",
    "conference": false,
-   "detail": "End of 3rd Quarter",
+   "detail": "4:02 - 4th Quarter",
    "headline": null,
    "home_rank": null,
    "home_record": "22-12",
@@ -32195,7 +32199,7 @@
    "away_rank": null,
    "away_record": "5-28",
    "conference": false,
-   "detail": "9:14 - 4th Quarter",
+   "detail": "2:07 - 4th Quarter",
    "headline": null,
    "home_rank": null,
    "home_record": "18-14",
@@ -32246,7 +32250,7 @@
    "away_rank": null,
    "away_record": "12-20",
    "conference": false,
-   "detail": "Tue, December 29th at 10:00 PM EST",
+   "detail": "8:56 - 1st Quarter",
    "headline": null,
    "home_rank": null,
    "home_record": "17-15",
@@ -32279,7 +32283,7 @@
    "score": 27.1875
   },
   "start_utc": "2026-12-30T03:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401910218": {
@@ -32297,7 +32301,7 @@
    "away_rank": null,
    "away_record": "21-11",
    "conference": false,
-   "detail": "Tue, December 29th at 10:00 PM EST",
+   "detail": "11:05 - 1st Quarter",
    "headline": null,
    "home_rank": null,
    "home_record": "4-26",
@@ -32330,7 +32334,7 @@
    "score": 23.6875
   },
   "start_utc": "2026-12-30T03:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401910219": {
