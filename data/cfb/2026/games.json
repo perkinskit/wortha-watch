@@ -66360,12 +66360,12 @@
   "date_et": "2026-12-30",
   "espn": {
    "away_rank": 99,
-   "away_record": "8-4",
+   "away_record": "8-5",
    "conference": false,
-   "detail": "9:08 - 4th Quarter",
+   "detail": "Final",
    "headline": "TaxSlayer Gator Bowl",
    "home_rank": 23,
-   "home_record": "8-4",
+   "home_record": "9-4",
    "neutral": true,
    "season_type": 3
   },
@@ -66383,12 +66383,28 @@
    "day": "Wed",
    "time": "11:30 AM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.5706806282722513,
+   "drama": 0.2787358357416667,
+   "finish": 0.0017166666666666626,
+   "max_swing": 0.21449999999999997,
+   "n_plays": 191,
+   "ot": false,
+   "volatility": 4.1583554722222225
+  },
   "period": "bowls-2026-12-28",
   "period_label": "Bowls Dec 28\u2013Jan 3",
   "period_sort": 119,
-  "result": null,
+  "result": {
+   "away": 17,
+   "detail": "Final",
+   "home": 61
+  },
+  "scored_at": "2026-12-30T20:00:48.734086+00:00",
   "season": "2026",
+  "source": {
+   "wp": "espn"
+  },
   "stakes": {
    "away_rec": "8-4",
    "conference": false,
@@ -66402,7 +66418,7 @@
    "score": 71.0
   },
   "start_utc": "2026-12-30T16:30:00+00:00",
-  "status": "live",
+  "status": "final",
   "video": null
  },
  "401874428": {
