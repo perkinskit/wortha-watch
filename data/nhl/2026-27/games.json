@@ -41869,12 +41869,12 @@
   "date_et": "2026-12-30",
   "espn": {
    "away_rank": 99,
-   "away_record": "21-15-0",
+   "away_record": "22-15-0",
    "conference": false,
-   "detail": "5:05 - 3rd Period",
+   "detail": "Final",
    "headline": null,
    "home_rank": 99,
-   "home_record": "19-13-7",
+   "home_record": "19-14-7",
    "neutral": false,
    "season_type": 2
   },
@@ -41892,20 +41892,39 @@
    "day": "Wed",
    "time": "4 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.8178294573643411,
+   "drama": 0.6286250309056329,
+   "finish": 0.06961140385517946,
+   "max_swing": 0.3594486697768705,
+   "n_plays": 258,
+   "ot": false,
+   "volatility": 2.6528323459563357
+  },
   "period": "2026-12-30",
   "period_label": "Dec 30",
   "period_sort": "2026-12-30",
-  "result": null,
+  "result": {
+   "away": 4,
+   "detail": "Final",
+   "home": 2
+  },
+  "scored_at": "2026-12-30T23:47:40.353784+00:00",
   "season": "2026-27",
+  "source": {
+   "p0": 0.428,
+   "total": 5.5,
+   "wp": "poisson-model"
+  },
   "stakes": {
    "away_rec": "20-14",
    "home_rec": "18-18",
    "score": 47.64705882352941
   },
   "start_utc": "2026-12-30T21:00:00+00:00",
-  "status": "live",
-  "video": null
+  "status": "final",
+  "video": null,
+  "video_attempts": 1
  },
  "401893031": {
   "away": {
