@@ -42270,7 +42270,11 @@
   },
   "start_utc": "2026-12-31T03:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "qTfUDN_3V5c",
+   "published": "2026-12-31T06:08:28Z",
+   "source": "youtube"
+  },
   "video_attempts": 3
  },
  "401893035": {
