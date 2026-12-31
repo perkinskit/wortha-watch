@@ -41997,7 +41997,11 @@
   },
   "start_utc": "2026-12-31T00:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "KD7L2YlZ3Ko",
+   "published": "2026-12-31T03:44:02Z",
+   "source": "youtube"
+  },
   "video_attempts": 2
  },
  "401893032": {
@@ -42068,7 +42072,7 @@
   "start_utc": "2026-12-31T00:30:00+00:00",
   "status": "final",
   "video": null,
-  "video_attempts": 1
+  "video_attempts": 2
  },
  "401893033": {
   "away": {
@@ -42085,7 +42089,7 @@
    "away_rank": 99,
    "away_record": "16-14-7",
    "conference": false,
-   "detail": "16:42 - 2nd Period",
+   "detail": "5:13 - 2nd Period",
    "headline": null,
    "home_rank": 99,
    "home_record": "8-31-2",
@@ -42136,7 +42140,7 @@
    "away_rank": 99,
    "away_record": "13-21-7",
    "conference": false,
-   "detail": "5:27 - 1st Period",
+   "detail": "End of 1st Period",
    "headline": null,
    "home_rank": 99,
    "home_record": "17-17-3",
