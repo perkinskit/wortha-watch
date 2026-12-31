@@ -66434,12 +66434,12 @@
   "date_et": "2026-12-30",
   "espn": {
    "away_rank": 99,
-   "away_record": "7-5",
+   "away_record": "8-5",
    "conference": false,
-   "detail": "0:21 - 4th Quarter",
+   "detail": "Final",
    "headline": "Liberty Mutual Music City Bowl",
    "home_rank": 24,
-   "home_record": "8-4",
+   "home_record": "8-5",
    "neutral": true,
    "season_type": 3
   },
@@ -66457,12 +66457,28 @@
    "day": "Wed",
    "time": "3 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.8166666666666667,
+   "drama": 0.6272914856388887,
+   "finish": 0.07813846153846156,
+   "max_swing": 0.21009999999999995,
+   "n_plays": 180,
+   "ot": false,
+   "volatility": 8.294795333333333
+  },
   "period": "bowls-2026-12-28",
   "period_label": "Bowls Dec 28\u2013Jan 3",
   "period_sort": 119,
-  "result": null,
+  "result": {
+   "away": 27,
+   "detail": "Final",
+   "home": 20
+  },
+  "scored_at": "2026-12-31T00:08:19.638286+00:00",
   "season": "2026",
+  "source": {
+   "wp": "espn"
+  },
   "stakes": {
    "away_rec": "7-5",
    "conference": false,
@@ -66476,7 +66492,7 @@
    "score": 68.5
   },
   "start_utc": "2026-12-30T20:00:00+00:00",
-  "status": "live",
+  "status": "final",
   "video": null
  },
  "401874429": {
