@@ -66602,7 +66602,7 @@
    "away_rank": 12,
    "away_record": "9-3",
    "conference": false,
-   "detail": "Thu, December 31st at 3:45 PM EST",
+   "detail": "5:10 - 1st Quarter",
    "headline": "Las Vegas Bowl Presented by AWM",
    "home_rank": 21,
    "home_record": "8-4",
@@ -66643,7 +66643,7 @@
    "score": 79.5
   },
   "start_utc": "2026-12-31T20:45:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401874431": {
