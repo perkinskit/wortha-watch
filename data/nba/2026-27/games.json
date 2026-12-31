@@ -32602,12 +32602,12 @@
   "date_et": "2026-12-30",
   "espn": {
    "away_rank": null,
-   "away_record": "12-21",
+   "away_record": "12-22",
    "conference": false,
-   "detail": "5:49 - 4th Quarter",
+   "detail": "Final",
    "headline": null,
    "home_rank": null,
-   "home_record": "13-19",
+   "home_record": "14-19",
    "neutral": false,
    "season_type": 2
   },
@@ -32625,20 +32625,37 @@
    "day": "Wed",
    "time": "7:30 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.24643584521384929,
+   "drama": 0.16316004729166667,
+   "finish": 0.005250000000000005,
+   "max_swing": 0.08299999999999996,
+   "n_plays": 491,
+   "ot": false,
+   "volatility": 6.877232708333334
+  },
   "period": "2026-12-30",
   "period_label": "Dec 30",
   "period_sort": "2026-12-30",
-  "result": null,
+  "result": {
+   "away": 100,
+   "detail": "Final",
+   "home": 113
+  },
+  "scored_at": "2026-12-31T03:15:58.492653+00:00",
   "season": "2026-27",
+  "source": {
+   "wp": "espn"
+  },
   "stakes": {
    "away_rec": "12-21",
    "home_rec": "13-19",
    "score": 23.09659090909091
   },
   "start_utc": "2026-12-31T00:30:00+00:00",
-  "status": "live",
-  "video": null
+  "status": "final",
+  "video": null,
+  "video_attempts": 1
  },
  "401910222": {
   "away": {
@@ -32655,7 +32672,7 @@
    "away_rank": null,
    "away_record": "24-8",
    "conference": false,
-   "detail": "End of 3rd Quarter",
+   "detail": "4:03 - 4th Quarter",
    "headline": null,
    "home_rank": null,
    "home_record": "13-19",
@@ -32706,7 +32723,7 @@
    "away_rank": null,
    "away_record": "22-11",
    "conference": false,
-   "detail": "6:19 - 2nd Quarter",
+   "detail": "Halftime",
    "headline": null,
    "home_rank": null,
    "home_record": "16-16",
@@ -32757,7 +32774,7 @@
    "away_rank": null,
    "away_record": "16-16",
    "conference": false,
-   "detail": "6:30 - 2nd Quarter",
+   "detail": "Halftime",
    "headline": null,
    "home_rank": null,
    "home_record": "9-24",
@@ -32808,7 +32825,7 @@
    "away_rank": null,
    "away_record": "22-10",
    "conference": false,
-   "detail": "Wed, December 30th at 10:00 PM EST",
+   "detail": "9:29 - 1st Quarter",
    "headline": null,
    "home_rank": null,
    "home_record": "16-17",
@@ -32841,7 +32858,7 @@
    "score": 35.17045454545455
   },
   "start_utc": "2026-12-31T03:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401937079": {
