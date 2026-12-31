@@ -42640,7 +42640,11 @@
   },
   "start_utc": "2026-12-31T20:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "JmKbirfTyzs",
+   "published": "2026-12-31T22:57:57Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  },
  "401893040": {
