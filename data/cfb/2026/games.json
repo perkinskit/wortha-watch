@@ -64659,7 +64659,7 @@
    "away_rank": 99,
    "away_record": "7-5",
    "conference": false,
-   "detail": "Thu, December 31st at 2:00 PM EST",
+   "detail": "7:42 - 1st Quarter",
    "headline": "Old El Paso Sun Bowl",
    "home_rank": 15,
    "home_record": "10-3",
@@ -64699,7 +64699,7 @@
    "score": 71.57692307692308
   },
   "start_utc": "2026-12-31T19:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401874403": {
@@ -66528,7 +66528,7 @@
    "away_rank": 19,
    "away_record": "8-4",
    "conference": false,
-   "detail": "11:39 - 3rd Quarter",
+   "detail": "3:28 - 3rd Quarter",
    "headline": "ReliaQuest Bowl",
    "home_rank": 99,
    "home_record": "7-5",
