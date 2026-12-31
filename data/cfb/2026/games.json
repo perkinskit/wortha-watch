@@ -64657,12 +64657,12 @@
   "date_et": "2026-12-31",
   "espn": {
    "away_rank": 99,
-   "away_record": "7-5",
+   "away_record": "7-6",
    "conference": false,
-   "detail": "1:48 - 4th Quarter",
+   "detail": "Final",
    "headline": "Old El Paso Sun Bowl",
    "home_rank": 15,
-   "home_record": "10-3",
+   "home_record": "11-3",
    "neutral": true,
    "season_type": 3
   },
@@ -64680,12 +64680,28 @@
    "day": "Thu",
    "time": "2 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.27710843373493976,
+   "drama": 0.08704015062499998,
+   "finish": 0.0013846153846153858,
+   "max_swing": 0.17379999999999995,
+   "n_plays": 166,
+   "ot": false,
+   "volatility": 1.8101478055555553
+  },
   "period": "bowls-2026-12-28",
   "period_label": "Bowls Dec 28\u2013Jan 3",
   "period_sort": 119,
-  "result": null,
+  "result": {
+   "away": 0,
+   "detail": "Final",
+   "home": 30
+  },
+  "scored_at": "2026-12-31T22:49:32.835138+00:00",
   "season": "2026",
+  "source": {
+   "wp": "espn"
+  },
   "stakes": {
    "away_rec": "7-5",
    "conference": false,
@@ -64699,7 +64715,7 @@
    "score": 71.57692307692308
   },
   "start_utc": "2026-12-31T19:00:00+00:00",
-  "status": "live",
+  "status": "final",
   "video": null
  },
  "401874403": {
