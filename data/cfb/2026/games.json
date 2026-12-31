@@ -64659,7 +64659,7 @@
    "away_rank": 99,
    "away_record": "7-5",
    "conference": false,
-   "detail": "2:44 - 2nd Quarter",
+   "detail": "Halftime",
    "headline": "Old El Paso Sun Bowl",
    "home_rank": 15,
    "home_record": "10-3",
@@ -66526,12 +66526,12 @@
   "date_et": "2026-12-31",
   "espn": {
    "away_rank": 19,
-   "away_record": "8-4",
+   "away_record": "8-5",
    "conference": false,
-   "detail": "1:05 - 4th Quarter",
+   "detail": "Final",
    "headline": "ReliaQuest Bowl",
    "home_rank": 99,
-   "home_record": "7-5",
+   "home_record": "8-5",
    "neutral": true,
    "season_type": 3
   },
@@ -66549,12 +66549,28 @@
    "day": "Thu",
    "time": "12 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.632183908045977,
+   "drama": 1.8716078433027779,
+   "finish": 0.23733125,
+   "max_swing": 0.8362,
+   "n_plays": 174,
+   "ot": false,
+   "volatility": 8.372019694444445
+  },
   "period": "bowls-2026-12-28",
   "period_label": "Bowls Dec 28\u2013Jan 3",
   "period_sort": 119,
-  "result": null,
+  "result": {
+   "away": 18,
+   "detail": "Final",
+   "home": 22
+  },
+  "scored_at": "2026-12-31T20:44:47.891406+00:00",
   "season": "2026",
+  "source": {
+   "wp": "espn"
+  },
   "stakes": {
    "away_rec": "8-4",
    "conference": false,
@@ -66568,7 +66584,7 @@
    "score": 68.5
   },
   "start_utc": "2026-12-31T17:00:00+00:00",
-  "status": "live",
+  "status": "final",
   "video": null
  },
  "401874430": {
