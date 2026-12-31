@@ -64181,7 +64181,7 @@
    "away_rank": 7,
    "away_record": "12-2",
    "conference": false,
-   "detail": "Wed, December 30th at 7:30 PM EST",
+   "detail": "9:10 - 1st Quarter",
    "headline": "College Football Playoff Quarterfinal at the Vrbo Fiesta Bowl",
    "home_rank": 2,
    "home_record": "13-0",
@@ -64222,7 +64222,7 @@
    "score": 100.0
   },
   "start_utc": "2026-12-31T00:30:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401874300": {

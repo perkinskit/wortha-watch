@@ -41945,7 +41945,7 @@
    "away_rank": 99,
    "away_record": "20-14-5",
    "conference": false,
-   "detail": "9:52 - 1st Period",
+   "detail": "End of 1st Period",
    "headline": null,
    "home_rank": 99,
    "home_record": "23-11-5",
@@ -41996,7 +41996,7 @@
    "away_rank": 99,
    "away_record": "28-9-4",
    "conference": false,
-   "detail": "Wed, December 30th at 7:30 PM EST",
+   "detail": "16:07 - 1st Period",
    "headline": null,
    "home_rank": 99,
    "home_record": "21-17-1",
@@ -42029,7 +42029,7 @@
    "score": 51.81203007518797
   },
   "start_utc": "2026-12-31T00:30:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401893033": {
