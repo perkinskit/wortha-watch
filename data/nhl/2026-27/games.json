@@ -42418,7 +42418,11 @@
   },
   "start_utc": "2026-12-31T19:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "Sr2MBStK_dk",
+   "published": "2026-12-31T22:09:44Z",
+   "source": "youtube"
+  },
   "video_attempts": 2
  },
  "401893037": {
@@ -42584,7 +42588,7 @@
    "away_rank": 99,
    "away_record": "21-16-4",
    "conference": false,
-   "detail": "18:04 - 3rd Period",
+   "detail": "7:14 - 3rd Period",
    "headline": null,
    "home_rank": 99,
    "home_record": "21-9-11",

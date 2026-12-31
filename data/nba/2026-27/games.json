@@ -33034,12 +33034,12 @@
   "date_et": "2026-12-31",
   "espn": {
    "away_rank": null,
-   "away_record": "5-29",
+   "away_record": "5-30",
    "conference": false,
-   "detail": "4:09 - 4th Quarter",
+   "detail": "Final",
    "headline": null,
    "home_rank": null,
-   "home_record": "19-13",
+   "home_record": "20-13",
    "neutral": false,
    "season_type": 2
   },
@@ -33057,20 +33057,37 @@
    "day": "Thu",
    "time": "3 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.07894736842105263,
+   "drama": 0.054498789236111095,
+   "finish": 0.006230769230769236,
+   "max_swing": 0.04699999999999993,
+   "n_plays": 456,
+   "ot": false,
+   "volatility": 4.056623958333333
+  },
   "period": "2026-12-31",
   "period_label": "Dec 31",
   "period_sort": "2026-12-31",
-  "result": null,
+  "result": {
+   "away": 111,
+   "detail": "Final",
+   "home": 128
+  },
+  "scored_at": "2026-12-31T22:28:40.201943+00:00",
   "season": "2026-27",
+  "source": {
+   "wp": "espn"
+  },
   "stakes": {
    "away_rec": "5-29",
    "home_rec": "19-13",
    "score": 22.224264705882355
   },
   "start_utc": "2026-12-31T20:00:00+00:00",
-  "status": "live",
-  "video": null
+  "status": "final",
+  "video": null,
+  "video_attempts": 1
  },
  "401910228": {
   "away": {
@@ -33085,12 +33102,12 @@
   "date_et": "2026-12-31",
   "espn": {
    "away_rank": null,
-   "away_record": "6-26",
+   "away_record": "6-27",
    "conference": false,
-   "detail": "5:53 - 4th Quarter",
+   "detail": "Final",
    "headline": null,
    "home_rank": null,
-   "home_record": "15-18",
+   "home_record": "16-18",
    "neutral": false,
    "season_type": 2
   },
@@ -33108,20 +33125,37 @@
    "day": "Thu",
    "time": "3 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.09868421052631579,
+   "drama": 0.08661457208333334,
+   "finish": 0.0032857142857142885,
+   "max_swing": 0.04700000000000004,
+   "n_plays": 456,
+   "ot": false,
+   "volatility": 4.693333263888889
+  },
   "period": "2026-12-31",
   "period_label": "Dec 31",
   "period_sort": "2026-12-31",
-  "result": null,
+  "result": {
+   "away": 123,
+   "detail": "Final",
+   "home": 135
+  },
+  "scored_at": "2026-12-31T22:28:40.477226+00:00",
   "season": "2026-27",
+  "source": {
+   "wp": "espn"
+  },
   "stakes": {
    "away_rec": "6-26",
    "home_rec": "15-18",
    "score": 19.261363636363637
   },
   "start_utc": "2026-12-31T20:00:00+00:00",
-  "status": "live",
-  "video": null
+  "status": "final",
+  "video": null,
+  "video_attempts": 1
  },
  "401910229": {
   "away": {
@@ -33136,12 +33170,12 @@
   "date_et": "2026-12-31",
   "espn": {
    "away_rank": null,
-   "away_record": "17-15",
+   "away_record": "18-15",
    "conference": false,
-   "detail": "7:44 - 4th Quarter",
+   "detail": "Final",
    "headline": null,
    "home_rank": null,
-   "home_record": "15-18",
+   "home_record": "15-19",
    "neutral": false,
    "season_type": 2
   },
@@ -33159,20 +33193,37 @@
    "day": "Thu",
    "time": "3 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.28969957081545067,
+   "drama": 0.11539576538194446,
+   "finish": 0.0018775510204081648,
+   "max_swing": 0.061000000000000026,
+   "n_plays": 466,
+   "ot": false,
+   "volatility": 5.020486215277779
+  },
   "period": "2026-12-31",
   "period_label": "Dec 31",
   "period_sort": "2026-12-31",
-  "result": null,
+  "result": {
+   "away": 135,
+   "detail": "Final",
+   "home": 110
+  },
+  "scored_at": "2026-12-31T22:28:40.746145+00:00",
   "season": "2026-27",
+  "source": {
+   "wp": "espn"
+  },
   "stakes": {
    "away_rec": "17-15",
    "home_rec": "15-18",
    "score": 29.573863636363637
   },
   "start_utc": "2026-12-31T20:00:00+00:00",
-  "status": "live",
-  "video": null
+  "status": "final",
+  "video": null,
+  "video_attempts": 1
  },
  "401910230": {
   "away": {
@@ -33189,7 +33240,7 @@
    "away_rank": null,
    "away_record": "18-13",
    "conference": false,
-   "detail": "2:07 - 2nd Quarter",
+   "detail": "11:57 - 3rd Quarter",
    "headline": null,
    "home_rank": null,
    "home_record": "22-12",
