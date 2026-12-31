@@ -32533,7 +32533,7 @@
    "away_rank": null,
    "away_record": "8-26",
    "conference": false,
-   "detail": "Wed, December 30th at 7:00 PM EST",
+   "detail": "3:29 - 1st Quarter",
    "headline": null,
    "home_rank": null,
    "home_record": "19-13",
@@ -32566,7 +32566,7 @@
    "score": 24.871323529411768
   },
   "start_utc": "2026-12-31T00:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401910221": {
