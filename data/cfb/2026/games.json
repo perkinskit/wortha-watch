@@ -64179,12 +64179,12 @@
   "date_et": "2026-12-30",
   "espn": {
    "away_rank": 7,
-   "away_record": "12-2",
+   "away_record": "12-3",
    "conference": false,
-   "detail": "3:57 - 4th Quarter",
+   "detail": "Final",
    "headline": "College Football Playoff Quarterfinal at the Vrbo Fiesta Bowl",
    "home_rank": 2,
-   "home_record": "13-0",
+   "home_record": "14-0",
    "neutral": true,
    "season_type": 3
   },
@@ -64202,12 +64202,28 @@
    "day": "Wed",
    "time": "7:30 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.7176470588235294,
+   "drama": 0.5345909040166668,
+   "finish": 0.001811111111111109,
+   "max_swing": 0.2541,
+   "n_plays": 170,
+   "ot": false,
+   "volatility": 6.207393888888889
+  },
   "period": "bowls-2026-12-28",
   "period_label": "Bowls Dec 28\u2013Jan 3",
   "period_sort": 119,
-  "result": null,
+  "result": {
+   "away": 18,
+   "detail": "Final",
+   "home": 35
+  },
+  "scored_at": "2026-12-31T04:18:30.436875+00:00",
   "season": "2026",
+  "source": {
+   "wp": "espn"
+  },
   "stakes": {
    "away_rec": "12-2",
    "conference": false,
@@ -64222,7 +64238,7 @@
    "score": 100.0
   },
   "start_utc": "2026-12-31T00:30:00+00:00",
-  "status": "live",
+  "status": "final",
   "video": null
  },
  "401874300": {
@@ -64298,19 +64314,19 @@
    "conference": false,
    "detail": "Fri, January 15th at 7:30 PM EST",
    "headline": "College Football Playoff Semifinal at the Allstate Sugar Bowl",
-   "home_rank": 99,
-   "home_record": null,
+   "home_rank": 2,
+   "home_record": "14-0",
    "neutral": true,
    "season_type": 3
   },
   "home": {
-   "abbr": "TBD",
-   "alt": "#c9d1e0",
-   "color": "#444c5c",
-   "id": "-1",
-   "name": "TBD",
-   "nick": "TBD",
-   "short": "TBD"
+   "abbr": "UTAH",
+   "alt": "#ffffff",
+   "color": "#be0000",
+   "id": "254",
+   "name": "Utah Utes",
+   "nick": "Utes",
+   "short": "Utah"
   },
   "id": "401874301",
   "labels": {
@@ -64327,11 +64343,13 @@
    "away_rec": "0-0",
    "conference": false,
    "division": false,
-   "home_rec": "0-0",
+   "home_rec": "14-0",
    "playoff": true,
    "postseason": true,
-   "ranked": [],
-   "score": 90.0
+   "ranked": [
+    2
+   ],
+   "score": 100.0
   },
   "start_utc": "2027-01-16T00:30:00+00:00",
   "status": "pending",
