@@ -66616,12 +66616,12 @@
   "date_et": "2026-12-31",
   "espn": {
    "away_rank": 12,
-   "away_record": "9-3",
+   "away_record": "9-4",
    "conference": false,
-   "detail": "2:11 - 4th Quarter",
+   "detail": "Final",
    "headline": "Las Vegas Bowl Presented by AWM",
    "home_rank": 21,
-   "home_record": "8-4",
+   "home_record": "9-4",
    "neutral": true,
    "season_type": 3
   },
@@ -66639,12 +66639,28 @@
    "day": "Thu",
    "time": "3:45 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.8031088082901554,
+   "drama": 0.40627114478333337,
+   "finish": 0.011095999999999995,
+   "max_swing": 0.22480000000000006,
+   "n_plays": 193,
+   "ot": false,
+   "volatility": 6.420128833333333
+  },
   "period": "bowls-2026-12-28",
   "period_label": "Bowls Dec 28\u2013Jan 3",
   "period_sort": 119,
-  "result": null,
+  "result": {
+   "away": 24,
+   "detail": "Final",
+   "home": 35
+  },
+  "scored_at": "2027-01-01T00:34:41.426984+00:00",
   "season": "2026",
+  "source": {
+   "wp": "espn"
+  },
   "stakes": {
    "away_rec": "9-3",
    "conference": false,
@@ -66659,7 +66675,7 @@
    "score": 79.5
   },
   "start_utc": "2026-12-31T20:45:00+00:00",
-  "status": "live",
+  "status": "final",
   "video": null
  },
  "401874431": {
