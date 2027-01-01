@@ -42825,7 +42825,7 @@
    "away_rank": 99,
    "away_record": "24-11-5",
    "conference": false,
-   "detail": "Fri, January 1st at 2:00 PM EST",
+   "detail": "15:36 - 1st Period",
    "headline": null,
    "home_rank": 99,
    "home_record": "21-10-9",
@@ -42858,7 +42858,7 @@
    "score": 49.54954954954955
   },
   "start_utc": "2027-01-01T19:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401893043": {
