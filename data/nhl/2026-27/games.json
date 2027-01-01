@@ -42823,12 +42823,12 @@
   "date_et": "2027-01-01",
   "espn": {
    "away_rank": 99,
-   "away_record": "24-11-5",
+   "away_record": "24-11-6",
    "conference": false,
-   "detail": "In SO",
+   "detail": "Final/SO",
    "headline": null,
    "home_rank": 99,
-   "home_record": "21-10-9",
+   "home_record": "22-10-9",
    "neutral": false,
    "season_type": 2
   },
@@ -42846,20 +42846,39 @@
    "day": "Fri",
    "time": "2 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.9962962962962963,
+   "drama": 1.0041510722512565,
+   "finish": 0.8488871709787028,
+   "max_swing": 0.5622541825653067,
+   "n_plays": 270,
+   "ot": true,
+   "volatility": 2.9364256623946474
+  },
   "period": "2027-01-01",
   "period_label": "Jan 1",
   "period_sort": "2027-01-01",
-  "result": null,
+  "result": {
+   "away": 3,
+   "detail": "Final/SO",
+   "home": 4
+  },
+  "scored_at": "2027-01-01T22:23:00.942423+00:00",
   "season": "2026-27",
+  "source": {
+   "p0": 0.396,
+   "total": 6.5,
+   "wp": "poisson-model"
+  },
   "stakes": {
    "away_rec": "22-14",
    "home_rec": "20-17",
    "score": 49.54954954954955
   },
   "start_utc": "2027-01-01T19:00:00+00:00",
-  "status": "live",
-  "video": null
+  "status": "final",
+  "video": null,
+  "video_attempts": 1
  },
  "401893043": {
   "away": {
@@ -42876,7 +42895,7 @@
    "away_rank": 99,
    "away_record": "21-18-1",
    "conference": false,
-   "detail": "20:00 - 3rd Period",
+   "detail": "9:56 - 3rd Period",
    "headline": null,
    "home_rank": 99,
    "home_record": "14-22-2",
@@ -42927,7 +42946,7 @@
    "away_rank": 99,
    "away_record": "27-14-0",
    "conference": false,
-   "detail": "End of 1st Period",
+   "detail": "10:49 - 2nd Period",
    "headline": null,
    "home_rank": 99,
    "home_record": "19-19-3",
@@ -42978,7 +42997,7 @@
    "away_rank": 99,
    "away_record": "15-19-7",
    "conference": false,
-   "detail": "19:13 - 2nd Period",
+   "detail": "7:48 - 2nd Period",
    "headline": null,
    "home_rank": 99,
    "home_record": "21-19-3",

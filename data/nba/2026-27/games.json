@@ -33612,7 +33612,7 @@
    "away_rank": null,
    "away_record": "30-6",
    "conference": false,
-   "detail": "Fri, January 1st at 5:00 PM EST",
+   "detail": "5:11 - 1st Quarter",
    "headline": null,
    "home_rank": null,
    "home_record": "12-22",
@@ -33645,7 +33645,7 @@
    "score": 34.912559618441975
   },
   "start_utc": "2027-01-01T22:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401910236": {
