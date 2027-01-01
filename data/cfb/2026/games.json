@@ -64370,7 +64370,7 @@
    "away_rank": 11,
    "away_record": "11-2",
    "conference": false,
-   "detail": "11:39 - 4th Quarter",
+   "detail": "4:34 - 4th Quarter",
    "headline": "College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic",
    "home_rank": 3,
    "home_record": "11-1",
@@ -66824,7 +66824,7 @@
    "away_rank": 99,
    "away_record": "8-4",
    "conference": false,
-   "detail": "Sat, January 2nd at 3:30 PM EST",
+   "detail": "Sat, January 2nd at 4:00 PM EST",
    "headline": "SERVPRO First Responder Bowl",
    "home_rank": 99,
    "home_record": "9-4",
@@ -66843,7 +66843,7 @@
   "id": "401874433",
   "labels": {
    "day": "Sat",
-   "time": "3:30 PM ET"
+   "time": "4 PM ET"
   },
   "metrics": null,
   "period": "bowls-2026-12-28",
@@ -66861,7 +66861,7 @@
    "ranked": [],
    "score": 65.76923076923077
   },
-  "start_utc": "2027-01-02T20:30:00+00:00",
+  "start_utc": "2027-01-02T21:00:00+00:00",
   "status": "pending",
   "video": null
  },

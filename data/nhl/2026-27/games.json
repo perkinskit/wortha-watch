@@ -42825,7 +42825,7 @@
    "away_rank": 99,
    "away_record": "24-11-5",
    "conference": false,
-   "detail": "End of 1st Period",
+   "detail": "13:59 - 2nd Period",
    "headline": null,
    "home_rank": 99,
    "home_record": "21-10-9",
@@ -42876,7 +42876,7 @@
    "away_rank": 99,
    "away_record": "21-18-1",
    "conference": false,
-   "detail": "Fri, January 1st at 3:00 PM EST",
+   "detail": "14:26 - 1st Period",
    "headline": null,
    "home_rank": 99,
    "home_record": "14-22-2",
@@ -42909,7 +42909,7 @@
    "score": 27.30392156862745
   },
   "start_utc": "2027-01-01T20:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401893044": {
