@@ -64370,7 +64370,7 @@
    "away_rank": 11,
    "away_record": "11-2",
    "conference": false,
-   "detail": "Fri, January 1st at 12:00 PM EST",
+   "detail": "14:22 - 1st Quarter",
    "headline": "College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic",
    "home_rank": 3,
    "home_record": "11-1",
@@ -64411,7 +64411,7 @@
    "score": 100.0
   },
   "start_utc": "2027-01-01T17:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401874321": {
