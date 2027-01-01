@@ -64561,7 +64561,7 @@
    "away_rank": 8,
    "away_record": "11-2",
    "conference": false,
-   "detail": "Fri, January 1st at 4:00 PM EST",
+   "detail": "11:20 - 1st Quarter",
    "headline": "College Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl",
    "home_rank": 1,
    "home_record": "12-1",
@@ -64602,7 +64602,7 @@
    "score": 100.0
   },
   "start_utc": "2027-01-01T21:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401874395": {

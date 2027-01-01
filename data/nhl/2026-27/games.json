@@ -42825,7 +42825,7 @@
    "away_rank": 99,
    "away_record": "24-11-5",
    "conference": false,
-   "detail": "End of 2nd Period",
+   "detail": "13:41 - 3rd Period",
    "headline": null,
    "home_rank": 99,
    "home_record": "21-10-9",
@@ -42876,7 +42876,7 @@
    "away_rank": 99,
    "away_record": "21-18-1",
    "conference": false,
-   "detail": "End of 1st Period",
+   "detail": "12:48 - 2nd Period",
    "headline": null,
    "home_rank": 99,
    "home_record": "14-22-2",
@@ -42927,7 +42927,7 @@
    "away_rank": 99,
    "away_record": "27-14-0",
    "conference": false,
-   "detail": "Fri, January 1st at 4:00 PM EST",
+   "detail": "13:56 - 1st Period",
    "headline": null,
    "home_rank": 99,
    "home_record": "19-19-3",
@@ -42960,7 +42960,7 @@
    "score": 33.603238866396765
   },
   "start_utc": "2027-01-01T21:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401893045": {
@@ -42978,7 +42978,7 @@
    "away_rank": 99,
    "away_record": "15-19-7",
    "conference": false,
-   "detail": "Fri, January 1st at 4:00 PM EST",
+   "detail": "11:08 - 1st Period",
    "headline": null,
    "home_rank": 99,
    "home_record": "21-19-3",
@@ -43011,7 +43011,7 @@
    "score": 26.41216216216216
   },
   "start_utc": "2027-01-01T21:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401893046": {
