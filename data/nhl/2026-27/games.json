@@ -42877,7 +42877,11 @@
   },
   "start_utc": "2027-01-01T19:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "TsChrd50ZTo",
+   "published": "2027-01-01T22:31:52Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  },
  "401893043": {
@@ -42893,12 +42897,12 @@
   "date_et": "2027-01-01",
   "espn": {
    "away_rank": 99,
-   "away_record": "21-18-1",
+   "away_record": "21-19-1",
    "conference": false,
-   "detail": "9:56 - 3rd Period",
+   "detail": "Final",
    "headline": null,
    "home_rank": 99,
-   "home_record": "14-22-2",
+   "home_record": "15-22-2",
    "neutral": false,
    "season_type": 2
   },
@@ -42916,20 +42920,39 @@
    "day": "Fri",
    "time": "3 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.6610878661087866,
+   "drama": 0.2545137649894831,
+   "finish": 0.06486577920918782,
+   "max_swing": 0.20388839246926016,
+   "n_plays": 239,
+   "ot": false,
+   "volatility": 1.9426653290064533
+  },
   "period": "2027-01-01",
   "period_label": "Jan 1",
   "period_sort": "2027-01-01",
-  "result": null,
+  "result": {
+   "away": 2,
+   "detail": "Final",
+   "home": 3
+  },
+  "scored_at": "2027-01-01T22:43:43.677354+00:00",
   "season": "2026-27",
+  "source": {
+   "p0": 0.468,
+   "total": 6.5,
+   "wp": "poisson-model"
+  },
   "stakes": {
    "away_rec": "19-17",
    "home_rec": "13-21",
    "score": 27.30392156862745
   },
   "start_utc": "2027-01-01T20:00:00+00:00",
-  "status": "live",
-  "video": null
+  "status": "final",
+  "video": null,
+  "video_attempts": 1
  },
  "401893044": {
   "away": {
@@ -42946,7 +42969,7 @@
    "away_rank": 99,
    "away_record": "27-14-0",
    "conference": false,
-   "detail": "10:49 - 2nd Period",
+   "detail": "End of 2nd Period",
    "headline": null,
    "home_rank": 99,
    "home_record": "19-19-3",
@@ -42997,7 +43020,7 @@
    "away_rank": 99,
    "away_record": "15-19-7",
    "conference": false,
-   "detail": "7:48 - 2nd Period",
+   "detail": "End of 2nd Period",
    "headline": null,
    "home_rank": 99,
    "home_record": "21-19-3",
