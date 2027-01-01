@@ -42738,7 +42738,7 @@
   "start_utc": "2027-01-01T01:00:00+00:00",
   "status": "final",
   "video": null,
-  "video_attempts": 12
+  "video_attempts": 13
  },
  "401893041": {
   "away": {
@@ -42808,7 +42808,7 @@
   "start_utc": "2027-01-01T02:00:00+00:00",
   "status": "final",
   "video": null,
-  "video_attempts": 7
+  "video_attempts": 8
  },
  "401893042": {
   "away": {
