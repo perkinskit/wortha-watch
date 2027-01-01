@@ -446,7 +446,7 @@
    "away_rank": 99,
    "away_record": "23-10-5",
    "conference": false,
-   "detail": "3:31 - 2nd Period",
+   "detail": "End of 2nd Period",
    "headline": "NHL Winter Classic",
    "home_rank": 99,
    "home_record": "21-15-5",
@@ -42662,7 +42662,7 @@
    "away_rank": 99,
    "away_record": "20-16-5",
    "conference": false,
-   "detail": "Thu, December 31st at 8:00 PM EST",
+   "detail": "17:28 - 1st Period",
    "headline": null,
    "home_rank": 99,
    "home_record": "16-20-4",
@@ -42695,7 +42695,7 @@
    "score": 27.183499288762444
   },
   "start_utc": "2027-01-01T01:00:00+00:00",
-  "status": "pending",
+  "status": "live",
   "video": null
  },
  "401893041": {
