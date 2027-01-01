@@ -66691,12 +66691,12 @@
   "date_et": "2026-12-31",
   "espn": {
    "away_rank": 99,
-   "away_record": "6-6",
+   "away_record": "6-7",
    "conference": false,
-   "detail": "1:01 - 4th Quarter",
+   "detail": "Final",
    "headline": "Kinder's Texas Bowl",
    "home_rank": 99,
-   "home_record": "7-5",
+   "home_record": "8-5",
    "neutral": true,
    "season_type": 3
   },
@@ -66714,12 +66714,28 @@
    "day": "Thu",
    "time": "7:30 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.37572254335260113,
+   "drama": 0.30342240845277774,
+   "finish": 0.03917037037037038,
+   "max_swing": 0.18340000000000006,
+   "n_plays": 173,
+   "ot": false,
+   "volatility": 4.982188805555555
+  },
   "period": "bowls-2026-12-28",
   "period_label": "Bowls Dec 28\u2013Jan 3",
   "period_sort": 119,
-  "result": null,
+  "result": {
+   "away": 28,
+   "detail": "Final",
+   "home": 31
+  },
+  "scored_at": "2027-01-01T04:21:41.356850+00:00",
   "season": "2026",
+  "source": {
+   "wp": "espn"
+  },
   "stakes": {
    "away_rec": "6-6",
    "conference": false,
@@ -66731,7 +66747,7 @@
    "score": 57.50000000000001
   },
   "start_utc": "2027-01-01T00:30:00+00:00",
-  "status": "live",
+  "status": "final",
   "video": null
  },
  "401874432": {
