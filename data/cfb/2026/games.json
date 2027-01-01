@@ -64370,7 +64370,7 @@
    "away_rank": 11,
    "away_record": "11-2",
    "conference": false,
-   "detail": "1:44 - 2nd Quarter",
+   "detail": "Halftime",
    "headline": "College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic",
    "home_rank": 3,
    "home_record": "11-1",
@@ -64424,12 +64424,12 @@
    "nick": "Longhorns",
    "short": "Texas"
   },
-  "date_et": "2027-01-01",
+  "date_et": "2027-01-02",
   "espn": {
    "away_rank": 5,
    "away_record": "11-3",
    "conference": false,
-   "detail": "Fri, January 1st at 8:00 PM EST",
+   "detail": "Sat, January 2nd at 4:00 PM EST",
    "headline": "College Football Playoff Quarterfinal at the Rose Bowl Game Pres. by Prudential",
    "home_rank": 4,
    "home_record": "12-1",
@@ -64447,8 +64447,8 @@
   },
   "id": "401874321",
   "labels": {
-   "day": "Fri",
-   "time": "8 PM ET"
+   "day": "Sat",
+   "time": "4 PM ET"
   },
   "metrics": null,
   "period": "bowls-2026-12-28",
@@ -64469,7 +64469,7 @@
    ],
    "score": 100.0
   },
-  "start_utc": "2027-01-02T01:00:00+00:00",
+  "start_utc": "2027-01-02T21:00:00+00:00",
   "status": "pending",
   "video": null
  },
