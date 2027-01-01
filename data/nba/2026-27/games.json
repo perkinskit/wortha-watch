@@ -33302,7 +33302,11 @@
   },
   "start_utc": "2026-12-31T21:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "esloJAdDv8s",
+   "published": "2026-12-31T23:53:32Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  },
  "401910231": {
@@ -33320,7 +33324,7 @@
    "away_rank": null,
    "away_record": "12-21",
    "conference": false,
-   "detail": "6:03 - 2nd Quarter",
+   "detail": "Halftime",
    "headline": null,
    "home_rank": null,
    "home_record": "4-27",
