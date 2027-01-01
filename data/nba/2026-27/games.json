@@ -33374,7 +33374,11 @@
   },
   "start_utc": "2026-12-31T23:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "HAVCUI_CBn8",
+   "published": "2027-01-01T01:48:20Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  },
  "401910232": {
@@ -33392,7 +33396,7 @@
    "away_rank": null,
    "away_record": "25-8",
    "conference": false,
-   "detail": "End of 1st Quarter",
+   "detail": "4:08 - 2nd Quarter",
    "headline": null,
    "home_rank": null,
    "home_record": "8-27",
@@ -33443,7 +33447,7 @@
    "away_rank": null,
    "away_record": "20-13",
    "conference": false,
-   "detail": "21.9 - 1st Quarter",
+   "detail": "5:27 - 2nd Quarter",
    "headline": null,
    "home_rank": null,
    "home_record": "19-14",
