@@ -33951,7 +33951,7 @@
   "start_utc": "2027-01-02T01:30:00+00:00",
   "status": "final",
   "video": null,
-  "video_attempts": 2
+  "video_attempts": 3
  },
  "401910240": {
   "away": {
@@ -33968,7 +33968,7 @@
    "away_rank": null,
    "away_record": "25-8",
    "conference": false,
-   "detail": "5:00 - 3rd Quarter",
+   "detail": "8:15 - 4th Quarter",
    "headline": null,
    "home_rank": null,
    "home_record": "9-25",
