@@ -43173,7 +43173,11 @@
   },
   "start_utc": "2027-01-01T23:00:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "NmXSfLkoEUQ",
+   "published": "2027-01-02T02:02:42Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
  }
 }
