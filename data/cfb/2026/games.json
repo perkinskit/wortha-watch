@@ -64559,12 +64559,12 @@
   "date_et": "2027-01-01",
   "espn": {
    "away_rank": 8,
-   "away_record": "11-2",
+   "away_record": "11-3",
    "conference": false,
-   "detail": "2:40 - 4th Quarter",
+   "detail": "Final",
    "headline": "College Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl",
    "home_rank": 1,
-   "home_record": "12-1",
+   "home_record": "13-1",
    "neutral": true,
    "season_type": 3
   },
@@ -64582,12 +64582,28 @@
    "day": "Fri",
    "time": "4 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.03289473684210526,
+   "drama": 0.022963819683333345,
+   "finish": 0.0018181818181818197,
+   "max_swing": 0.07120000000000004,
+   "n_plays": 152,
+   "ot": false,
+   "volatility": 1.167124166666667
+  },
   "period": "bowls-2026-12-28",
   "period_label": "Bowls Dec 28\u2013Jan 3",
   "period_sort": 119,
-  "result": null,
+  "result": {
+   "away": 15,
+   "detail": "Final",
+   "home": 31
+  },
+  "scored_at": "2027-01-02T00:27:04.012233+00:00",
   "season": "2026",
+  "source": {
+   "wp": "espn"
+  },
   "stakes": {
    "away_rec": "11-2",
    "conference": false,
@@ -64602,7 +64618,7 @@
    "score": 100.0
   },
   "start_utc": "2027-01-01T21:00:00+00:00",
-  "status": "live",
+  "status": "final",
   "video": null
  },
  "401874395": {

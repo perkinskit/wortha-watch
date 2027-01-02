@@ -33610,12 +33610,12 @@
   "date_et": "2027-01-01",
   "espn": {
    "away_rank": null,
-   "away_record": "30-6",
+   "away_record": "31-6",
    "conference": false,
-   "detail": "7:28 - 4th Quarter",
+   "detail": "Final",
    "headline": null,
    "home_rank": null,
-   "home_record": "12-22",
+   "home_record": "12-23",
    "neutral": false,
    "season_type": 2
   },
@@ -33633,20 +33633,37 @@
    "day": "Fri",
    "time": "5 PM ET"
   },
-  "metrics": null,
+  "metrics": {
+   "competitive": 0.0,
+   "drama": 0.024313191979166673,
+   "finish": 0.0018636363636363653,
+   "max_swing": 0.03,
+   "n_plays": 465,
+   "ot": false,
+   "volatility": 2.089398090277778
+  },
   "period": "2027-01-01",
   "period_label": "Jan 1",
   "period_sort": "2027-01-01",
-  "result": null,
+  "result": {
+   "away": 120,
+   "detail": "Final",
+   "home": 101
+  },
+  "scored_at": "2027-01-02T00:27:04.960054+00:00",
   "season": "2026-27",
+  "source": {
+   "wp": "espn"
+  },
   "stakes": {
    "away_rec": "30-7",
    "home_rec": "12-22",
    "score": 34.912559618441975
   },
   "start_utc": "2027-01-01T22:00:00+00:00",
-  "status": "live",
-  "video": null
+  "status": "final",
+  "video": null,
+  "video_attempts": 1
  },
  "401910236": {
   "away": {
