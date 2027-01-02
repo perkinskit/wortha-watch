@@ -64258,19 +64258,19 @@
    "conference": false,
    "detail": "Thu, January 14th at 7:30 PM EST",
    "headline": "College Football Playoff Semifinal at the Capital One Orange Bowl",
-   "home_rank": 99,
-   "home_record": null,
+   "home_rank": 1,
+   "home_record": "13-1",
    "neutral": true,
    "season_type": 3
   },
   "home": {
-   "abbr": "TBD",
-   "alt": "#c9d1e0",
-   "color": "#444c5c",
-   "id": "-1",
-   "name": "TBD",
-   "nick": "TBD",
-   "short": "TBD"
+   "abbr": "UGA",
+   "alt": "#2c2a29",
+   "color": "#ba0c2f",
+   "id": "61",
+   "name": "Georgia Bulldogs",
+   "nick": "Bulldogs",
+   "short": "Georgia"
   },
   "id": "401874300",
   "labels": {
@@ -64287,11 +64287,13 @@
    "away_rec": "0-0",
    "conference": false,
    "division": false,
-   "home_rec": "0-0",
+   "home_rec": "13-1",
    "playoff": true,
    "postseason": true,
-   "ranked": [],
-   "score": 90.0
+   "ranked": [
+    1
+   ],
+   "score": 100.0
   },
   "start_utc": "2027-01-15T00:30:00+00:00",
   "status": "pending",
