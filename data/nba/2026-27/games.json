@@ -34022,8 +34022,522 @@
   },
   "start_utc": "2027-01-02T02:30:00+00:00",
   "status": "final",
-  "video": null,
+  "video": {
+   "id": "egd-JF1C89I",
+   "published": "2027-01-02T05:15:31Z",
+   "source": "youtube"
+  },
   "video_attempts": 1
+ },
+ "401910241": {
+  "away": {
+   "abbr": "CLE",
+   "alt": "#bc945c",
+   "color": "#860038",
+   "id": "5",
+   "name": "Cleveland Cavaliers",
+   "nick": "Cavaliers",
+   "short": "Cleveland"
+  },
+  "date_et": "2027-01-02",
+  "espn": {
+   "away_rank": null,
+   "away_record": "16-18",
+   "conference": false,
+   "detail": "Sat, January 2nd at 1:00 PM EST",
+   "headline": null,
+   "home_rank": null,
+   "home_record": "14-19",
+   "neutral": false,
+   "season_type": 2
+  },
+  "home": {
+   "abbr": "CHA",
+   "alt": "#1d1060",
+   "color": "#008ca8",
+   "id": "30",
+   "name": "Charlotte Hornets",
+   "nick": "Hornets",
+   "short": "Charlotte"
+  },
+  "id": "401910241",
+  "labels": {
+   "day": "Sat",
+   "time": "1 PM ET"
+  },
+  "metrics": null,
+  "period": "2027-01-02",
+  "period_label": "Jan 2",
+  "period_sort": "2027-01-02",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "16-18",
+   "home_rec": "14-19",
+   "score": 26.844919786096256
+  },
+  "start_utc": "2027-01-02T18:00:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401910242": {
+  "away": {
+   "abbr": "NY",
+   "alt": "#f58426",
+   "color": "#1d428a",
+   "id": "18",
+   "name": "New York Knicks",
+   "nick": "Knicks",
+   "short": "New York"
+  },
+  "date_et": "2027-01-02",
+  "espn": {
+   "away_rank": null,
+   "away_record": "17-17",
+   "conference": false,
+   "detail": "Sat, January 2nd at 5:00 PM EST",
+   "headline": null,
+   "home_rank": null,
+   "home_record": "19-13",
+   "neutral": false,
+   "season_type": 2
+  },
+  "home": {
+   "abbr": "DEN",
+   "alt": "#fec524",
+   "color": "#0e2240",
+   "id": "7",
+   "name": "Denver Nuggets",
+   "nick": "Nuggets",
+   "short": "Denver"
+  },
+  "id": "401910242",
+  "labels": {
+   "day": "Sat",
+   "time": "5 PM ET"
+  },
+  "metrics": null,
+  "period": "2027-01-02",
+  "period_label": "Jan 2",
+  "period_sort": "2027-01-02",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "17-17",
+   "home_rec": "19-13",
+   "score": 47.8125
+  },
+  "start_utc": "2027-01-02T22:00:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401910243": {
+  "away": {
+   "abbr": "MIN",
+   "alt": "#79bc43",
+   "color": "#266092",
+   "id": "16",
+   "name": "Minnesota Timberwolves",
+   "nick": "Timberwolves",
+   "short": "Minnesota"
+  },
+  "date_et": "2027-01-02",
+  "espn": {
+   "away_rank": null,
+   "away_record": "22-13",
+   "conference": false,
+   "detail": "Sat, January 2nd at 7:00 PM EST",
+   "headline": null,
+   "home_rank": null,
+   "home_record": "15-19",
+   "neutral": false,
+   "season_type": 2
+  },
+  "home": {
+   "abbr": "IND",
+   "alt": "#ffd520",
+   "color": "#0c2340",
+   "id": "11",
+   "name": "Indiana Pacers",
+   "nick": "Pacers",
+   "short": "Indiana"
+  },
+  "id": "401910243",
+  "labels": {
+   "day": "Sat",
+   "time": "7 PM ET"
+  },
+  "metrics": null,
+  "period": "2027-01-02",
+  "period_label": "Jan 2",
+  "period_sort": "2027-01-02",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "22-13",
+   "home_rec": "15-19",
+   "score": 32.09243697478991
+  },
+  "start_utc": "2027-01-03T00:00:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401910244": {
+  "away": {
+   "abbr": "MIA",
+   "alt": "#000000",
+   "color": "#98002e",
+   "id": "14",
+   "name": "Miami Heat",
+   "nick": "Heat",
+   "short": "Miami"
+  },
+  "date_et": "2027-01-02",
+  "espn": {
+   "away_rank": null,
+   "away_record": "20-14",
+   "conference": false,
+   "detail": "Sat, January 2nd at 7:00 PM EST",
+   "headline": null,
+   "home_rank": null,
+   "home_record": "8-28",
+   "neutral": false,
+   "season_type": 2
+  },
+  "home": {
+   "abbr": "NO",
+   "alt": "#b4975a",
+   "color": "#0a2240",
+   "id": "3",
+   "name": "New Orleans Pelicans",
+   "nick": "Pelicans",
+   "short": "New Orleans"
+  },
+  "id": "401910244",
+  "labels": {
+   "day": "Sat",
+   "time": "7 PM ET"
+  },
+  "metrics": null,
+  "period": "2027-01-02",
+  "period_label": "Jan 2",
+  "period_sort": "2027-01-02",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "20-14",
+   "home_rec": "8-28",
+   "score": 24.313725490196077
+  },
+  "start_utc": "2027-01-03T00:00:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401910245": {
+  "away": {
+   "abbr": "DAL",
+   "alt": "#bbc4ca",
+   "color": "#0064b1",
+   "id": "6",
+   "name": "Dallas Mavericks",
+   "nick": "Mavericks",
+   "short": "Dallas"
+  },
+  "date_et": "2027-01-02",
+  "espn": {
+   "away_rank": null,
+   "away_record": "21-11",
+   "conference": false,
+   "detail": "Sat, January 2nd at 7:30 PM EST",
+   "headline": null,
+   "home_rank": null,
+   "home_record": "20-13",
+   "neutral": false,
+   "season_type": 2
+  },
+  "home": {
+   "abbr": "ATL",
+   "alt": "#fdb927",
+   "color": "#c8102e",
+   "id": "1",
+   "name": "Atlanta Hawks",
+   "nick": "Hawks",
+   "short": "Atlanta"
+  },
+  "id": "401910245",
+  "labels": {
+   "day": "Sat",
+   "time": "7:30 PM ET"
+  },
+  "metrics": null,
+  "period": "2027-01-02",
+  "period_label": "Jan 2",
+  "period_sort": "2027-01-02",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "21-11",
+   "home_rec": "20-13",
+   "score": 52.86931818181818
+  },
+  "start_utc": "2027-01-03T00:30:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401910246": {
+  "away": {
+   "abbr": "LAL",
+   "alt": "#fdb927",
+   "color": "#552583",
+   "id": "13",
+   "name": "Los Angeles Lakers",
+   "nick": "Lakers",
+   "short": "Los Angeles"
+  },
+  "date_et": "2027-01-02",
+  "espn": {
+   "away_rank": null,
+   "away_record": "26-8",
+   "conference": false,
+   "detail": "Sat, January 2nd at 8:00 PM EST",
+   "headline": null,
+   "home_rank": null,
+   "home_record": "13-20",
+   "neutral": false,
+   "season_type": 2
+  },
+  "home": {
+   "abbr": "CHI",
+   "alt": "#000000",
+   "color": "#ce1141",
+   "id": "4",
+   "name": "Chicago Bulls",
+   "nick": "Bulls",
+   "short": "Chicago"
+  },
+  "id": "401910246",
+  "labels": {
+   "day": "Sat",
+   "time": "8 PM ET"
+  },
+  "metrics": null,
+  "period": "2027-01-02",
+  "period_label": "Jan 2",
+  "period_sort": "2027-01-02",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "26-8",
+   "home_rec": "13-20",
+   "score": 34.75935828877005
+  },
+  "start_utc": "2027-01-03T01:00:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401910247": {
+  "away": {
+   "abbr": "UTAH",
+   "alt": "#79a3dc",
+   "color": "#4e008e",
+   "id": "26",
+   "name": "Utah Jazz",
+   "nick": "Jazz",
+   "short": "Utah"
+  },
+  "date_et": "2027-01-02",
+  "espn": {
+   "away_rank": null,
+   "away_record": "9-26",
+   "conference": false,
+   "detail": "Sat, January 2nd at 8:00 PM EST",
+   "headline": null,
+   "home_rank": null,
+   "home_record": "20-14",
+   "neutral": false,
+   "season_type": 2
+  },
+  "home": {
+   "abbr": "OKC",
+   "alt": "#ef3b24",
+   "color": "#007ac1",
+   "id": "25",
+   "name": "Oklahoma City Thunder",
+   "nick": "Thunder",
+   "short": "Oklahoma City"
+  },
+  "id": "401910247",
+  "labels": {
+   "day": "Sat",
+   "time": "8 PM ET"
+  },
+  "metrics": null,
+  "period": "2027-01-02",
+  "period_label": "Jan 2",
+  "period_sort": "2027-01-02",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "9-26",
+   "home_rec": "20-14",
+   "score": 25.361344537815125
+  },
+  "start_utc": "2027-01-03T01:00:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401910248": {
+  "away": {
+   "abbr": "BKN",
+   "alt": "#ffffff",
+   "color": "#000000",
+   "id": "17",
+   "name": "Brooklyn Nets",
+   "nick": "Nets",
+   "short": "Brooklyn"
+  },
+  "date_et": "2027-01-02",
+  "espn": {
+   "away_rank": null,
+   "away_record": "13-21",
+   "conference": false,
+   "detail": "Sat, January 2nd at 8:30 PM EST",
+   "headline": null,
+   "home_rank": null,
+   "home_record": "17-17",
+   "neutral": false,
+   "season_type": 2
+  },
+  "home": {
+   "abbr": "GS",
+   "alt": "#1d428a",
+   "color": "#fdb927",
+   "id": "9",
+   "name": "Golden State Warriors",
+   "nick": "Warriors",
+   "short": "Golden State"
+  },
+  "id": "401910248",
+  "labels": {
+   "day": "Sat",
+   "time": "8:30 PM ET"
+  },
+  "metrics": null,
+  "period": "2027-01-02",
+  "period_label": "Jan 2",
+  "period_sort": "2027-01-02",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "13-21",
+   "home_rec": "17-17",
+   "score": 26.470588235294116
+  },
+  "start_utc": "2027-01-03T01:30:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401910249": {
+  "away": {
+   "abbr": "SAC",
+   "alt": "#6a7a82",
+   "color": "#5a2d81",
+   "id": "23",
+   "name": "Sacramento Kings",
+   "nick": "Kings",
+   "short": "Sacramento"
+  },
+  "date_et": "2027-01-02",
+  "espn": {
+   "away_rank": null,
+   "away_record": "4-28",
+   "conference": false,
+   "detail": "Sat, January 2nd at 9:00 PM EST",
+   "headline": null,
+   "home_rank": null,
+   "home_record": "18-16",
+   "neutral": false,
+   "season_type": 2
+  },
+  "home": {
+   "abbr": "PHX",
+   "alt": "#e56020",
+   "color": "#29127a",
+   "id": "21",
+   "name": "Phoenix Suns",
+   "nick": "Suns",
+   "short": "Phoenix"
+  },
+  "id": "401910249",
+  "labels": {
+   "day": "Sat",
+   "time": "9 PM ET"
+  },
+  "metrics": null,
+  "period": "2027-01-02",
+  "period_label": "Jan 2",
+  "period_sort": "2027-01-02",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "4-28",
+   "home_rec": "18-16",
+   "score": 19.63235294117647
+  },
+  "start_utc": "2027-01-03T02:00:00+00:00",
+  "status": "pending",
+  "video": null
+ },
+ "401910250": {
+  "away": {
+   "abbr": "BOS",
+   "alt": "#ffffff",
+   "color": "#008348",
+   "id": "2",
+   "name": "Boston Celtics",
+   "nick": "Celtics",
+   "short": "Boston"
+  },
+  "date_et": "2027-01-02",
+  "espn": {
+   "away_rank": null,
+   "away_record": "26-8",
+   "conference": false,
+   "detail": "Sat, January 2nd at 10:00 PM EST",
+   "headline": null,
+   "home_rank": null,
+   "home_record": "18-15",
+   "neutral": false,
+   "season_type": 2
+  },
+  "home": {
+   "abbr": "POR",
+   "alt": "#000000",
+   "color": "#e03a3e",
+   "id": "22",
+   "name": "Portland Trail Blazers",
+   "nick": "Trail Blazers",
+   "short": "Portland"
+  },
+  "id": "401910250",
+  "labels": {
+   "day": "Sat",
+   "time": "10 PM ET"
+  },
+  "metrics": null,
+  "period": "2027-01-02",
+  "period_label": "Jan 2",
+  "period_sort": "2027-01-02",
+  "result": null,
+  "season": "2026-27",
+  "stakes": {
+   "away_rec": "27-8",
+   "home_rec": "18-15",
+   "score": 54.506493506493506
+  },
+  "start_utc": "2027-01-03T03:00:00+00:00",
+  "status": "pending",
+  "video": null
  },
  "401937079": {
   "away": {
